@@ -9,25 +9,24 @@
 .woc-share a:hover{background:var(--gold,#C48A20);color:#fff!important}
 .woc-social a{color:var(--gold-light,#E8A838);text-decoration:none;font-weight:600}
 
-/* Compact "As featured in" line. On the homepage it sits under the snack-box
-   buttons and above the Amazon links, so those buttons are not pushed down. */
-.hero-buy .press-strip{
+/* Compact "As featured in" line under the homepage intro. */
+.hero-press{
   flex-basis:100%;width:100%;
   display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;
-  gap:.12rem .4rem;margin:.1rem 0 .05rem;padding:0 .25rem;
+  gap:.12rem .4rem;margin:.9rem auto 0;padding:0 .25rem;
   font-size:.78rem;line-height:1.45;text-align:center;
   color:rgba(245,236,215,.72);
 }
-.hero-buy .press-kicker{
+.hero-press .press-kicker{
   font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.64rem;
   color:var(--gold,#E8A838);
 }
-.hero-buy .press-strip a{
+.hero-press a{
   color:var(--gold-light,#F5D78E);font-weight:600;text-decoration:none;
 }
-.hero-buy .press-strip a:hover{color:#fff;text-decoration:underline;text-underline-offset:.15em}
-.hero-buy .press-sep{color:rgba(245,215,142,.55);font-weight:400}
-.hero-buy .press-strip a:focus-visible{outline:2px solid #F5D78E;outline-offset:3px;border-radius:2px}
+.hero-press a:hover{color:#fff;text-decoration:underline;text-underline-offset:.15em}
+.hero-press .press-sep{color:rgba(245,215,142,.55);font-weight:400}
+.hero-press a:focus-visible{outline:2px solid #F5D78E;outline-offset:3px;border-radius:2px}
 
 /* Korean visitors from the Hankyung piece: one quiet line in the gap under the nav.
    Absolutely positioned so it does not push the snack-box buttons down. */
@@ -48,13 +47,18 @@
 }
 .press-strip-lite .press-sep{color:var(--muted,#8B7355)}
 @media(max-width:560px){
-  .hero-buy .press-strip{font-size:.8rem;row-gap:.2rem}
+  .hero-press{font-size:.8rem;row-gap:.2rem}
 }
 @media(max-width:360px){
   .hero-kr{font-size:.62rem}
 }
 
-/* Homepage finder and mobile hero (19 Nov 2026): content first, then the snack-box panel. */
+/* Homepage finder and mobile hero (19 Nov 2026), quiet gift line (3 Dec 2026). */
+.hero-gifts{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.45rem .5rem;margin:.2rem auto 1.4rem;max-width:600px}
+.hero-gifts-label{flex-basis:100%;color:rgba(245,236,215,.75);font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.hero-gifts a{color:var(--cream,#F5ECD7);text-decoration:none;font-size:.86rem;font-weight:600;border:1px solid rgba(232,168,56,.45);border-radius:999px;padding:.45rem .9rem;min-height:40px;display:inline-flex;align-items:center;background:rgba(26,17,8,.35)}
+.hero-gifts a:hover{border-color:#F5D78E;color:#fff}
+.hero-gifts a:focus-visible{outline:2px solid #F5D78E;outline-offset:3px}
 .hero-find{margin:1.3rem auto 1rem;max-width:600px;background:rgba(26,17,8,.62);border:1px solid rgba(232,168,56,.42);border-radius:16px;padding:.9rem 1rem 1rem;backdrop-filter:blur(12px)}
 .hero-find-label{display:block;color:var(--cream,#F5ECD7);font-weight:700;font-size:.95rem;margin-bottom:.5rem}
 .hero-find select{width:100%;min-height:48px;border-radius:12px;border:1px solid rgba(232,168,56,.6);background:#FFF8EC;color:#1A1108;font-size:1rem;padding:0 .9rem}
@@ -71,9 +75,5 @@
   .hero-sub{display:none}
   .hero-desc{font-size:.86rem;margin-top:.35rem}
   .hero-find{margin-top:1rem}
-  .hero-buy-panel{padding:.8rem .7rem .6rem;gap:.45rem}
-  .hero-buy-btn{font-size:.9rem;padding:.6rem 1rem;min-height:44px}
-  .hero-buy-yums{font-size:.92rem;padding:.65rem 1.1rem}
-  .hero-buy-kicker{font-size:.98rem}
-  .scroll-indicator{display:none}
+  .scroll-indicator{display:none!important}
 }
