@@ -92,3 +92,4 @@ The ODbL and CC BY-SA obligations were accepted before this publish. The open do
 - It will not write `/pringles-index/`, the Index JSON or CSV, or the Index share image. `validate_site.py` hashes those files.
 - It will not add country guides, flavour links, or nav items. Those links, when wanted, go through the existing builders later.
 - It will not invent a price, a barcode, an ingredient line, or a dietary claim.
+- It will not mark a chip record as schema.org Product. Those pages are Article, with BreadcrumbList and the site Organization as author and publisher. There is no offer, review, or rating. Brand hubs stay ItemList plus BreadcrumbList.

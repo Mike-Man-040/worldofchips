@@ -6,6 +6,7 @@
 // text is present. Only eligible pages in the current release wave (WAVE_SIZE,
 // ranked by computeWave) are indexed; the rest stay noindex and out of the
 // sitemap. A brand hub is indexed only with BRAND_MIN or more wave pages.
+// Chip record JSON-LD is Article, not Product. Brand hubs are ItemList.
 // Korean Ministry rows stay noindex and out of the ODbL files. Does not edit the nav, country pages, flavour pages, sitemap.xml,
 // or /pringles-index/. Leaves /chips/_preview/aisle/ alone.
 //
@@ -613,20 +614,26 @@ function productPage(p, all) {
   const certHtml = certs
     ? `<p>${certs}</p><p class="sb-muted">That is the certification label stored on the source record, not a check by World of Chips.</p>`
     : '';
-  const gtin = p.barcodes.find((b) => /^\d{8,14}$/.test(b));
-  const productLd = {
-    '@type': 'Product',
-    '@id': `${canonical}#product`,
-    name: p.brand ? `${p.brand} ${productLabel(p)}` : productLabel(p),
+  // Catalog page about one chip. Article matches the <article> body and the
+  // country/guide pages. Product is wrong here: there is no offer, review, or
+  // aggregateRating, and Product rich results require one of those.
+  const headline = p.brand ? `${p.brand} ${productLabel(p)}` : productLabel(p);
+  const articleLd = {
+    '@type': 'Article',
+    '@id': `${canonical}#article`,
+    headline,
     description: p.description,
     image: `${SITE}${p.image.photo_host === 'openfoodfacts' ? `/assets/photos/${p.image.file}-480.webp` : `/assets/photos/${p.image.file}-960.webp`}`,
-    ...(p.brand ? { brand: { '@type': 'Brand', name: p.brand } } : {}),
-    category: TYPE_LABEL[p.type],
-    sku: p.id,
     url: canonical,
+    mainEntityOfPage: { '@type': 'WebPage', '@id': canonical },
+    inLanguage: 'en',
+    dateModified: '2026-11-16',
+    ...(p.brand ? { mentions: { '@type': 'Brand', name: p.brand } } : {}),
+    author: { '@type': 'Organization', name: 'World of Chips', url: `${SITE}/` },
+    publisher: { '@type': 'Organization', name: 'World of Chips', url: `${SITE}/` },
+    isPartOf: { '@type': 'WebSite', name: 'World of Chips', url: `${SITE}/` },
   };
-  if (gtin) productLd.gtin = gtin;
-  const jsonLd = { '@context': 'https://schema.org', '@graph': [productLd, breadcrumbLd(crumbItems)] };
+  const jsonLd = { '@context': 'https://schema.org', '@graph': [articleLd, breadcrumbLd(crumbItems)] };
   const body = `<article class="country-page active">
   <div class="cp-hero">
     <a href="/chips/" class="cp-back">&#8592; Chip database</a>
