@@ -533,10 +533,15 @@ def check_chip_db(problems):
                     problems.append(f"{rel}: Open Food Facts photo needs a CC BY-SA credit")
             elif not figs or any("commons.wikimedia.org" not in f or "<figcaption>" not in f for f in figs):
                 problems.append(f"{rel}: photo needs a Wikimedia Commons credit")
+            compact = re.sub(r"\s+", "", html)
             if "aggregateRating" in html or '"review"' in html or '"ratingValue"' in html:
-                problems.append(f"{rel}: Product structured data must not include ratings")
-            if '"@type":"Product"' not in html.replace(" ", "") and '"@type": "Product"' not in html:
-                problems.append(f"{rel}: missing Product structured data")
+                problems.append(f"{rel}: chip page structured data must not include ratings")
+            if '"@type":"Product"' in compact or '"offers"' in compact or '"@type":"Offer"' in compact:
+                problems.append(f"{rel}: chip page must not use Product or Offer structured data")
+            if '"@type":"Article"' not in compact:
+                problems.append(f"{rel}: missing Article structured data")
+            if '"@type":"Organization"' not in compact:
+                problems.append(f"{rel}: missing Organization structured data")
             if "BreadcrumbList" not in html:
                 problems.append(f"{rel}: missing breadcrumb markup")
             for img in re.findall(r"<img\b[^>]*>", html):
@@ -545,6 +550,15 @@ def check_chip_db(problems):
                 m = re.search(r'src="(/assets/photos/[^"]+)"', img)
                 if m and not os.path.isfile(os.path.join(ROOT, m.group(1).lstrip("/"))):
                     problems.append(f"{rel}: missing photo file {m.group(1)}")
+        is_brand = rel.startswith("brands/") and rel.count("/") == 2
+        if is_brand:
+            compact = re.sub(r"\s+", "", html)
+            if '"@type":"Product"' in compact or '"offers"' in compact or '"@type":"Offer"' in compact:
+                problems.append(f"{rel}: brand hub must not use Product or Offer structured data")
+            if '"@type":"ItemList"' not in compact:
+                problems.append(f"{rel}: missing ItemList structured data")
+            if "BreadcrumbList" not in html:
+                problems.append(f"{rel}: missing breadcrumb markup")
     if len(form_ids) > 1:
         problems.append(f"chip-db: pages use different MailerLite form ids {sorted(form_ids)}")
     if len(set(titles)) != len(titles):
