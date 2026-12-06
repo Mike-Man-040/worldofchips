@@ -31,6 +31,7 @@ def kicker(slug):
     if slug == "which-chip-are-you": return "Five questions. Ten countries. One chip."
     if slug == "pringles-index": return "What a can of Pringles costs in 30 countries"
     if slug == "whats-in-a-bag-of-chips": return "Ingredient study · US, UK, Netherlands & Mexico"
+    if slug == "chips-around-the-world-classroom": return "Free classroom activities · Ages 9–14"
     return None
 
 def draw(slug, title, sub):

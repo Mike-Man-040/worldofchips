@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DNNP35ZL09"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-DNNP35ZL09');
+  /* Affiliate clicks -> GA4 event 'affiliate_click' (shop, link_text, page) */
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a || !a.hostname || a.hostname === location.hostname) return;
+    var h = a.hostname.replace(/^www\./, '');
+    var sponsored = a.relList && a.relList.contains('sponsored');
+    if (!sponsored && !/amazon\.|amzn\.to|awin1|daebak|universalyums|bol\.com|mexicrate|bokksu|snackcrate|tokyotreat|sakuraco|japancandystore/.test(h)) return;
+    if (h === 'awin1.com') { var m = a.href.match(/awinmid=(\d+)/); h = 'awin-' + (m ? m[1] : 'unknown'); }
+    gtag('event', 'affiliate_click', { shop: h, link_text: (a.textContent || '').trim().slice(0, 80), page: location.pathname, transport_type: 'beacon' });
+  }, true);
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chips Around the World: Free Lesson Ideas | World of Chips</title>
+<meta name="description" content="Three free, printable classroom activities about potato chips around the world: a flavour map hunt, a unit-price maths task with real Pringles prices from five countries, and discussion questions. With answers.">
+<link rel="canonical" href="https://worldofchips.com/chips-around-the-world-classroom/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://worldofchips.com/chips-around-the-world-classroom/">
+<meta property="og:title" content="Chips Around the World: Free Lesson Ideas | World of Chips">
+<meta property="og:description" content="Three free, printable classroom activities about potato chips around the world: a flavour map hunt, a unit-price maths task with real Pringles prices from five countries, and discussion questions. With answers.">
+<meta property="og:site_name" content="World of Chips">
+<meta property="og:image" content="https://worldofchips.com/assets/og/chips-around-the-world-classroom.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Chips Around the World: Free Lesson Ideas | World of Chips">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://worldofchips.com/assets/og/chips-around-the-world-classroom.png">
+<meta name="twitter:title" content="Chips Around the World: Free Lesson Ideas | World of Chips">
+<meta name="twitter:description" content="Three free, printable classroom activities about potato chips around the world: a flavour map hunt, a unit-price maths task with real Pringles prices from five countries, and discussion questions. With answers.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://worldofchips.com/chips-around-the-world-classroom/#article","headline":"Chips Around the World: Free Classroom Activities","description":"Three free, printable classroom activities about potato chips around the world: a flavour map hunt, a unit-price maths task with real Pringles prices from five countries, and discussion questions. With answers.","url":"https://worldofchips.com/chips-around-the-world-classroom/","mainEntityOfPage":{"@type":"WebPage","@id":"https://worldofchips.com/chips-around-the-world-classroom/"},"inLanguage":"en","dateModified":"2026-12-06","author":{"@type":"Organization","name":"World of Chips","url":"https://worldofchips.com/"},"publisher":{"@type":"Organization","name":"World of Chips","url":"https://worldofchips.com/"},"isPartOf":{"@type":"WebSite","name":"World of Chips","url":"https://worldofchips.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"World of Chips","item":"https://worldofchips.com/"},{"@type":"ListItem","position":2,"name":"For Teachers","item":"https://worldofchips.com/chips-around-the-world-classroom/"}]},{"@type":"FAQPage","@id":"https://worldofchips.com/chips-around-the-world-classroom/#faq","mainEntity":[{"@type":"Question","name":"Can I print and copy these activities?","acceptedAnswer":{"@type":"Answer","text":"Yes. They are free to print and copy for classroom use. A link back to this page is appreciated."}},{"@type":"Question","name":"What age are the activities for?","acceptedAnswer":{"@type":"Answer","text":"They are written for pupils aged about 9 to 14. Activity 2 suits pupils who can divide decimals; younger pupils can do just the price-per-100-grams step."}},{"@type":"Question","name":"Where do the figures come from?","acceptedAnswer":{"@type":"Answer","text":"The flavours come from our country guides and the prices from the World of Chips Pringles Index, October 2026 edition, which lists the shop and date for every price."}}]}]}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600;700&family=Zilla+Slab:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/extras.css">
+<style>
+.nav-logo a{color:inherit;text-decoration:none;display:flex;align-items:center;gap:.5rem}
+.cp-crumbs{font-size:.75rem;color:var(--muted);margin-bottom:1rem}
+.cp-crumbs a{color:var(--gold);text-decoration:none}
+.cp-intro-dark{color:var(--muted);max-width:640px;margin:1rem auto 0;font-size:.95rem}
+.cp-cta h2{font-family:'Playfair Display',serif;font-size:1.3rem;color:var(--brown);margin-bottom:.6rem}
+.sb-top-disc{margin:0 auto 2rem;padding-top:0;border-top:none}
+.gd-picks{margin:1rem 0 0 1.3rem}
+.gd-picks li{background:var(--paper);border:1px solid var(--light-border);border-radius:12px;padding:.9rem 1rem;margin-bottom:.8rem;font-size:.92rem;line-height:1.6}
+.gd-picks strong{color:var(--brown);font-family:'Playfair Display',serif;font-size:1.05rem}
+.gd-picks a,.cp-section a{color:#1A4570}
+.buy-btn{display:inline-flex;align-items:center;min-height:48px;background:var(--gold);color:#fff;font-weight:700;padding:.8rem 1.5rem;border-radius:999px;text-decoration:none;font-size:.98rem}
+.buy-btn:hover{filter:brightness(1.08)}
+.sb-table-wrap{overflow-x:auto;margin-top:1rem;border:1px solid var(--light-border);border-radius:12px}
+.sb-table{border-collapse:collapse;width:100%;min-width:560px;font-size:.85rem;background:var(--paper)}
+.sb-table th,.sb-table td{padding:.65rem .7rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--light-border)}
+.sb-table thead th{background:var(--dark);color:var(--cream);font-size:.72rem;text-transform:uppercase;letter-spacing:.06em}
+.sb-muted{color:var(--muted);font-size:.85em;margin-top:.6rem}
+.sb-sources{font-size:.72rem;color:var(--muted);margin-top:.8rem;word-break:break-word}
+.sb-sources a{color:var(--muted)}
+.sb-faq h3{font-size:1rem;color:var(--brown);margin-top:1.2rem}
+.sb-faq p{margin-top:.3rem}
+.cp-section ul.sb-list{margin:.5rem 0 1rem 1.3rem;font-size:.95rem;line-height:1.8}
+.nl-gift{border:2px solid var(--gold);border-top:6px solid var(--gold);box-shadow:0 6px 28px rgba(196,138,32,.14);margin:1.5rem 0 2.5rem}
+.nl-gift h2{font-family:'Playfair Display',serif;color:var(--brown);font-size:1.35rem}
+</style>
+<!-- MailerLite Universal -->
+<script>
+    (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
+    .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+    n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
+    (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+    ml('account', '2722693');
+</script>
+<!-- End MailerLite Universal -->
+</head>
+<body>
+
+<!-- SITE-NAV:START (shared header; build scripts copy this into every page) -->
+<nav class="nav" aria-label="Main">
+  <div class="nav-logo"><a href="/"><img src="/assets/logo-mark-96.png" alt="World of Chips logo" width="34" height="34" style="border-radius:50%;display:block"> World of Chips</a></div>
+  <div class="nav-links">
+    <a href="/#countries">Countries</a>
+    <a href="/flavors/">Flavours</a>
+    <a href="/pringles-index/">Pringles Index</a>
+    <a href="/spiciest-chips/">Spice Ladder</a>
+    <a href="/make-chips-at-home/">Make at Home</a>
+    <a href="/which-chip-are-you/">Quiz</a>
+    <a href="/news/">News</a>
+    <a href="/christmas-chip-gifts-2026/">🎄 Gift Guide</a>
+    <details class="nav-more"><summary>More &#9662;</summary>
+      <div class="nav-menu">
+        <a href="/chips/">Chip database</a>
+        <a href="/limited-edition-chips/">Limited-Edition Drops</a>
+        <a href="/shrinkflation/">Shrinkflation Tracker</a>
+        <a href="/christmas-snack-box-comparison-2026/">🎄 Christmas Snack Boxes</a>
+        <a href="/snack-boxes/">Snack Boxes</a>
+        <a href="/where-to-buy-takis-europe/">Where to Buy Takis (SE/NL/DE)</a>
+        <a href="/where-to-buy-honey-butter-chip-europe/">Where to Buy Honey Butter Chip</a>
+        <a href="/#map-section">Global Chip Map</a>
+        <a href="/#consumption">Consumption</a>
+        <a href="/#shop">Where to Buy</a>
+        <a href="/submit-a-flavor/" class="nav-cta">+ Add your local flavour</a>
+      </div>
+    </details>
+  </div>
+  <details class="nav-mobile"><summary aria-label="Open menu">&#9776; Menu</summary>
+    <div class="nav-menu">
+      <a href="/#countries">Countries</a>
+      <a href="/flavors/">Flavours</a>
+      <a href="/pringles-index/">Pringles Index</a>
+      <a href="/spiciest-chips/">Spice Ladder</a>
+      <a href="/make-chips-at-home/">Make Chips at Home</a>
+      <a href="/christmas-chip-gifts-2026/">🎄 Christmas Chip Gift Guide</a>
+      <a href="/christmas-snack-box-comparison-2026/">🎄 Christmas Snack Boxes Compared</a>
+      <a href="/which-chip-are-you/">Which Chip Are You? Quiz</a>
+      <a href="/limited-edition-chips/">Limited-Edition Drops</a>
+      <a href="/shrinkflation/">Shrinkflation Tracker</a>
+      <a href="/chips/">Chip database</a>
+      <a href="/news/">News</a>
+      <a href="/snack-boxes/">Snack Boxes</a>
+      <a href="/where-to-buy-takis-europe/">Where to Buy Takis in Europe</a>
+      <a href="/where-to-buy-honey-butter-chip-europe/">Where to Buy Honey Butter Chip</a>
+      <a href="/#map-section">Global Chip Map</a>
+      <a href="/submit-a-flavor/" class="nav-cta">+ Add your local flavour</a>
+    </div>
+  </details>
+</nav>
+<!-- SITE-NAV:END -->
+
+<main>
+<article class="country-page active" id="chips-around-the-world-classroom">
+  <div class="cp-hero">
+    <a href="/" class="cp-back">← Back to World of Chips</a>
+    <nav class="cp-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <span>For Teachers</span></nav>
+    <span class="cp-flag">🏫</span>
+    <h1 class="cp-title">Chips Around the World: Free Classroom Activities</h1>
+    <span class="cp-region">Updated 6 December 2026</span>
+    <p class="cp-intro-dark">Three printable activities for ages 9 to 14: geography, maths and culture, using real data from 28 countries.</p>
+  </div>
+  <div class="cp-body">
+
+
+    <p class="cp-intro">Potato chips are sold almost everywhere, but the flavours change from country to country, and so does the price of the same can. That makes them a friendly way into geography, unit prices and culture. Below are three activities for pupils aged about 9 to 14, each 15 to 30 minutes, with answers at the end. They are free to print and copy for classroom use, with no sign-up. This page has no shop links.</p>
+
+    <p class="print-hide"><button type="button" class="btn-primary" onclick="window.print()">&#128424; Print the worksheets</button></p>
+    <section class="cp-section" id="map-hunt">
+      <h2>Activity 1: The Flavour Map Hunt (geography, 20 minutes)</h2>
+      <p>Each country below sells a chip flavour you are unlikely to find anywhere else. Give pupils a blank world map, such as the free <a href="https://commons.wikimedia.org/wiki/File:BlankMap-World.svg" target="_blank" rel="noopener">blank world map on Wikimedia Commons</a>.</p>
+      <ol class="sb-list">
+        <li>Find each country and colour it in. Write the flavour next to it.</li>
+        <li>Which continent has the most countries on the list?</li>
+        <li>Choose one flavour you don&#8217;t know. Find out what the food is and where it comes from.</li>
+        <li>Invent a chip flavour for where you live. Which local food would you choose, and why?</li>
+      </ol>
+      <div class="sb-table-wrap">
+      <table class="sb-table">
+        <thead><tr><th scope="col">Country</th><th scope="col">A flavour sold there</th><th scope="col">Continent</th></tr></thead>
+        <tbody>
+          <tr><td>Canada</td><td>Ketchup</td><td>&nbsp;</td></tr>
+          <tr><td>Mexico</td><td>Esquites (street-corn flavour)</td><td>&nbsp;</td></tr>
+          <tr><td>Peru</td><td>Papas Nativas (native Andean potatoes)</td><td>&nbsp;</td></tr>
+          <tr><td>United Kingdom</td><td>Marmite</td><td>&nbsp;</td></tr>
+          <tr><td>Germany</td><td>Currywurst</td><td>&nbsp;</td></tr>
+          <tr><td>Spain</td><td>Iberian Ham</td><td>&nbsp;</td></tr>
+          <tr><td>Egypt</td><td>Kebab</td><td>&nbsp;</td></tr>
+          <tr><td>India</td><td>Chaat Chaska</td><td>&nbsp;</td></tr>
+          <tr><td>South Korea</td><td>Honey Butter</td><td>&nbsp;</td></tr>
+          <tr><td>Japan</td><td>Wasabi</td><td>&nbsp;</td></tr>
+          <tr><td>Australia</td><td>Honey Soy Chicken</td><td>&nbsp;</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p class="sb-muted">Flavours from our country guides, such as <a href="/canada/">Canada</a>, <a href="/japan/">Japan</a> and <a href="/egypt/">Egypt</a>.</p>
+    </section>
+    <section class="cp-section" id="unit-price">
+      <h2>Activity 2: Same Can, Different Price (maths, 25 minutes)</h2>
+      <p>A can of Pringles Original is sold in many countries, but cans come in different sizes and prices are in different currencies. To compare fairly, work out the price of 100 grams, then change it into US dollars.</p>
+      <div class="sb-table-wrap">
+      <table class="sb-table">
+        <thead><tr><th scope="col">Country</th><th scope="col">Price of one can</th><th scope="col">Can size</th><th scope="col">1 US dollar =</th><th scope="col">Price per 100 g</th><th scope="col">In US dollars</th></tr></thead>
+        <tbody>
+          <tr><td>United States</td><td>$2.38</td><td>147.4 g</td><td>1.0000 USD</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+          <tr><td>United Kingdom</td><td>£2.50</td><td>165 g</td><td>0.7492 GBP</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+          <tr><td>France</td><td>€1.89</td><td>195 g</td><td>0.8938 EUR</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+          <tr><td>Australia</td><td>A$5.50</td><td>134 g</td><td>1.4236 AUD</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+          <tr><td>Mexico</td><td>MX$54.00</td><td>134 g</td><td>18.6156 MXN</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <ol class="sb-list">
+        <li><strong>Price per 100 g</strong> = price &#247; can size &#215; 100. Round to 2 decimal places.</li>
+        <li><strong>In US dollars</strong> = price per 100 g &#247; the exchange rate.</li>
+        <li>Rank the five countries from most to least expensive.</li>
+        <li>Discuss: why might the same product cost more in one country than another? Think about taxes, importing, shop prices and wages.</li>
+      </ol>
+      <p class="sb-muted">Prices are regular shelf prices from our <a href="/pringles-index/">Pringles Index</a> (October 2026 edition, prices checked 27&#8211;29 October 2026), with the exchange rates used there. Prices change; the method is the point.</p>
+    </section>
+    <section class="cp-section" id="discuss">
+      <h2>Activity 3: Why Do Flavours Differ? (culture, 15 to 30 minutes)</h2>
+      <ul class="sb-list">
+        <li><strong>Warm-up:</strong> take the one-minute quiz <a href="/which-chip-are-you/">Which country&#8217;s chip are you?</a> as a class.</li>
+        <li>Several flavours on the map are named after a dish: currywurst, esquites, kebab. Why would a chip company copy a famous local dish?</li>
+        <li>Peru&#8217;s flavour is about the potatoes themselves. What does that tell you about where potatoes come from?</li>
+        <li>For older pupils: <a href="/whats-in-a-bag-of-chips/">What&#8217;s in a bag of chips?</a> compares ingredient labels in four countries, and <a href="/shrinkflation/">Shrinkflation</a> shows packs getting smaller. Ask: what can a label tell you, and what can&#8217;t it?</li>
+      </ul>
+    </section>
+    <section class="cp-section" id="answers">
+      <h2>Answers</h2>
+      <details class="answers">
+        <summary>Show the answers</summary>
+        <p><strong>Activity 1.</strong> Canada: North America; Mexico: North America; Peru: South America; United Kingdom: Europe; Germany: Europe; Spain: Europe; Egypt: Africa; India: Asia; South Korea: Asia; Japan: Asia; Australia: Oceania. Asia and Europe have three countries each; North America has two.</p>
+        <p><strong>Activity 2.</strong></p>
+        <ul class="sb-list">
+          <li>United States: $2.38 &#247; 147.4 &#215; 100 = $1.61 per 100 g; $1.61 &#247; 1.0000 = $1.61</li>
+          <li>United Kingdom: £2.50 &#247; 165 &#215; 100 = £1.52 per 100 g; £1.52 &#247; 0.7492 = $2.02</li>
+          <li>France: €1.89 &#247; 195 &#215; 100 = €0.97 per 100 g; €0.97 &#247; 0.8938 = $1.08</li>
+          <li>Australia: A$5.50 &#247; 134 &#215; 100 = A$4.10 per 100 g; A$4.10 &#247; 1.4236 = $2.88</li>
+          <li>Mexico: MX$54.00 &#247; 134 &#215; 100 = MX$40.30 per 100 g; MX$40.30 &#247; 18.6156 = $2.16</li>
+        </ul>
+        <p>Most to least expensive: Australia ($2.88), Mexico ($2.16), United Kingdom ($2.02), United States ($1.61), France ($1.08).</p>
+      </details>
+    </section>
+
+    <section class="cp-section sb-faq" id="faq">
+      <h2>FAQs</h2>
+      <h3>Can I print and copy these activities?</h3>
+      <p>Yes. They are free to print and copy for classroom use. A link back to this page is appreciated.</p>
+      <h3>What age are the activities for?</h3>
+      <p>They are written for pupils aged about 9 to 14. Activity 2 suits pupils who can divide decimals; younger pupils can do just the price-per-100-grams step.</p>
+      <h3>Where do the figures come from?</h3>
+      <p>The flavours come from our country guides and the prices from the World of Chips Pringles Index, October 2026 edition, which lists the shop and date for every price.</p>
+    </section>
+
+
+    <aside class="nl nl-compact" id="newsletter" aria-labelledby="nl-title">
+      <h2 id="nl-title">Get the monthly Chip Report</h2>
+      <p class="nl-pitch">New and weird chips from around the world, once a month. No spam.</p>
+      <div class="nl-form">
+        <div class="ml-embedded" data-form="e7ZTaE"></div>
+        <p class="nl-fallback" hidden>The signup form didn&#8217;t load (an ad or script blocker may be stopping it). <a href="https://dashboard.mailerlite.com/forms/2722693/201684808410072477/share" target="_blank" rel="noopener">Open the signup form &#8599;</a></p>
+        <noscript><p class="nl-noscript">The signup form needs JavaScript. <a href="https://dashboard.mailerlite.com/forms/2722693/201684808410072477/share" target="_blank" rel="noopener">Sign up on MailerLite &#8599;</a></p></noscript>
+      </div>
+      <script>
+      setTimeout(function(){var f=document.querySelectorAll('.nl-form');for(var i=0;i<f.length;i++){var e=f[i].querySelector('.ml-embedded');if(e&&!e.children.length){f[i].classList.add('nl-failed');var b=f[i].querySelector('.nl-fallback');if(b)b.hidden=false;}}},8000);
+      </script>
+      <p class="nl-privacy">Double opt-in: we&#8217;ll email you a confirmation link first. Unsubscribe anytime. Powered by MailerLite; your email is only used to send the Chip Report.</p>
+    </aside>
+
+    <nav class="cp-section" aria-label="More to explore">
+      <h2>More to Explore</h2>
+      <div class="cp-explore-grid"><a href="/pringles-index/" class="cp-explore-link">📊 Pringles Index</a><a href="/whats-in-a-bag-of-chips/" class="cp-explore-link">🧪 What’s in a bag?</a><a href="/why-chips-cant-be-called-parmesan/" class="cp-explore-link">🧀 Parmesan names</a><a href="/shrinkflation/" class="cp-explore-link">📉 Shrinkflation</a><a href="/spiciest-chips/" class="cp-explore-link">🌶️ Spice Ladder</a><a href="/which-chip-are-you/" class="cp-explore-link">❓ Chip Quiz</a><a href="/make-chips-at-home/" class="cp-explore-link">🥔 Make at Home</a><a href="/flavors/" class="cp-explore-link">🌍 Flavours</a><a href="/limited-edition-chips/" class="cp-explore-link">📅 Drops</a><a href="/submit-a-flavor/" class="cp-explore-link">📸 Add your flavour</a></div>
+    </nav>
+
+
+    <nav class="woc-share" aria-label="Share this page">
+      <span>Share:</span><a href="https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fworldofchips.com%2Fchips-around-the-world-classroom%2F&amp;description=Chips%20Around%20the%20World%3A%20Free%20Lesson%20Ideas" target="_blank" rel="nofollow noopener">Pinterest</a><a href="https://x.com/intent/post?url=https%3A%2F%2Fworldofchips.com%2Fchips-around-the-world-classroom%2F&amp;text=Chips%20Around%20the%20World%3A%20Free%20Lesson%20Ideas" target="_blank" rel="nofollow noopener">X</a><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fworldofchips.com%2Fchips-around-the-world-classroom%2F" target="_blank" rel="nofollow noopener">Facebook</a><a href="https://wa.me/?text=Chips%20Around%20the%20World%3A%20Free%20Lesson%20Ideas%20https%3A%2F%2Fworldofchips.com%2Fchips-around-the-world-classroom%2F" target="_blank" rel="nofollow noopener">WhatsApp</a><a href="https://worldofchips.com/chips-around-the-world-classroom/" class="woc-copy" title="Copy this link" onclick="if(navigator.clipboard){navigator.clipboard.writeText(this.href);this.textContent='Link copied';return false}">Copy link</a>
+    </nav>
+    <nav class="cp-cta" aria-label="More chip guides">
+      <h2>More Chip Guides</h2>
+      <div class="cp-explore-grid"><a href="/which-chip-are-you/" class="cp-explore-link">❓ Chip quiz</a><a href="/pringles-index/" class="cp-explore-link">📊 Pringles Index</a><a href="/flavors/" class="cp-explore-link">🌍 Chip flavours</a><a href="/whats-in-a-bag-of-chips/" class="cp-explore-link">🧪 What’s in a bag?</a><a href="/news/" class="cp-explore-link">📰 Chip News</a></div>
+      <p style="margin-top:2rem"><a href="/" class="cp-explore-link">🌍 Back to the Global Chip Map</a></p>
+    </nav>
+  </div>
+</article>
+</main>
+
+<footer>
+  <div class="flogo">&#x1F954; World of Chips</div>
+  <p>Your guide to global potato chip culture &#8212; flavors, brands, market insights, and crunchy news from every corner of the planet.</p>
+  <p style="font-size:.8rem;margin-top:.8rem"><a href="/pringles-index/" style="color:var(--gold-light);text-decoration:none">Pringles Index</a> &#183; <a href="/about/" style="color:var(--gold-light);text-decoration:none">About</a> &#183; <a href="/flavors/" style="color:var(--gold-light);text-decoration:none">Flavours</a> &#183; <a href="/spiciest-chips/" style="color:var(--gold-light);text-decoration:none">Spice Ladder</a> &#183; <a href="/limited-edition-chips/" style="color:var(--gold-light);text-decoration:none">Limited Editions</a> &#183; <a href="/shrinkflation/" style="color:var(--gold-light);text-decoration:none">Shrinkflation</a> &#183; <a href="/which-chip-are-you/" style="color:var(--gold-light);text-decoration:none">Chip Quiz</a> &#183; <a href="/make-chips-at-home/" style="color:var(--gold-light);text-decoration:none">Make Chips at Home</a> &#183; <a href="/submit-a-flavor/" style="color:var(--gold-light);text-decoration:none">Add Your Local Flavour</a></p>
+  <p class="woc-social" style="font-size:.85rem;margin-top:.8rem">Follow World of Chips: <a href="https://www.youtube.com/@worldofchipscom" target="_blank" rel="noopener me">YouTube</a> &#183; <a href="https://www.tiktok.com/@worldofchipscom" target="_blank" rel="noopener me">TikTok</a> &#183; <a href="https://www.instagram.com/worldofchipscom/" target="_blank" rel="noopener me">Instagram</a> &#183; <a href="https://www.pinterest.com/michaelvdlooij0118/" target="_blank" rel="noopener me">Pinterest</a> &#183; <a href="https://www.reddit.com/user/WorldOfChips/" target="_blank" rel="noopener me">Reddit u/WorldOfChips</a></p>
+  <p style="font-size:.75rem;color:var(--gold);margin-top:.5rem">WorldOfChips.com &#8212; Because every chip has a story.</p>
+  <p style="font-size:.75rem;margin-top:.5rem"><a href="mailto:michaelvdlooij@gmail.com" style="color:var(--muted);text-decoration:none">&#9993; michaelvdlooij@gmail.com</a></p>
+  <div class="copy">&#169; 2026 World of Chips. All rights reserved.<br><span style="font-size:.6rem;opacity:.5">As an Amazon Associate, we earn from qualifying purchases.</span></div>
+</footer>
+
+</body>
+</html>
