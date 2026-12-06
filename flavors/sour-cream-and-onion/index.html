@@ -8,6 +8,16 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-DNNP35ZL09');
+  /* Affiliate clicks -> GA4 event 'affiliate_click' (shop, link_text, page) */
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a || !a.hostname || a.hostname === location.hostname) return;
+    var h = a.hostname.replace(/^www\./, '');
+    var sponsored = a.relList && a.relList.contains('sponsored');
+    if (!sponsored && !/amazon\.|amzn\.to|awin1|daebak|universalyums|bol\.com|mexicrate|bokksu|snackcrate|tokyotreat|sakuraco|japancandystore/.test(h)) return;
+    if (h === 'awin1.com') { var m = a.href.match(/awinmid=(\d+)/); h = 'awin-' + (m ? m[1] : 'unknown'); }
+    gtag('event', 'affiliate_click', { shop: h, link_text: (a.textContent || '').trim().slice(0, 80), page: location.pathname, transport_type: 'beacon' });
+  }, true);
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -163,7 +173,8 @@
     <section class="cp-section" id="chip-database">
       <h2>Sour Cream & Onion Chips in Our Database</h2>
       <p>7 sour cream & onion chips in our database, with ingredients, pack sizes and where each is sold. Check the pack; recipes change.</p>
-      <div class="cp-explore-grid"><a href="/chips/lays/sour-cream-and-onion-079492/" class="cp-explore-link">Lay's Sour Cream Onion</a><a href="/chips/pringles/sour-cream-and-onion-846748/" class="cp-explore-link">Pringles Sour Cream Onion</a><a href="/chips/clancys/sour-cream-and-onion-flavored-potato-chips/" class="cp-explore-link">Clancy’s Sour Cream Onion Flavored Potato Chips</a><a href="/chips/popchips/sour-cream-and-onion-flavour-potato-snacks/" class="cp-explore-link">Popchips sour cream onion flavour potato snacks</a><a href="/chips/utz/utz-ripples-sour-cream-and-onion/" class="cp-explore-link">Utz Ripples Sour Cream Onion</a><a href="/chips/lays/sour-cream-and-onion-flavored-potato-chips-090889/" class="cp-explore-link">Lay's Sour Cream Onion Flavored Potato Chips</a><a href="/chips/pringles/sour-cream-and-onion/" class="cp-explore-link">Pringles Sour Cream Onion</a></div>
+      <div class="chip-cards"><a href="/chips/lays/sour-cream-and-onion-079492/" class="chip-card"><img src="/assets/photos/off-0060410079492-480.webp" alt="Lay's Sour Cream Onion" width="240" height="180" loading="lazy" decoding="async"><span>Lay's Sour Cream Onion</span></a><a href="/chips/pringles/sour-cream-and-onion-846748/" class="chip-card"><img src="/assets/photos/off-0038000846748-480.webp" alt="Pringles Sour Cream Onion" width="240" height="180" loading="lazy" decoding="async"><span>Pringles Sour Cream Onion</span></a><a href="/chips/clancys/sour-cream-and-onion-flavored-potato-chips/" class="chip-card"><img src="/assets/photos/off-4099100066852-480.webp" alt="Clancy’s Sour Cream Onion Flavored Potato Chips" width="240" height="180" loading="lazy" decoding="async"><span>Clancy’s Sour Cream Onion Flavored Potato Chips</span></a><a href="/chips/popchips/sour-cream-and-onion-flavour-potato-snacks/" class="chip-card"><img src="/assets/photos/off-5000237139394-480.webp" alt="Popchips sour cream onion flavour potato snacks" width="240" height="180" loading="lazy" decoding="async"><span>Popchips sour cream onion flavour potato snacks</span></a><a href="/chips/utz/utz-ripples-sour-cream-and-onion/" class="chip-card"><img src="/assets/photos/off-0041780351012-480.webp" alt="Utz Ripples Sour Cream Onion" width="240" height="180" loading="lazy" decoding="async"><span>Utz Ripples Sour Cream Onion</span></a><a href="/chips/lays/sour-cream-and-onion-flavored-potato-chips-090889/" class="chip-card"><img src="/assets/photos/off-0028400090889-480.webp" alt="Lay's Sour Cream Onion Flavored Potato Chips" width="240" height="180" loading="lazy" decoding="async"><span>Lay's Sour Cream Onion Flavored Potato Chips</span></a><a href="/chips/pringles/sour-cream-and-onion/" class="chip-card"><img src="/assets/photos/off-5053990172160-480.webp" alt="Pringles Sour Cream Onion" width="240" height="180" loading="lazy" decoding="async"><span>Pringles Sour Cream Onion</span></a></div>
+      <p class="chip-cards-credit">Photos: <a href="https://world.openfoodfacts.org/" target="_blank" rel="noopener">Open Food Facts</a> contributors, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>. Full credit on each chip page.</p>
       <p style="margin-top:1rem"><a href="/chips/">Search the full chip database &#8594;</a></p>
     </section>
 

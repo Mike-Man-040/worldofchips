@@ -8,6 +8,16 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-DNNP35ZL09');
+  /* Affiliate clicks -> GA4 event 'affiliate_click' (shop, link_text, page) */
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a || !a.hostname || a.hostname === location.hostname) return;
+    var h = a.hostname.replace(/^www\./, '');
+    var sponsored = a.relList && a.relList.contains('sponsored');
+    if (!sponsored && !/amazon\.|amzn\.to|awin1|daebak|universalyums|bol\.com|mexicrate|bokksu|snackcrate|tokyotreat|sakuraco|japancandystore/.test(h)) return;
+    if (h === 'awin1.com') { var m = a.href.match(/awinmid=(\d+)/); h = 'awin-' + (m ? m[1] : 'unknown'); }
+    gtag('event', 'affiliate_click', { shop: h, link_text: (a.textContent || '').trim().slice(0, 80), page: location.pathname, transport_type: 'beacon' });
+  }, true);
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -163,7 +173,8 @@
     <section class="cp-section" id="chip-database">
       <h2>Dill Pickle Chips in Our Database</h2>
       <p>5 dill pickle chips in our database, with ingredients, pack sizes and where each is sold. Check the pack; recipes change.</p>
-      <div class="cp-explore-grid"><a href="/chips/miss-vickies/spicey-dill-pickle-kettle-chips/" class="cp-explore-link">Miss Vickie's Spicey Dill Pickle Kettle Chips</a><a href="/chips/kettle/krinkle-cut-potato-chips-dill-pickle/" class="cp-explore-link">Kettle Krinkle Cut Potato Chips Dill Pickle</a><a href="/chips/lays/dill-pickle-377027/" class="cp-explore-link">Lay's Dill Pickle</a><a href="/chips/old-dutch/dill-pickle-flavoured-potato-chips/" class="cp-explore-link">Old Dutch Dill Pickle Flavoured Potato Chips</a><a href="/chips/miss-vickies/spicy-dill-pickle-flavored-kettle-cooked-potato/" class="cp-explore-link">Miss Vickie's Spicy Dill Pickle Flavored Kettle Cooked Potato Chips</a></div>
+      <div class="chip-cards"><a href="/chips/miss-vickies/spicey-dill-pickle-kettle-chips/" class="chip-card"><img src="/assets/photos/off-0028400761772-480.webp" alt="Miss Vickie's Spicey Dill Pickle Kettle Chips" width="240" height="180" loading="lazy" decoding="async"><span>Miss Vickie's Spicey Dill Pickle Kettle Chips</span></a><a href="/chips/kettle/krinkle-cut-potato-chips-dill-pickle/" class="chip-card"><img src="/assets/photos/off-0084114108548-480.webp" alt="Kettle Krinkle Cut Potato Chips Dill Pickle" width="240" height="180" loading="lazy" decoding="async"><span>Kettle Krinkle Cut Potato Chips Dill Pickle</span></a><a href="/chips/lays/dill-pickle-377027/" class="chip-card"><img src="/assets/photos/off-0028400377027-480.webp" alt="Lay's Dill Pickle" width="240" height="180" loading="lazy" decoding="async"><span>Lay's Dill Pickle</span></a><a href="/chips/old-dutch/dill-pickle-flavoured-potato-chips/" class="chip-card"><img src="/assets/photos/off-0066343152158-480.webp" alt="Old Dutch Dill Pickle Flavoured Potato Chips" width="240" height="180" loading="lazy" decoding="async"><span>Old Dutch Dill Pickle Flavoured Potato Chips</span></a><a href="/chips/miss-vickies/spicy-dill-pickle-flavored-kettle-cooked-potato/" class="chip-card"><img src="/assets/photos/off-0028400686723-480.webp" alt="Miss Vickie's Spicy Dill Pickle Flavored Kettle Cooked Potato Chips" width="240" height="180" loading="lazy" decoding="async"><span>Miss Vickie's Spicy Dill Pickle Flavored Kettle Cooked Potato Chips</span></a></div>
+      <p class="chip-cards-credit">Photos: <a href="https://world.openfoodfacts.org/" target="_blank" rel="noopener">Open Food Facts</a> contributors, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>. Full credit on each chip page.</p>
       <p style="margin-top:1rem"><a href="/chips/">Search the full chip database &#8594;</a></p>
     </section>
 

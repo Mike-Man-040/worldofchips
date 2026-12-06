@@ -8,6 +8,16 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-DNNP35ZL09');
+  /* Affiliate clicks -> GA4 event 'affiliate_click' (shop, link_text, page) */
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a || !a.hostname || a.hostname === location.hostname) return;
+    var h = a.hostname.replace(/^www\./, '');
+    var sponsored = a.relList && a.relList.contains('sponsored');
+    if (!sponsored && !/amazon\.|amzn\.to|awin1|daebak|universalyums|bol\.com|mexicrate|bokksu|snackcrate|tokyotreat|sakuraco|japancandystore/.test(h)) return;
+    if (h === 'awin1.com') { var m = a.href.match(/awinmid=(\d+)/); h = 'awin-' + (m ? m[1] : 'unknown'); }
+    gtag('event', 'affiliate_click', { shop: h, link_text: (a.textContent || '').trim().slice(0, 80), page: location.pathname, transport_type: 'beacon' });
+  }, true);
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -143,6 +153,8 @@
     <span class="cp-region">North America</span>
   </div>
   <div class="cp-body">
+    <p class="xmas-strip" data-until="2026-12-25"><span aria-hidden="true">&#127876;</span> Buying for a chip lover? <a href="/christmas-chip-gifts-2026/">Christmas chip gift guide &#8594;</a></p>
+    <script>(function(s){if(s&&new Date().toISOString().slice(0,10)>=s.getAttribute('data-until'))s.remove()})(document.currentScript.previousElementSibling)</script>
     <section class="cp-glance" id="at-a-glance" aria-labelledby="glance-title">
       <h2 id="glance-title">At a Glance: Chips in Canada</h2>
       <dl class="cp-glance-grid">
@@ -219,7 +231,8 @@
     <section class="cp-section" id="chip-database">
       <h2>Chips Sold in Canada: From Our Database</h2>
       <p>3 chips in our database are recorded as sold in Canada. Each page lists the ingredients, pack size and barcode, with sources. Check the pack; recipes change.</p>
-      <div class="cp-explore-grid"><a href="/chips/lays/oven-baked-original-potato-chips/" class="cp-explore-link">Lay's Oven Baked Original Potato Chips</a><a href="/chips/old-dutch/dill-pickle-flavoured-potato-chips/" class="cp-explore-link">Old Dutch Dill Pickle Flavoured Potato Chips</a><a href="/chips/lays/potato-chips-050910/" class="cp-explore-link">Lay's Potato Chips</a></div>
+      <div class="chip-cards"><a href="/chips/lays/oven-baked-original-potato-chips/" class="chip-card"><img src="/assets/photos/off-0060410061039-480.webp" alt="Lay's Oven Baked Original Potato Chips" width="240" height="180" loading="lazy" decoding="async"><span>Lay's Oven Baked Original Potato Chips</span></a><a href="/chips/old-dutch/dill-pickle-flavoured-potato-chips/" class="chip-card"><img src="/assets/photos/off-0066343152158-480.webp" alt="Old Dutch Dill Pickle Flavoured Potato Chips" width="240" height="180" loading="lazy" decoding="async"><span>Old Dutch Dill Pickle Flavoured Potato Chips</span></a><a href="/chips/lays/potato-chips-050910/" class="chip-card"><img src="/assets/photos/off-0060410050910-480.webp" alt="Lay's Potato Chips" width="240" height="180" loading="lazy" decoding="async"><span>Lay's Potato Chips</span></a></div>
+      <p class="chip-cards-credit">Photos: <a href="https://world.openfoodfacts.org/" target="_blank" rel="noopener">Open Food Facts</a> contributors, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>. Full credit on each chip page.</p>
       <p style="margin-top:1rem"><a href="/chips/">Search the full chip database &#8594;</a></p>
     </section>
 
@@ -259,6 +272,14 @@
         <p>Ketchup chips were probably invented in Canada by Hostess in the 1970s and are still rarely sold in the United States.</p>
       </div>
     </section>
+    <nav class="next-steps" aria-label="Where next">
+      <h2>Where next?</h2>
+      <div class="next-steps-grid">
+        <a href="/mexico/" class="next-step"><span class="next-step-icon" aria-hidden="true">🇲🇽</span><span class="next-step-title">Chips in Mexico</span><span class="next-step-line">A neighbour with its own brands and flavours</span></a>
+        <a href="/spiciest-chips/" class="next-step"><span class="next-step-icon" aria-hidden="true">&#127798;&#65039;</span><span class="next-step-title">The Spice Ladder</span><span class="next-step-line">Eleven spicy chips ranked by heat</span></a>
+        <a href="/which-chip-are-you/" class="next-step"><span class="next-step-icon" aria-hidden="true">&#10067;</span><span class="next-step-title">Which chip are you?</span><span class="next-step-line">A one-minute quiz</span></a>
+      </div>
+    </nav>
 
     <section class="cp-section cp-faq" id="faq">
       <h2>FAQ: Potato Chips in Canada</h2>

@@ -8,6 +8,16 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-DNNP35ZL09');
+  /* Affiliate clicks -> GA4 event 'affiliate_click' (shop, link_text, page) */
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a || !a.hostname || a.hostname === location.hostname) return;
+    var h = a.hostname.replace(/^www\./, '');
+    var sponsored = a.relList && a.relList.contains('sponsored');
+    if (!sponsored && !/amazon\.|amzn\.to|awin1|daebak|universalyums|bol\.com|mexicrate|bokksu|snackcrate|tokyotreat|sakuraco|japancandystore/.test(h)) return;
+    if (h === 'awin1.com') { var m = a.href.match(/awinmid=(\d+)/); h = 'awin-' + (m ? m[1] : 'unknown'); }
+    gtag('event', 'affiliate_click', { shop: h, link_text: (a.textContent || '').trim().slice(0, 80), page: location.pathname, transport_type: 'beacon' });
+  }, true);
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">

@@ -8,6 +8,16 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-DNNP35ZL09');
+  /* Affiliate clicks -> GA4 event 'affiliate_click' (shop, link_text, page) */
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a || !a.hostname || a.hostname === location.hostname) return;
+    var h = a.hostname.replace(/^www\./, '');
+    var sponsored = a.relList && a.relList.contains('sponsored');
+    if (!sponsored && !/amazon\.|amzn\.to|awin1|daebak|universalyums|bol\.com|mexicrate|bokksu|snackcrate|tokyotreat|sakuraco|japancandystore/.test(h)) return;
+    if (h === 'awin1.com') { var m = a.href.match(/awinmid=(\d+)/); h = 'awin-' + (m ? m[1] : 'unknown'); }
+    gtag('event', 'affiliate_click', { shop: h, link_text: (a.textContent || '').trim().slice(0, 80), page: location.pathname, transport_type: 'beacon' });
+  }, true);
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -140,6 +150,8 @@
     <span class="cp-region">Europe</span>
   </div>
   <div class="cp-body">
+    <p class="xmas-strip" data-until="2026-12-25"><span aria-hidden="true">&#127876;</span> Buying for a chip lover? <a href="/christmas-chip-gifts-2026/">Christmas chip gift guide &#8594;</a></p>
+    <script>(function(s){if(s&&new Date().toISOString().slice(0,10)>=s.getAttribute('data-until'))s.remove()})(document.currentScript.previousElementSibling)</script>
     <section class="cp-glance" id="at-a-glance" aria-labelledby="glance-title">
       <h2 id="glance-title">At a Glance: Chips in the United Kingdom</h2>
       <dl class="cp-glance-grid">
@@ -210,7 +222,8 @@
     <section class="cp-section" id="chip-database">
       <h2>Chips Sold in the United Kingdom: From Our Database</h2>
       <p>174 chips in our database are recorded as sold in the United Kingdom. Each page lists the ingredients, pack size and barcode, with sources. Check the pack; recipes change.</p>
-      <div class="cp-explore-grid"><a href="/chips/walkers/walkers-lightly-salted/" class="cp-explore-link">Walkers - Lightly Salted</a><a href="/chips/snackrite/snackrite-6-pack-salt-and-vinegar-potato-crisps/" class="cp-explore-link">Snackrite 6 Pack Salt and Vinegar Potato Crisps</a><a href="/chips/mccoys/cheddar-and-onion-flavour-potato-crisps/" class="cp-explore-link">McCoy's Cheddar Onion Flavour Potato Crisps</a><a href="/chips/sainsburys/bbq-bourbon-beef-flavour/" class="cp-explore-link">Sainsbury's BBQ bourbon beef flavour</a><a href="/chips/hula-hoops/bbq-beef-flavour-hula-hoops/" class="cp-explore-link">Hula Hoops BBQ Beef Flavour</a><a href="/chips/aldi/hand-cooked-crisps/" class="cp-explore-link">Aldi Hand Cooked Crisps</a><a href="/chips/kp-snacks/mini-chips-beef-flavour/" class="cp-explore-link">KP Snacks Mini Chips: beef flavour</a><a href="/chips/lidl/cheddar-and-red-onion-crisps/" class="cp-explore-link">Lidl Cheddar and Red Onion crisps</a><a href="/chips/marks-and-spencer/100-extra-virgin-olive-oil-crisps-with-mediterra/" class="cp-explore-link">Marks Spencer 100% Extra Virgin Olive Oil Crisps with Mediterranean Sea Salt</a><a href="/chips/marks-and-spencers/lightly-sea-salted-crisps/" class="cp-explore-link">Marks Spencers Lightly Sea Salted Crisps</a><a href="/chips/seabrook/cheese-and-onion/" class="cp-explore-link">Seabrook cheese and onion</a><a href="/chips/deluxe/mature-cheddar-and-red-onion/" class="cp-explore-link">Deluxe Mature cheddar red onion</a></div>
+      <div class="chip-cards"><a href="/chips/walkers/walkers-lightly-salted/" class="chip-card"><img src="/assets/photos/off-5000328013961-480.webp" alt="Walkers - Lightly Salted" width="240" height="180" loading="lazy" decoding="async"><span>Walkers - Lightly Salted</span></a><a href="/chips/snackrite/snackrite-6-pack-salt-and-vinegar-potato-crisps/" class="chip-card"><img src="/assets/photos/off-4088600167152-480.webp" alt="Snackrite 6 Pack Salt and Vinegar Potato Crisps" width="240" height="180" loading="lazy" decoding="async"><span>Snackrite 6 Pack Salt and Vinegar Potato Crisps</span></a><a href="/chips/mccoys/cheddar-and-onion-flavour-potato-crisps/" class="chip-card"><img src="/assets/photos/off-5000237129913-480.webp" alt="McCoy's Cheddar Onion Flavour Potato Crisps" width="240" height="180" loading="lazy" decoding="async"><span>McCoy's Cheddar Onion Flavour Potato Crisps</span></a><a href="/chips/sainsburys/bbq-bourbon-beef-flavour/" class="chip-card"><img src="/assets/photos/off-00355643-480.webp" alt="Sainsbury's BBQ bourbon beef flavour" width="240" height="180" loading="lazy" decoding="async"><span>Sainsbury's BBQ bourbon beef flavour</span></a><a href="/chips/hula-hoops/bbq-beef-flavour-hula-hoops/" class="chip-card"><img src="/assets/photos/off-5000237117460-480.webp" alt="Hula Hoops BBQ Beef Flavour" width="240" height="180" loading="lazy" decoding="async"><span>Hula Hoops BBQ Beef Flavour</span></a><a href="/chips/aldi/hand-cooked-crisps/" class="chip-card"><img src="/assets/photos/off-4088600007878-480.webp" alt="Aldi Hand Cooked Crisps" width="240" height="180" loading="lazy" decoding="async"><span>Aldi Hand Cooked Crisps</span></a><a href="/chips/kp-snacks/mini-chips-beef-flavour/" class="chip-card"><img src="/assets/photos/off-5000237139172-480.webp" alt="KP Snacks Mini Chips: beef flavour" width="240" height="180" loading="lazy" decoding="async"><span>KP Snacks Mini Chips: beef flavour</span></a><a href="/chips/lidl/cheddar-and-red-onion-crisps/" class="chip-card"><img src="/assets/photos/off-4056489520009-480.webp" alt="Lidl Cheddar and Red Onion crisps" width="240" height="180" loading="lazy" decoding="async"><span>Lidl Cheddar and Red Onion crisps</span></a><a href="/chips/marks-and-spencer/100-extra-virgin-olive-oil-crisps-with-mediterra/" class="chip-card"><img src="/assets/photos/off-29436637-480.webp" alt="Marks Spencer 100% Extra Virgin Olive Oil Crisps with Mediterranean Sea Salt" width="240" height="180" loading="lazy" decoding="async"><span>Marks Spencer 100% Extra Virgin Olive Oil Crisps with Mediterranean Sea Salt</span></a><a href="/chips/marks-and-spencers/lightly-sea-salted-crisps/" class="chip-card"><img src="/assets/photos/off-00722803-480.webp" alt="Marks Spencers Lightly Sea Salted Crisps" width="240" height="180" loading="lazy" decoding="async"><span>Marks Spencers Lightly Sea Salted Crisps</span></a><a href="/chips/seabrook/cheese-and-onion/" class="chip-card"><img src="/assets/photos/off-5016451761129-480.webp" alt="Seabrook cheese and onion" width="240" height="180" loading="lazy" decoding="async"><span>Seabrook cheese and onion</span></a><a href="/chips/deluxe/mature-cheddar-and-red-onion/" class="chip-card"><img src="/assets/photos/off-20453930-480.webp" alt="Deluxe Mature cheddar red onion" width="240" height="180" loading="lazy" decoding="async"><span>Deluxe Mature cheddar red onion</span></a></div>
+      <p class="chip-cards-credit">Photos: <a href="https://world.openfoodfacts.org/" target="_blank" rel="noopener">Open Food Facts</a> contributors, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>. Full credit on each chip page.</p>
       <p style="margin-top:1rem"><strong>Brand pages:</strong> <a href="/brands/walkers/">Walkers</a>, <a href="/brands/snackrite/">Snackrite</a>, <a href="/brands/mccoys/">Mccoys</a>, <a href="/brands/sainsburys/">Sainsbury's</a>, <a href="/brands/hula-hoops/">Hula Hoops</a>, <a href="/brands/aldi/">Aldi</a>, <a href="/brands/kp-snacks/">KP Snacks</a>, <a href="/brands/lidl/">Lidl</a>, <a href="/brands/marks-and-spencer/">Marks And Spencer</a>, <a href="/brands/marks-and-spencers/">Marks Spencers</a>, <a href="/brands/seabrook/">Seabrook</a>, <a href="/brands/deluxe/">Deluxe</a></p>
       <p style="margin-top:1rem">Showing 12 of 174. <a href="/chips/">Search the full chip database &#8594;</a></p>
     </section>
@@ -254,6 +267,14 @@
         <p>Walkers is actually Lay's — but the brand kept its UK name after acquisition. It's the UK's #1 crisp brand by far.</p>
       </div>
     </section>
+    <nav class="next-steps" aria-label="Where next">
+      <h2>Where next?</h2>
+      <div class="next-steps-grid">
+        <a href="/france/" class="next-step"><span class="next-step-icon" aria-hidden="true">🇫🇷</span><span class="next-step-title">Chips in France</span><span class="next-step-line">A neighbour with its own brands and flavours</span></a>
+        <a href="/spiciest-chips/" class="next-step"><span class="next-step-icon" aria-hidden="true">&#127798;&#65039;</span><span class="next-step-title">The Spice Ladder</span><span class="next-step-line">Eleven spicy chips ranked by heat</span></a>
+        <a href="/which-chip-are-you/" class="next-step"><span class="next-step-icon" aria-hidden="true">&#10067;</span><span class="next-step-title">Which chip are you?</span><span class="next-step-line">A one-minute quiz</span></a>
+      </div>
+    </nav>
 
     <section class="cp-section cp-faq" id="faq">
       <h2>FAQ: Potato Chips in the United Kingdom</h2>

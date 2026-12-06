@@ -8,6 +8,16 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-DNNP35ZL09');
+  /* Affiliate clicks -> GA4 event 'affiliate_click' (shop, link_text, page) */
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a || !a.hostname || a.hostname === location.hostname) return;
+    var h = a.hostname.replace(/^www\./, '');
+    var sponsored = a.relList && a.relList.contains('sponsored');
+    if (!sponsored && !/amazon\.|amzn\.to|awin1|daebak|universalyums|bol\.com|mexicrate|bokksu|snackcrate|tokyotreat|sakuraco|japancandystore/.test(h)) return;
+    if (h === 'awin1.com') { var m = a.href.match(/awinmid=(\d+)/); h = 'awin-' + (m ? m[1] : 'unknown'); }
+    gtag('event', 'affiliate_click', { shop: h, link_text: (a.textContent || '').trim().slice(0, 80), page: location.pathname, transport_type: 'beacon' });
+  }, true);
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -143,6 +153,8 @@
     <span class="cp-region">South America</span>
   </div>
   <div class="cp-body">
+    <p class="xmas-strip" data-until="2026-12-25"><span aria-hidden="true">&#127876;</span> Buying for a chip lover? <a href="/christmas-chip-gifts-2026/">Christmas chip gift guide &#8594;</a></p>
+    <script>(function(s){if(s&&new Date().toISOString().slice(0,10)>=s.getAttribute('data-until'))s.remove()})(document.currentScript.previousElementSibling)</script>
     <section class="cp-glance" id="at-a-glance" aria-labelledby="glance-title">
       <h2 id="glance-title">At a Glance: Chips in Argentina</h2>
       <dl class="cp-glance-grid">
@@ -257,6 +269,14 @@
         <p>PepsiCo built its Argentine chip business in the 1990s by acquiring local pioneer Bun (founded in 1958) in 1993 and Mar del Plata's Pehuamar (founded in 1964) in 1997, while domestic family rival Krachitos holds 15–20% of the market.</p>
       </div>
     </section>
+    <nav class="next-steps" aria-label="Where next">
+      <h2>Where next?</h2>
+      <div class="next-steps-grid">
+        <a href="/brazil/" class="next-step"><span class="next-step-icon" aria-hidden="true">🇧🇷</span><span class="next-step-title">Chips in Brazil</span><span class="next-step-line">A neighbour with its own brands and flavours</span></a>
+        <a href="/spiciest-chips/" class="next-step"><span class="next-step-icon" aria-hidden="true">&#127798;&#65039;</span><span class="next-step-title">The Spice Ladder</span><span class="next-step-line">Eleven spicy chips ranked by heat</span></a>
+        <a href="/which-chip-are-you/" class="next-step"><span class="next-step-icon" aria-hidden="true">&#10067;</span><span class="next-step-title">Which chip are you?</span><span class="next-step-line">A one-minute quiz</span></a>
+      </div>
+    </nav>
 
     <section class="cp-section cp-faq" id="faq">
       <h2>FAQ: Potato Chips in Argentina</h2>

@@ -8,6 +8,16 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-DNNP35ZL09');
+  /* Affiliate clicks -> GA4 event 'affiliate_click' (shop, link_text, page) */
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a || !a.hostname || a.hostname === location.hostname) return;
+    var h = a.hostname.replace(/^www\./, '');
+    var sponsored = a.relList && a.relList.contains('sponsored');
+    if (!sponsored && !/amazon\.|amzn\.to|awin1|daebak|universalyums|bol\.com|mexicrate|bokksu|snackcrate|tokyotreat|sakuraco|japancandystore/.test(h)) return;
+    if (h === 'awin1.com') { var m = a.href.match(/awinmid=(\d+)/); h = 'awin-' + (m ? m[1] : 'unknown'); }
+    gtag('event', 'affiliate_click', { shop: h, link_text: (a.textContent || '').trim().slice(0, 80), page: location.pathname, transport_type: 'beacon' });
+  }, true);
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -161,6 +171,8 @@
       <p class="aff-disc" style="border:none;padding-top:.35rem;margin:.45rem auto 0">Affiliate links: World of Chips may earn a commission if you subscribe, at no extra cost to you.</p>
     </aside>
 
+    <p class="xmas-strip" data-until="2026-12-25"><span aria-hidden="true">&#127876;</span> Buying for a chip lover? <a href="/christmas-chip-gifts-2026/">Christmas chip gift guide &#8594;</a></p>
+    <script>(function(s){if(s&&new Date().toISOString().slice(0,10)>=s.getAttribute('data-until'))s.remove()})(document.currentScript.previousElementSibling)</script>
     <section class="cp-section" id="ladder">
       <h2>The Ladder</h2>
       <p><label for="heat">Show rungs up to heat level <output id="heat-out" for="heat">11</output> of 11</label><br>
@@ -180,6 +192,23 @@
       </ol>
       <p class="sb-muted">Ranking: World of Chips editorial, 27 October 2026. Pepper Scoville figures: Wikipedia (Jalape&#241;o, Habanero, Bhut jolokia, Carolina Reaper, Trinidad Moruga Scorpion). Ingredients and heat claims: makers&#8217; sites (rt11.com, Paqui) and each product&#8217;s Amazon listing.</p>
     </section>
+    <section class="cp-section" id="chip-database">
+      <h2>Flamin’ Hot Chips in Our Database</h2>
+      <p>7 flamin’ hot chips in our database, with ingredients, pack sizes and where each is sold. Check the pack; recipes change.</p>
+      <div class="chip-cards"><a href="/chips/lays/flamin-hot-201315/" class="chip-card"><img src="/assets/photos/off-0028400201315-480.webp" alt="Lay's Flamin' Hot" width="240" height="180" loading="lazy" decoding="async"><span>Lay's Flamin' Hot</span></a><a href="/chips/sabritas/receta-crujiente-flamin-hot/" class="chip-card"><img src="/assets/photos/off-7501011159266-480.webp" alt="Sabritas Receta Crujiente Flamin Hot" width="240" height="180" loading="lazy" decoding="async"><span>Sabritas Receta Crujiente Flamin Hot</span></a><a href="/chips/walkers/max-flamin-hot-crisps/" class="chip-card"><img src="/assets/photos/off-5000328397160-480.webp" alt="Walkers Max Flamin' Hot Crisps" width="240" height="180" loading="lazy" decoding="async"><span>Walkers Max Flamin' Hot Crisps</span></a><a href="/chips/cheetos/flamin-hot-crunchy-769228/" class="chip-card"><img src="/assets/photos/off-0028400769228-480.webp" alt="Cheetos Flamin' Hot Crunchy" width="240" height="180" loading="lazy" decoding="async"><span>Cheetos Flamin' Hot Crunchy</span></a><a href="/chips/lays/max-flamin-hot/" class="chip-card"><img src="/assets/photos/off-8710398530097-480.webp" alt="Lay's Max Flamin Hot" width="240" height="180" loading="lazy" decoding="async"><span>Lay's Max Flamin Hot</span></a><a href="/chips/sabritas/stax-flamin-hot/" class="chip-card"><img src="/assets/photos/off-7500478030309-480.webp" alt="Sabritas Stax Flamin' Hot" width="240" height="180" loading="lazy" decoding="async"><span>Sabritas Stax Flamin' Hot</span></a><a href="/chips/walkers/wotsits-crunchy-sweet-and-spicy-flamin-hot-flavo/" class="chip-card"><img src="/assets/photos/off-5000328328812-480.webp" alt="Walkers Wotsits Crunchy Sweet Spicy Flamin' Hot flavour corn puffs" width="240" height="180" loading="lazy" decoding="async"><span>Walkers Wotsits Crunchy Sweet Spicy Flamin' Hot flavour corn puffs</span></a></div>
+      <p class="chip-cards-credit">Photos: <a href="https://world.openfoodfacts.org/" target="_blank" rel="noopener">Open Food Facts</a> contributors, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>. Full credit on each chip page.</p>
+      <p style="margin-top:1rem"><a href="/chips/">Search the full chip database &#8594;</a></p>
+    </section>
+
+    <nav class="next-steps" aria-label="Where next">
+      <h2>Where next?</h2>
+      <div class="next-steps-grid">
+        <a href="/flavors/flamin-hot/" class="next-step"><span class="next-step-icon" aria-hidden="true">&#128293;</span><span class="next-step-title">Flamin’ Hot history</span><span class="next-step-line">Where the flavour came from</span></a>
+        <a href="/mexico/" class="next-step"><span class="next-step-icon" aria-hidden="true">&#127474;&#127485;</span><span class="next-step-title">Chips in Mexico</span><span class="next-step-line">Chilli-lime country: brands and flavours</span></a>
+        <a href="/which-chip-are-you/" class="next-step"><span class="next-step-icon" aria-hidden="true">&#10067;</span><span class="next-step-title">Which chip are you?</span><span class="next-step-line">A one-minute quiz</span></a>
+      </div>
+    </nav>
+
 
     <section class="cp-section sb-faq" id="faq">
       <h2>FAQs</h2>
