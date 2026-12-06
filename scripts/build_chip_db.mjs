@@ -953,6 +953,8 @@ function indexedLinks(records) {
       brand_slug: p.brand_slug,
       countries: [...new Set(p.countries_sold.map((c) => c.country))],
       flavour_family: p.flavour_family || null,
+      photo: p.image && !p.image.placeholder ? p.image.file : null,
+      photo_host: p.image && !p.image.placeholder ? (p.image.photo_host || 'other') : null,
     }));
   const byBrand = new Map();
   for (const p of records) {

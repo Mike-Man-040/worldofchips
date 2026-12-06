@@ -3,6 +3,7 @@
 // Facts are sourced (see each page's Sources). Product links are Amazon searches for named models
 // (Amazon served captchas, so single ASIN pages were not re-verified); no prices or specs are quoted.
 import { flavourChipsSection } from './chip_links.mjs';
+import { xmasStrip, nextSteps } from './seasonal.mjs';
 import { ingredientStudy, MEASURES as STUDY_MEASURES } from './ingredient_study.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -263,7 +264,7 @@ export default function morePages({ amazonSearch, esc, ROOT }) {
     intro: 'Chip makers don&#8217;t publish Scoville ratings for their chips, so we rank by evidence, in this order: (1) the hottest pepper the maker names on the pack or listing, using its published Scoville range; (2) the maker&#8217;s own heat claim; (3) only where those run out, our <strong>editorial estimate</strong>, marked [E]. Each rung shows its basis: [M] maker, [P] pepper SHU, [E] estimate. Pepper heat isn&#8217;t chip heat: dose matters, so treat neighbouring rungs as close calls. Where we quote Scoville heat units (SHU), they describe the <em>pepper</em>, not the finished chip, and come from the cited source. Disagree with the order? Good: tell us via the newsletter. Just want to order something hot? Our buying guide, <a href="/spiciest-chips-you-can-buy/">spicy chips to buy online</a>, lists seven picks with in-stock Amazon pages.',
     sections: [],
     body: `
-    <section class="cp-section" id="ladder">
+${xmasStrip()}    <section class="cp-section" id="ladder">
       <h2>The Ladder</h2>
       <p><label for="heat">Show rungs up to heat level <output id="heat-out" for="heat">11</output> of 11</label><br>
       <input type="range" id="heat" min="1" max="11" value="11" step="1" style="width:100%;max-width:360px;accent-color:var(--gold)"></p>
@@ -271,7 +272,12 @@ export default function morePages({ amazonSearch, esc, ROOT }) {
         ${ladderItems}
       </ol>
       <p class="sb-muted">Ranking: World of Chips editorial, ${'${LAST_CHECKED_LABEL}'}. Pepper Scoville figures: Wikipedia (Jalape&#241;o, Habanero, Bhut jolokia, Carolina Reaper, Trinidad Moruga Scorpion). Ingredients and heat claims: makers&#8217; sites (rt11.com, Paqui) and each product&#8217;s Amazon listing.</p>
-    </section>`,
+    </section>${flavourChipsSection('flamin-hot', 'Flamin\u2019 Hot')}
+${nextSteps([
+  ['/flavors/flamin-hot/', '&#128293;', 'Flamin\u2019 Hot history', 'Where the flavour came from'],
+  ['/mexico/', '&#127474;&#127485;', 'Chips in Mexico', 'Chilli-lime country: brands and flavours'],
+  ['/which-chip-are-you/', '&#10067;', 'Which chip are you?', 'A one-minute quiz'],
+])}`,
     script: `(function(){var r=document.getElementById('heat'),o=document.getElementById('heat-out'),li=document.querySelectorAll('#ladder-list li');function u(){o.textContent=r.value;for(var i=0;i<li.length;i++){li[i].style.display=(+li[i].getAttribute('data-heat')<=+r.value)?'':'none';}}r.addEventListener('input',u);u();})();`,
     faqs: [
       ['What is the spiciest chip ever sold?', 'The Paqui One Chip Challenge chip, made with Carolina Reaper (and later Naga Viper) peppers, was marketed as one of the hottest. Paqui withdrew it in September 2023 after a teenager died, so it is no longer sold.'],

@@ -18,6 +18,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
 import { retag, daebakBox, bolBox, snackBoxLead } from './affiliate_tags.mjs';
+import { xmasStrip, nextSteps } from './seasonal.mjs';
 import { PAGE_PHOTO, photoFor, photoFigure, ogPhoto, shareRow, PHOTO_CSS_LINK } from './photos.mjs';
 import { countryChipsSection } from './chip_links.mjs';
 
@@ -511,7 +512,7 @@ ${siteNav}
     <span class="cp-region">${esc(d.region)}</span>
   </div>
   <div class="cp-body">
-${glanceBox(x)}    <p class="cp-intro">${esc(c.intro)}</p>
+${xmasStrip()}${glanceBox(x)}    <p class="cp-intro">${esc(c.intro)}</p>
 ${photo ? photoFigure(photo, { eager: true }) : ''}
 ${slug === 'south-korea' ? daebakBox() : ''}${snackLead(slug)}${buyBox(x)}${x.slug === 'netherlands' ? bolBox([{ n: 'Shop chips', q: 'chips' }, { n: 'Pringles', q: 'pringles' }, { n: "Lay's", q: 'lays chips' }, { n: 'Paprika chips', q: 'paprika chips' }]) + '\n' : ''}${quickFacts(x)}
     <div class="cp-stats">
@@ -558,7 +559,11 @@ ${countryChipsSection(slug, inName(name))}
         <p>${esc(d.funFact)}</p>
       </div>
     </section>
-
+${nextSteps([
+  [`/${related[0].slug}/`, related[0].d.flag, `Chips in ${inName(related[0].name)}`, 'A neighbour with its own brands and flavours'],
+  ['/spiciest-chips/', '&#127798;&#65039;', 'The Spice Ladder', 'Eleven spicy chips ranked by heat'],
+  ['/which-chip-are-you/', '&#10067;', 'Which chip are you?', 'A one-minute quiz'],
+])}
 ${faqSection(x, faq)}${snackBoxCallout(slug)}${guideCallout(slug)}${communitySection(slug)}${sourcesCallout(c)}    <section class="cp-section" id="shop">
       <h2>Try ${esc(name)} Chips at Home</h2>
       <p>Want to taste authentic ${esc(name)} flavors? Check out our top picks on Amazon:</p>

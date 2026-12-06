@@ -9,7 +9,9 @@
    "countries": [
     "japan"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "calbee-usushio",
+   "photo_host": "other"
   },
   {
    "id": "haitai-honey-butter-chip",
@@ -20,7 +22,9 @@
     "south-korea",
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "honey-butter-chip",
+   "photo_host": "other"
   },
   {
    "id": "lays-cheese-onion",
@@ -30,7 +34,9 @@
    "countries": [
     "netherlands"
    ],
-   "flavour_family": "cheese-and-onion"
+   "flavour_family": "cheese-and-onion",
+   "photo": "lays-cheese-onion-nl",
+   "photo_host": "other"
   },
   {
    "id": "lays-classic",
@@ -40,7 +46,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "lays-classic",
+   "photo_host": "other"
   },
   {
    "id": "off-0000200000282",
@@ -50,7 +58,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "cheese-and-onion"
+   "flavour_family": "cheese-and-onion",
+   "photo": "off-0000200000282",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0000200004390",
@@ -60,7 +70,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0000200004390",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0000200008274",
@@ -70,7 +82,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0000200008274",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0000200010279",
@@ -80,7 +94,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "salt-and-vinegar"
+   "flavour_family": "salt-and-vinegar",
+   "photo": "off-0000200010279",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0000200010400",
@@ -90,7 +106,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "prawn-cocktail"
+   "flavour_family": "prawn-cocktail",
+   "photo": "off-0000200010400",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0005100000100",
@@ -100,7 +118,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0005100000100",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-00066549",
@@ -110,7 +130,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "bbq"
+   "flavour_family": "bbq",
+   "photo": "off-00066549",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0008226502339",
@@ -120,7 +142,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0008226502339",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0011110088840",
@@ -130,7 +154,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0011110088840",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0011594022026",
@@ -140,7 +166,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0011594022026",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0020685000256",
@@ -150,7 +178,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0020685000256",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0020685000744",
@@ -160,7 +190,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0020685000744",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0020685001659",
@@ -170,7 +202,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0020685001659",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0020685003165",
@@ -181,7 +215,9 @@
     "bolivia",
     "united-states"
    ],
-   "flavour_family": "salt-and-vinegar"
+   "flavour_family": "salt-and-vinegar",
+   "photo": "off-0020685003165",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0020685084713",
@@ -191,7 +227,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0020685084713",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0028400002912",
@@ -201,7 +239,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0028400002912",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0028400009973",
@@ -211,7 +251,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0028400009973",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0028400012065",
@@ -221,7 +263,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": "bbq"
+   "flavour_family": "bbq",
+   "photo": "off-0028400012065",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0028400012089",
@@ -231,7 +275,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0028400012089",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0028400019934",
@@ -241,7 +287,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0028400019934",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0028400043809",
@@ -251,7 +299,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0028400043809",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0028400055116",
@@ -261,7 +311,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0028400055116",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0028400071888",
@@ -271,7 +323,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0028400071888",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0028400076913",
@@ -281,7 +335,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0028400076913",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0028400090179",
@@ -291,7 +347,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0028400090179",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0028400090858",
@@ -301,7 +359,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0028400090858",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0028400090889",
@@ -311,7 +371,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": "sour-cream-and-onion"
+   "flavour_family": "sour-cream-and-onion",
+   "photo": "off-0028400090889",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0028400159630",
@@ -321,7 +383,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0028400159630",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0028400160148",
@@ -331,7 +395,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0028400160148",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0028400199148",
@@ -341,7 +407,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0028400199148",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0028400200592",
@@ -351,7 +419,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0028400200592",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0028400201315",
@@ -361,7 +431,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": "flamin-hot"
+   "flavour_family": "flamin-hot",
+   "photo": "off-0028400201315",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0028400243247",
@@ -371,7 +443,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": "salt-and-vinegar"
+   "flavour_family": "salt-and-vinegar",
+   "photo": "off-0028400243247",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0028400372985",
@@ -381,7 +455,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0028400372985",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0028400376495",
@@ -391,7 +467,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0028400376495",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0028400377027",
@@ -401,7 +479,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": "dill-pickle"
+   "flavour_family": "dill-pickle",
+   "photo": "off-0028400377027",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0028400431439",
@@ -411,7 +491,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0028400431439",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0028400674775",
@@ -421,7 +503,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0028400674775",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0028400679114",
@@ -431,7 +515,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0028400679114",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0028400679589",
@@ -441,7 +527,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0028400679589",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0028400686723",
@@ -451,7 +539,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": "dill-pickle"
+   "flavour_family": "dill-pickle",
+   "photo": "off-0028400686723",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0028400689670",
@@ -461,7 +551,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0028400689670",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0028400761772",
@@ -471,7 +563,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": "dill-pickle"
+   "flavour_family": "dill-pickle",
+   "photo": "off-0028400761772",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0028400768917",
@@ -481,7 +575,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0028400768917",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0028400769075",
@@ -491,7 +587,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0028400769075",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0028400769228",
@@ -501,7 +599,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": "flamin-hot"
+   "flavour_family": "flamin-hot",
+   "photo": "off-0028400769228",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0028400770088",
@@ -511,7 +611,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0028400770088",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0028400791809",
@@ -521,7 +623,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0028400791809",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0028400796644",
@@ -531,7 +635,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0028400796644",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0028400809832",
@@ -541,7 +647,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0028400809832",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-00355643",
@@ -551,7 +659,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "bbq"
+   "flavour_family": "bbq",
+   "photo": "off-00355643",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-00355810",
@@ -561,7 +671,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-00355810",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-00355827",
@@ -571,7 +683,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-00355827",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-00355858",
@@ -581,7 +695,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-00355858",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0037578800800",
@@ -591,7 +707,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": "bbq"
+   "flavour_family": "bbq",
+   "photo": "off-0037578800800",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0038000846748",
@@ -614,7 +732,9 @@
     "trinidad-and-tobago",
     "united-states"
    ],
-   "flavour_family": "sour-cream-and-onion"
+   "flavour_family": "sour-cream-and-onion",
+   "photo": "off-0038000846748",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-00388290",
@@ -624,7 +744,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-00388290",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0041262286672",
@@ -634,7 +756,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": "bbq"
+   "flavour_family": "bbq",
+   "photo": "off-0041262286672",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0041262288706",
@@ -644,7 +768,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0041262288706",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0041780000118",
@@ -654,7 +780,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0041780000118",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0041780351012",
@@ -664,7 +792,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": "sour-cream-and-onion"
+   "flavour_family": "sour-cream-and-onion",
+   "photo": "off-0041780351012",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-00492676",
@@ -674,7 +804,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-00492676",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-00492720",
@@ -685,7 +817,9 @@
     "france",
     "united-kingdom"
    ],
-   "flavour_family": "salt-and-vinegar"
+   "flavour_family": "salt-and-vinegar",
+   "photo": "off-00492720",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-00517638",
@@ -695,7 +829,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-00517638",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-00558235",
@@ -705,7 +841,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-00558235",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0060410050910",
@@ -716,7 +854,9 @@
     "canada",
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0060410050910",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0060410061039",
@@ -727,7 +867,9 @@
     "canada",
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0060410061039",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0060410079492",
@@ -737,7 +879,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": "sour-cream-and-onion"
+   "flavour_family": "sour-cream-and-onion",
+   "photo": "off-0060410079492",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-00610162",
@@ -747,7 +891,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-00610162",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-00629102",
@@ -757,7 +903,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-00629102",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0066343152158",
@@ -768,7 +916,9 @@
     "canada",
     "united-states"
    ],
-   "flavour_family": "dill-pickle"
+   "flavour_family": "dill-pickle",
+   "photo": "off-0066343152158",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0071146005884",
@@ -778,7 +928,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0071146005884",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0071146006140",
@@ -788,7 +940,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0071146006140",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0071146007437",
@@ -798,7 +952,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0071146007437",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-00719469",
@@ -808,7 +964,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": "bbq"
+   "flavour_family": "bbq",
+   "photo": "off-00719469",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-00722803",
@@ -818,7 +976,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-00722803",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0072600008861",
@@ -828,7 +988,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0072600008861",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0072600031562",
@@ -838,7 +1000,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0072600031562",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0072600033771",
@@ -848,7 +1012,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0072600033771",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-00762724",
@@ -859,7 +1025,9 @@
     "france",
     "united-kingdom"
    ],
-   "flavour_family": "salt-and-vinegar"
+   "flavour_family": "salt-and-vinegar",
+   "photo": "off-00762724",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-00767736",
@@ -869,7 +1037,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-00767736",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-00767743",
@@ -880,7 +1050,9 @@
     "united-kingdom",
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-00767743",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0078742294988",
@@ -890,7 +1062,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0078742294988",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0078742354958",
@@ -900,7 +1074,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0078742354958",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0078742355023",
@@ -910,7 +1086,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": "bbq"
+   "flavour_family": "bbq",
+   "photo": "off-0078742355023",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-00798174",
@@ -920,7 +1098,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-00798174",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-00801539",
@@ -930,7 +1110,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-00801539",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-00833684",
@@ -940,7 +1122,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": "bbq"
+   "flavour_family": "bbq",
+   "photo": "off-00833684",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0084000199988",
@@ -950,7 +1134,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0084000199988",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0084114105974",
@@ -960,7 +1146,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0084114105974",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0084114108548",
@@ -971,7 +1159,9 @@
     "united-states",
     "world"
    ],
-   "flavour_family": "dill-pickle"
+   "flavour_family": "dill-pickle",
+   "photo": "off-0084114108548",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0084114113917",
@@ -983,7 +1173,9 @@
     "united-states",
     "world"
    ],
-   "flavour_family": "bbq"
+   "flavour_family": "bbq",
+   "photo": "off-0084114113917",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0084114903167",
@@ -993,7 +1185,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0084114903167",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-00898942",
@@ -1003,7 +1197,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-00898942",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-00917490",
@@ -1013,7 +1209,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-00917490",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-00917506",
@@ -1023,7 +1221,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-00917506",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-00939805",
@@ -1033,7 +1233,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-00939805",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-00954174",
@@ -1043,7 +1245,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-00954174",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-01061345",
@@ -1053,7 +1257,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-01061345",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-01062168",
@@ -1063,7 +1269,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-01062168",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-01141225",
@@ -1073,7 +1281,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "salt-and-vinegar"
+   "flavour_family": "salt-and-vinegar",
+   "photo": "off-01141225",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0194346570492",
@@ -1083,7 +1293,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0194346570492",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-03808306",
@@ -1093,7 +1305,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-03808306",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0539866008085",
@@ -1103,7 +1317,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0539866008085",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0708163261046",
@@ -1113,7 +1329,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0708163261046",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0708163261060",
@@ -1123,7 +1341,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0708163261060",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0850063756051",
@@ -1133,7 +1353,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0850063756051",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0850804008487",
@@ -1143,7 +1365,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0850804008487",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0853986008108",
@@ -1153,7 +1377,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-0853986008108",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0857776002673",
@@ -1163,7 +1389,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": "salt-and-vinegar"
+   "flavour_family": "salt-and-vinegar",
+   "photo": "off-0857776002673",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-0897399001028",
@@ -1173,7 +1401,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": "salt-and-vinegar"
+   "flavour_family": "salt-and-vinegar",
+   "photo": "off-0897399001028",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-11583271",
@@ -1183,7 +1413,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-11583271",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-13917821",
@@ -1193,7 +1425,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "cheese-and-onion"
+   "flavour_family": "cheese-and-onion",
+   "photo": "off-13917821",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-13918811",
@@ -1203,7 +1437,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "cheese-and-onion"
+   "flavour_family": "cheese-and-onion",
+   "photo": "off-13918811",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-14871252",
@@ -1213,7 +1449,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-14871252",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-20453923",
@@ -1223,7 +1461,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-20453923",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-20453930",
@@ -1233,7 +1473,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-20453930",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-20846077",
@@ -1243,7 +1485,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "prawn-cocktail"
+   "flavour_family": "prawn-cocktail",
+   "photo": "off-20846077",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-25334098",
@@ -1253,7 +1497,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-25334098",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-29214303",
@@ -1263,7 +1509,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "salt-and-vinegar"
+   "flavour_family": "salt-and-vinegar",
+   "photo": "off-29214303",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-29434411",
@@ -1273,7 +1521,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-29434411",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-29436637",
@@ -1283,7 +1533,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-29436637",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-36271474",
@@ -1293,7 +1545,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-36271474",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4018077005411",
@@ -1303,7 +1557,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "paprika"
+   "flavour_family": "paprika",
+   "photo": "off-4018077005411",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4056489248415",
@@ -1313,7 +1569,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-4056489248415",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4056489519911",
@@ -1323,7 +1581,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "paprika"
+   "flavour_family": "paprika",
+   "photo": "off-4056489519911",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4056489519997",
@@ -1333,7 +1593,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-4056489519997",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4056489520009",
@@ -1343,7 +1605,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-4056489520009",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4056489540045",
@@ -1353,7 +1617,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-4056489540045",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4056489540090",
@@ -1363,7 +1629,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-4056489540090",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4056489540120",
@@ -1373,7 +1641,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-4056489540120",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4056489559528",
@@ -1383,7 +1653,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-4056489559528",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4056489900979",
@@ -1393,7 +1665,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-4056489900979",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4056489901044",
@@ -1403,7 +1677,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-4056489901044",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4061459106695",
@@ -1413,7 +1689,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-4061459106695",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4061459764307",
@@ -1423,7 +1701,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-4061459764307",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4069365018873",
@@ -1433,7 +1713,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": "salt-and-vinegar"
+   "flavour_family": "salt-and-vinegar",
+   "photo": "off-4069365018873",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4088600007878",
@@ -1444,7 +1726,9 @@
     "ireland",
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-4088600007878",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4088600007885",
@@ -1454,7 +1738,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-4088600007885",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4088600165936",
@@ -1464,7 +1750,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "prawn-cocktail"
+   "flavour_family": "prawn-cocktail",
+   "photo": "off-4088600165936",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4088600165943",
@@ -1474,7 +1762,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-4088600165943",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4088600166018",
@@ -1484,7 +1774,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "salt-and-vinegar"
+   "flavour_family": "salt-and-vinegar",
+   "photo": "off-4088600166018",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4088600167138",
@@ -1494,7 +1786,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "prawn-cocktail"
+   "flavour_family": "prawn-cocktail",
+   "photo": "off-4088600167138",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4088600167145",
@@ -1504,7 +1798,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-4088600167145",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4088600167152",
@@ -1514,7 +1810,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "salt-and-vinegar"
+   "flavour_family": "salt-and-vinegar",
+   "photo": "off-4088600167152",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4088600167169",
@@ -1524,7 +1822,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "cheese-and-onion"
+   "flavour_family": "cheese-and-onion",
+   "photo": "off-4088600167169",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4088600167176",
@@ -1534,7 +1834,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-4088600167176",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4088600195162",
@@ -1544,7 +1846,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-4088600195162",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4088600195179",
@@ -1554,7 +1858,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-4088600195179",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4088600198392",
@@ -1564,7 +1870,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-4088600198392",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4088600206400",
@@ -1574,7 +1882,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-4088600206400",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4088600206417",
@@ -1584,7 +1894,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-4088600206417",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4088600213095",
@@ -1594,7 +1906,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-4088600213095",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4088600314945",
@@ -1604,7 +1918,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-4088600314945",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4088600365046",
@@ -1614,7 +1930,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-4088600365046",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4088600565354",
@@ -1624,7 +1942,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "bbq"
+   "flavour_family": "bbq",
+   "photo": "off-4088600565354",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4088600569093",
@@ -1634,7 +1954,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": "cheese-and-onion"
+   "flavour_family": "cheese-and-onion",
+   "photo": "off-4088600569093",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4099100032307",
@@ -1644,7 +1966,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-4099100032307",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4099100066852",
@@ -1654,7 +1978,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": "sour-cream-and-onion"
+   "flavour_family": "sour-cream-and-onion",
+   "photo": "off-4099100066852",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4099100069136",
@@ -1664,7 +1990,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-4099100069136",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4099100337174",
@@ -1674,7 +2002,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-4099100337174",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4718900948815",
@@ -1684,7 +2014,9 @@
    "countries": [
     "netherlands"
    ],
-   "flavour_family": "paprika"
+   "flavour_family": "paprika",
+   "photo": "off-4718900948815",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4800194115063",
@@ -1694,7 +2026,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-4800194115063",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-4901330513580",
@@ -1704,7 +2038,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-4901330513580",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000119126115",
@@ -1715,7 +2051,9 @@
     "france",
     "united-kingdom"
    ],
-   "flavour_family": "cheese-and-onion"
+   "flavour_family": "cheese-and-onion",
+   "photo": "off-5000119126115",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000119143020",
@@ -1725,7 +2063,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000119143020",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000119794819",
@@ -1735,7 +2075,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000119794819",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000128708579",
@@ -1745,7 +2087,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000128708579",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000128785587",
@@ -1755,7 +2099,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000128785587",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000128893510",
@@ -1765,7 +2111,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000128893510",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000169028247",
@@ -1775,7 +2123,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000169028247",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000169052860",
@@ -1785,7 +2135,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000169052860",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000169103777",
@@ -1795,7 +2147,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000169103777",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000237088296",
@@ -1805,7 +2159,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "prawn-cocktail"
+   "flavour_family": "prawn-cocktail",
+   "photo": "off-5000237088296",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000237117446",
@@ -1815,7 +2171,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000237117446",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000237117460",
@@ -1826,7 +2184,9 @@
     "ireland",
     "united-kingdom"
    ],
-   "flavour_family": "bbq"
+   "flavour_family": "bbq",
+   "photo": "off-5000237117460",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000237127773",
@@ -1836,7 +2196,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "salt-and-vinegar"
+   "flavour_family": "salt-and-vinegar",
+   "photo": "off-5000237127773",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000237128244",
@@ -1846,7 +2208,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "cheese-and-onion"
+   "flavour_family": "cheese-and-onion",
+   "photo": "off-5000237128244",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000237128251",
@@ -1856,7 +2220,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000237128251",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000237128268",
@@ -1866,7 +2232,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "cheese-and-onion"
+   "flavour_family": "cheese-and-onion",
+   "photo": "off-5000237128268",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000237128299",
@@ -1876,7 +2244,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000237128299",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000237128978",
@@ -1886,7 +2256,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000237128978",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000237129906",
@@ -1896,7 +2268,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000237129906",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000237129913",
@@ -1906,7 +2280,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000237129913",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000237129975",
@@ -1916,7 +2292,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000237129975",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000237130018",
@@ -1926,7 +2304,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000237130018",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000237130933",
@@ -1936,7 +2316,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000237130933",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000237131091",
@@ -1947,7 +2329,9 @@
     "ireland",
     "united-kingdom"
    ],
-   "flavour_family": "prawn-cocktail"
+   "flavour_family": "prawn-cocktail",
+   "photo": "off-5000237131091",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000237134580",
@@ -1957,7 +2341,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "bbq"
+   "flavour_family": "bbq",
+   "photo": "off-5000237134580",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000237135600",
@@ -1967,7 +2353,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000237135600",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000237138328",
@@ -1977,7 +2365,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "bbq"
+   "flavour_family": "bbq",
+   "photo": "off-5000237138328",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000237138342",
@@ -1987,7 +2377,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000237138342",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000237138380",
@@ -1997,7 +2389,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000237138380",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000237138403",
@@ -2007,7 +2401,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "salt-and-vinegar"
+   "flavour_family": "salt-and-vinegar",
+   "photo": "off-5000237138403",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000237138540",
@@ -2017,7 +2413,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000237138540",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000237138564",
@@ -2027,7 +2425,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000237138564",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000237138601",
@@ -2037,7 +2437,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000237138601",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000237138625",
@@ -2047,7 +2449,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000237138625",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000237138700",
@@ -2057,7 +2461,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000237138700",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000237139172",
@@ -2068,7 +2474,9 @@
     "ireland",
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000237139172",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000237139394",
@@ -2079,7 +2487,9 @@
     "ireland",
     "united-kingdom"
    ],
-   "flavour_family": "sour-cream-and-onion"
+   "flavour_family": "sour-cream-and-onion",
+   "photo": "off-5000237139394",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000237203033",
@@ -2089,7 +2499,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "salt-and-vinegar"
+   "flavour_family": "salt-and-vinegar",
+   "photo": "off-5000237203033",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000237205679",
@@ -2099,7 +2511,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000237205679",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328013602",
@@ -2109,7 +2523,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "cheese-and-onion"
+   "flavour_family": "cheese-and-onion",
+   "photo": "off-5000328013602",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328013626",
@@ -2119,7 +2535,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "salt-and-vinegar"
+   "flavour_family": "salt-and-vinegar",
+   "photo": "off-5000328013626",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328013961",
@@ -2129,7 +2547,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000328013961",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328015897",
@@ -2139,7 +2559,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "cheese-and-onion"
+   "flavour_family": "cheese-and-onion",
+   "photo": "off-5000328015897",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328015941",
@@ -2149,7 +2571,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000328015941",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328016467",
@@ -2159,7 +2583,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "bbq"
+   "flavour_family": "bbq",
+   "photo": "off-5000328016467",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328017891",
@@ -2169,7 +2595,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "salt-and-vinegar"
+   "flavour_family": "salt-and-vinegar",
+   "photo": "off-5000328017891",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328019406",
@@ -2179,7 +2607,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000328019406",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328020068",
@@ -2189,7 +2619,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000328020068",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328020112",
@@ -2199,7 +2631,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000328020112",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328022550",
@@ -2209,7 +2643,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000328022550",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328024165",
@@ -2219,7 +2655,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000328024165",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328025438",
@@ -2229,7 +2667,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000328025438",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328028941",
@@ -2240,7 +2680,9 @@
     "ireland",
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000328028941",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328028972",
@@ -2250,7 +2692,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000328028972",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328030838",
@@ -2260,7 +2704,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000328030838",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328035369",
@@ -2270,7 +2716,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000328035369",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328036526",
@@ -2280,7 +2728,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "cheese-and-onion"
+   "flavour_family": "cheese-and-onion",
+   "photo": "off-5000328036526",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328037837",
@@ -2290,7 +2740,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000328037837",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328039718",
@@ -2300,7 +2752,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000328039718",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328041803",
@@ -2310,7 +2764,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "paprika"
+   "flavour_family": "paprika",
+   "photo": "off-5000328041803",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328078458",
@@ -2320,7 +2776,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000328078458",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328080222",
@@ -2330,7 +2788,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000328080222",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328101460",
@@ -2340,7 +2800,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000328101460",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328123097",
@@ -2350,7 +2812,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000328123097",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328123301",
@@ -2361,7 +2825,9 @@
     "france",
     "united-kingdom"
    ],
-   "flavour_family": "paprika"
+   "flavour_family": "paprika",
+   "photo": "off-5000328123301",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328192871",
@@ -2371,7 +2837,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000328192871",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328197364",
@@ -2381,7 +2849,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000328197364",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328197876",
@@ -2391,7 +2861,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "off-5000328197876",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328200378",
@@ -2401,7 +2873,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "paprika"
+   "flavour_family": "paprika",
+   "photo": "off-5000328200378",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328270630",
@@ -2412,7 +2886,9 @@
     "italy",
     "united-kingdom"
    ],
-   "flavour_family": "salt-and-vinegar"
+   "flavour_family": "salt-and-vinegar",
+   "photo": "off-5000328270630",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328270715",
@@ -2422,7 +2898,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "cheese-and-onion"
+   "flavour_family": "cheese-and-onion",
+   "photo": "off-5000328270715",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328270890",
@@ -2433,7 +2911,9 @@
     "ireland",
     "united-kingdom"
    ],
-   "flavour_family": "prawn-cocktail"
+   "flavour_family": "prawn-cocktail",
+   "photo": "off-5000328270890",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328328812",
@@ -2443,7 +2923,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "flamin-hot"
+   "flavour_family": "flamin-hot",
+   "photo": "off-5000328328812",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328375618",
@@ -2454,7 +2936,9 @@
     "france",
     "united-kingdom"
    ],
-   "flavour_family": "salt-and-vinegar"
+   "flavour_family": "salt-and-vinegar",
+   "photo": "off-5000328375618",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328376240",
@@ -2464,7 +2948,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "prawn-cocktail"
+   "flavour_family": "prawn-cocktail",
+   "photo": "off-5000328376240",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328397160",
@@ -2474,7 +2960,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "flamin-hot"
+   "flavour_family": "flamin-hot",
+   "photo": "off-5000328397160",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328461755",
@@ -2485,7 +2973,9 @@
     "ireland",
     "united-kingdom"
    ],
-   "flavour_family": "salt-and-vinegar"
+   "flavour_family": "salt-and-vinegar",
+   "photo": "off-5000328461755",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328475905",
@@ -2495,7 +2985,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "salt-and-vinegar"
+   "flavour_family": "salt-and-vinegar",
+   "photo": "off-5000328475905",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328529233",
@@ -2506,7 +2998,9 @@
     "france",
     "united-kingdom"
    ],
-   "flavour_family": "cheese-and-onion"
+   "flavour_family": "cheese-and-onion",
+   "photo": "off-5000328529233",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328698823",
@@ -2516,7 +3010,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "cheese-and-onion"
+   "flavour_family": "cheese-and-onion",
+   "photo": "off-5000328698823",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328908137",
@@ -2526,7 +3022,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "paprika"
+   "flavour_family": "paprika",
+   "photo": "off-5000328908137",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5000328941653",
@@ -2536,7 +3034,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "paprika"
+   "flavour_family": "paprika",
+   "photo": "off-5000328941653",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5016451062134",
@@ -2546,7 +3046,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "salt-and-vinegar"
+   "flavour_family": "salt-and-vinegar",
+   "photo": "off-5016451062134",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5016451062578",
@@ -2556,7 +3058,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "prawn-cocktail"
+   "flavour_family": "prawn-cocktail",
+   "photo": "off-5016451062578",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5016451761129",
@@ -2566,7 +3070,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "cheese-and-onion"
+   "flavour_family": "cheese-and-onion",
+   "photo": "off-5016451761129",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5016451761167",
@@ -2576,7 +3082,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "prawn-cocktail"
+   "flavour_family": "prawn-cocktail",
+   "photo": "off-5016451761167",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5016451768012",
@@ -2586,7 +3094,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "cheese-and-onion"
+   "flavour_family": "cheese-and-onion",
+   "photo": "off-5016451768012",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5017764112059",
@@ -2599,7 +3109,9 @@
     "germany",
     "netherlands"
    ],
-   "flavour_family": "bbq"
+   "flavour_family": "bbq",
+   "photo": "off-5017764112059",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5039378004384",
@@ -2609,7 +3121,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "salt-and-vinegar"
+   "flavour_family": "salt-and-vinegar",
+   "photo": "off-5039378004384",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5039378004919",
@@ -2619,7 +3133,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "salt-and-vinegar"
+   "flavour_family": "salt-and-vinegar",
+   "photo": "off-5039378004919",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5051008181975",
@@ -2630,7 +3146,9 @@
     "ireland",
     "united-kingdom"
    ],
-   "flavour_family": "salt-and-vinegar"
+   "flavour_family": "salt-and-vinegar",
+   "photo": "off-5051008181975",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5053990161966",
@@ -2646,7 +3164,9 @@
     "romania",
     "united-kingdom"
    ],
-   "flavour_family": "bbq"
+   "flavour_family": "bbq",
+   "photo": "off-5053990161966",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5053990172160",
@@ -2657,7 +3177,9 @@
     "libya",
     "united-kingdom"
    ],
-   "flavour_family": "sour-cream-and-onion"
+   "flavour_family": "sour-cream-and-onion",
+   "photo": "off-5053990172160",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5060042642052",
@@ -2670,7 +3192,9 @@
     "switzerland",
     "united-kingdom"
    ],
-   "flavour_family": "paprika"
+   "flavour_family": "paprika",
+   "photo": "off-5060042642052",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5060042643509",
@@ -2682,7 +3206,9 @@
     "germany",
     "united-kingdom"
    ],
-   "flavour_family": "salt-and-vinegar"
+   "flavour_family": "salt-and-vinegar",
+   "photo": "off-5060042643509",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5060292308500",
@@ -2693,7 +3219,9 @@
     "france",
     "united-kingdom"
    ],
-   "flavour_family": "salt-and-vinegar"
+   "flavour_family": "salt-and-vinegar",
+   "photo": "off-5060292308500",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5061009831298",
@@ -2703,7 +3231,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "salt-and-vinegar"
+   "flavour_family": "salt-and-vinegar",
+   "photo": "off-5061009831298",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-51000005",
@@ -2713,7 +3243,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "cheese-and-onion"
+   "flavour_family": "cheese-and-onion",
+   "photo": "off-51000005",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-51000009",
@@ -2723,7 +3255,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "salt-and-vinegar"
+   "flavour_family": "salt-and-vinegar",
+   "photo": "off-51000009",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-51000012",
@@ -2733,7 +3267,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "prawn-cocktail"
+   "flavour_family": "prawn-cocktail",
+   "photo": "off-51000012",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-51000638",
@@ -2743,7 +3279,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "cheese-and-onion"
+   "flavour_family": "cheese-and-onion",
+   "photo": "off-51000638",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-51000646",
@@ -2754,7 +3292,9 @@
     "guernsey",
     "united-kingdom"
    ],
-   "flavour_family": "salt-and-vinegar"
+   "flavour_family": "salt-and-vinegar",
+   "photo": "off-51000646",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5414359911019",
@@ -2764,7 +3304,9 @@
    "countries": [
     "netherlands"
    ],
-   "flavour_family": "paprika"
+   "flavour_family": "paprika",
+   "photo": "off-5414359911019",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5414359922015",
@@ -2775,7 +3317,9 @@
     "belgium",
     "netherlands"
    ],
-   "flavour_family": "paprika"
+   "flavour_family": "paprika",
+   "photo": "off-5414359922015",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5414359931512",
@@ -2786,7 +3330,9 @@
     "france",
     "netherlands"
    ],
-   "flavour_family": "paprika"
+   "flavour_family": "paprika",
+   "photo": "off-5414359931512",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5414359962646",
@@ -2796,7 +3342,9 @@
    "countries": [
     "netherlands"
    ],
-   "flavour_family": "paprika"
+   "flavour_family": "paprika",
+   "photo": "off-5414359962646",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5900259130686",
@@ -2807,7 +3355,9 @@
     "lithuania",
     "united-kingdom"
    ],
-   "flavour_family": "bbq"
+   "flavour_family": "bbq",
+   "photo": "off-5900259130686",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5900259353276",
@@ -2818,7 +3368,9 @@
     "hungary",
     "united-kingdom"
    ],
-   "flavour_family": "ketchup"
+   "flavour_family": "ketchup",
+   "photo": "off-5900259353276",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5905187114746",
@@ -2829,7 +3381,9 @@
     "poland",
     "united-kingdom"
    ],
-   "flavour_family": "paprika"
+   "flavour_family": "paprika",
+   "photo": "off-5905187114746",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-5941000031944",
@@ -2839,7 +3393,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "paprika"
+   "flavour_family": "paprika",
+   "photo": "off-5941000031944",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-6559066948770",
@@ -2850,7 +3406,9 @@
     "belgium",
     "netherlands"
    ],
-   "flavour_family": "paprika"
+   "flavour_family": "paprika",
+   "photo": "off-6559066948770",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-7500478030309",
@@ -2860,7 +3418,9 @@
    "countries": [
     "mexico"
    ],
-   "flavour_family": "flamin-hot"
+   "flavour_family": "flamin-hot",
+   "photo": "off-7500478030309",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-7501011159266",
@@ -2870,7 +3430,9 @@
    "countries": [
     "mexico"
    ],
-   "flavour_family": "flamin-hot"
+   "flavour_family": "flamin-hot",
+   "photo": "off-7501011159266",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-8710398159496",
@@ -2880,7 +3442,9 @@
    "countries": [
     "netherlands"
    ],
-   "flavour_family": "paprika"
+   "flavour_family": "paprika",
+   "photo": "off-8710398159496",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-8710398307583",
@@ -2890,7 +3454,9 @@
    "countries": [
     "netherlands"
    ],
-   "flavour_family": "paprika"
+   "flavour_family": "paprika",
+   "photo": "off-8710398307583",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-8710398500434",
@@ -2901,7 +3467,9 @@
     "belgium",
     "netherlands"
    ],
-   "flavour_family": "paprika"
+   "flavour_family": "paprika",
+   "photo": "off-8710398500434",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-8710398507006",
@@ -2913,7 +3481,9 @@
     "france",
     "netherlands"
    ],
-   "flavour_family": "paprika"
+   "flavour_family": "paprika",
+   "photo": "off-8710398507006",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-8710398524195",
@@ -2923,7 +3493,9 @@
    "countries": [
     "netherlands"
    ],
-   "flavour_family": "paprika"
+   "flavour_family": "paprika",
+   "photo": "off-8710398524195",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-8710398525918",
@@ -2934,7 +3506,9 @@
     "belgium",
     "netherlands"
    ],
-   "flavour_family": "paprika"
+   "flavour_family": "paprika",
+   "photo": "off-8710398525918",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-8710398528889",
@@ -2944,7 +3518,9 @@
    "countries": [
     "netherlands"
    ],
-   "flavour_family": "paprika"
+   "flavour_family": "paprika",
+   "photo": "off-8710398528889",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-8710398530097",
@@ -2954,7 +3530,9 @@
    "countries": [
     "netherlands"
    ],
-   "flavour_family": "flamin-hot"
+   "flavour_family": "flamin-hot",
+   "photo": "off-8710398530097",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-8710871355124",
@@ -2964,7 +3542,9 @@
    "countries": [
     "netherlands"
    ],
-   "flavour_family": "paprika"
+   "flavour_family": "paprika",
+   "photo": "off-8710871355124",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-8718781203375",
@@ -2974,7 +3554,9 @@
    "countries": [
     "netherlands"
    ],
-   "flavour_family": "bbq"
+   "flavour_family": "bbq",
+   "photo": "off-8718781203375",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-8718906948655",
@@ -2984,7 +3566,9 @@
    "countries": [
     "netherlands"
    ],
-   "flavour_family": "paprika"
+   "flavour_family": "paprika",
+   "photo": "off-8718906948655",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-8718906948730",
@@ -2994,7 +3578,9 @@
    "countries": [
     "netherlands"
    ],
-   "flavour_family": "paprika"
+   "flavour_family": "paprika",
+   "photo": "off-8718906948730",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-8718989031183",
@@ -3004,7 +3590,9 @@
    "countries": [
     "netherlands"
    ],
-   "flavour_family": "paprika"
+   "flavour_family": "paprika",
+   "photo": "off-8718989031183",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-8719587110720",
@@ -3014,7 +3602,9 @@
    "countries": [
     "netherlands"
    ],
-   "flavour_family": "paprika"
+   "flavour_family": "paprika",
+   "photo": "off-8719587110720",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-8964002346677",
@@ -3024,7 +3614,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "bbq"
+   "flavour_family": "bbq",
+   "photo": "off-8964002346677",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "off-9000159161660",
@@ -3034,7 +3626,9 @@
    "countries": [
     "netherlands"
    ],
-   "flavour_family": "paprika"
+   "flavour_family": "paprika",
+   "photo": "off-9000159161660",
+   "photo_host": "openfoodfacts"
   },
   {
    "id": "pringles-original",
@@ -3045,7 +3639,9 @@
     "united-states",
     "bolivia"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "pringles-original",
+   "photo_host": "other"
   },
   {
    "id": "ruffles-original",
@@ -3055,7 +3651,9 @@
    "countries": [
     "united-states"
    ],
-   "flavour_family": null
+   "flavour_family": null,
+   "photo": "ruffles-original",
+   "photo_host": "other"
   },
   {
    "id": "walkers-salt-and-vinegar",
@@ -3065,7 +3663,9 @@
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "salt-and-vinegar"
+   "flavour_family": "salt-and-vinegar",
+   "photo": "walkers-salt-vinegar",
+   "photo_host": "other"
   }
  ],
  "brands": [

@@ -39,8 +39,22 @@ function pick(products) {
   return out;
 }
 
+// Photo cards when every shown chip has a photo; otherwise the plain link grid.
+function grid(shown) {
+  if (!shown.every((p) => p.photo)) {
+    return `<div class="cp-explore-grid">${shown.map((p) => `<a href="${p.url}" class="cp-explore-link">${esc(p.name)}</a>`).join('')}</div>`;
+  }
+  const hosts = new Set(shown.map((p) => p.photo_host));
+  const credit = hosts.has('openfoodfacts')
+    ? 'Photos: <a href="https://world.openfoodfacts.org/" target="_blank" rel="noopener">Open Food Facts</a> contributors, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>' + (hosts.size > 1 ? ', and others' : '') + '. Full credit on each chip page.'
+    : 'Photo credits are on each chip page.';
+  return `<div class="chip-cards">${shown.map((p) => `<a href="${p.url}" class="chip-card"><img src="/assets/photos/${p.photo}-480.webp" alt="${esc(p.name)}" width="240" height="180" loading="lazy" decoding="async"><span>${esc(p.name)}</span></a>`).join('')}</div>
+      <p class="chip-cards-credit">${credit}</p>`;
+}
+
 function section({ id, heading, lead, products, brands }) {
-  const shown = pick(products);
+  const withPhoto = products.filter((p) => p.photo);
+  const shown = pick(withPhoto.length >= Math.min(6, products.length) ? withPhoto : products);
   const more = products.length > shown.length
     ? `Showing ${shown.length} of ${products.length}. `
     : '';
@@ -51,7 +65,7 @@ function section({ id, heading, lead, products, brands }) {
     <section class="cp-section" id="${id}">
       <h2>${heading}</h2>
       <p>${lead}</p>
-      <div class="cp-explore-grid">${shown.map((p) => `<a href="${p.url}" class="cp-explore-link">${esc(p.name)}</a>`).join('')}</div>${brandRow}
+      ${grid(shown)}${brandRow}
       <p style="margin-top:1rem">${more}<a href="/chips/">Search the full chip database &#8594;</a></p>
     </section>
 `;

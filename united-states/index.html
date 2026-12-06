@@ -8,6 +8,16 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-DNNP35ZL09');
+  /* Affiliate clicks -> GA4 event 'affiliate_click' (shop, link_text, page) */
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a || !a.hostname || a.hostname === location.hostname) return;
+    var h = a.hostname.replace(/^www\./, '');
+    var sponsored = a.relList && a.relList.contains('sponsored');
+    if (!sponsored && !/amazon\.|amzn\.to|awin1|daebak|universalyums|bol\.com|mexicrate|bokksu|snackcrate|tokyotreat|sakuraco|japancandystore/.test(h)) return;
+    if (h === 'awin1.com') { var m = a.href.match(/awinmid=(\d+)/); h = 'awin-' + (m ? m[1] : 'unknown'); }
+    gtag('event', 'affiliate_click', { shop: h, link_text: (a.textContent || '').trim().slice(0, 80), page: location.pathname, transport_type: 'beacon' });
+  }, true);
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -140,6 +150,8 @@
     <span class="cp-region">North America</span>
   </div>
   <div class="cp-body">
+    <p class="xmas-strip" data-until="2026-12-25"><span aria-hidden="true">&#127876;</span> Buying for a chip lover? <a href="/christmas-chip-gifts-2026/">Christmas chip gift guide &#8594;</a></p>
+    <script>(function(s){if(s&&new Date().toISOString().slice(0,10)>=s.getAttribute('data-until'))s.remove()})(document.currentScript.previousElementSibling)</script>
     <section class="cp-glance" id="at-a-glance" aria-labelledby="glance-title">
       <h2 id="glance-title">At a Glance: Chips in the United States</h2>
       <dl class="cp-glance-grid">
@@ -211,7 +223,8 @@
     <section class="cp-section" id="chip-database">
       <h2>Chips Sold in the United States: From Our Database</h2>
       <p>101 chips in our database are recorded as sold in the United States. Each page lists the ingredients, pack size and barcode, with sources. Check the pack; recipes change.</p>
-      <div class="cp-explore-grid"><a href="/chips/lays/baked-not-fried-roasted-garlic-and-herbs/" class="cp-explore-link">Lay's Baked Not Fried - Roasted Garlic Herbs</a><a href="/chips/trader-joes/bbq-flavored-potato-chips/" class="cp-explore-link">Trader Joe's BBQ Flavored Potato Chips</a><a href="/chips/ruffles/cheddar-and-sour-cream-090179/" class="cp-explore-link">Ruffles Cheddar Sour Cream</a><a href="/chips/cape-cod/kettle-cooked-potato-chips/" class="cp-explore-link">CAPE COD Kettle Cooked Potato Chips</a><a href="/chips/clancys/avocado-oil-sea-salt-and-vinegar-kettle-cooked-p/" class="cp-explore-link">Clancy's Avocado Oil Sea Salt Vinegar Kettle Cooked Potato Chips</a><a href="/chips/calbee/honey-butter-potato-chips/" class="cp-explore-link">Calbee Honey Butter Potato Chips</a><a href="/chips/great-value/barbecue-potato-chips/" class="cp-explore-link">Great Value Barbecue Potato Chips</a><a href="/chips/herrs/mozzarella-sticks-and-marinara/" class="cp-explore-link">Herr’s Mozzarella Sticks Marinara</a><a href="/chips/miss-vickies/sea-salt/" class="cp-explore-link">Miss Vickie's Sea Salt</a><a href="/chips/pringles/original/" class="cp-explore-link">Pringles Original</a><a href="/chips/boulder-canyon/avocado-oil-spicy-green-chili-kettle-style-potat-261046/" class="cp-explore-link">Boulder Canyon Avocado Oil Spicy Green Chili Kettle Style Potato Chips</a><a href="/chips/cheetos/cheetos-crunchy/" class="cp-explore-link">Cheetos Crunchy</a></div>
+      <div class="chip-cards"><a href="/chips/lays/baked-not-fried-roasted-garlic-and-herbs/" class="chip-card"><img src="/assets/photos/off-0028400796644-480.webp" alt="Lay's Baked Not Fried - Roasted Garlic Herbs" width="240" height="180" loading="lazy" decoding="async"><span>Lay's Baked Not Fried - Roasted Garlic Herbs</span></a><a href="/chips/trader-joes/bbq-flavored-potato-chips/" class="chip-card"><img src="/assets/photos/off-00833684-480.webp" alt="Trader Joe's BBQ Flavored Potato Chips" width="240" height="180" loading="lazy" decoding="async"><span>Trader Joe's BBQ Flavored Potato Chips</span></a><a href="/chips/ruffles/cheddar-and-sour-cream-090179/" class="chip-card"><img src="/assets/photos/off-0028400090179-480.webp" alt="Ruffles Cheddar Sour Cream" width="240" height="180" loading="lazy" decoding="async"><span>Ruffles Cheddar Sour Cream</span></a><a href="/chips/cape-cod/kettle-cooked-potato-chips/" class="chip-card"><img src="/assets/photos/off-0020685000744-480.webp" alt="CAPE COD Kettle Cooked Potato Chips" width="240" height="180" loading="lazy" decoding="async"><span>CAPE COD Kettle Cooked Potato Chips</span></a><a href="/chips/clancys/avocado-oil-sea-salt-and-vinegar-kettle-cooked-p/" class="chip-card"><img src="/assets/photos/off-4069365018873-480.webp" alt="Clancy's Avocado Oil Sea Salt Vinegar Kettle Cooked Potato Chips" width="240" height="180" loading="lazy" decoding="async"><span>Clancy's Avocado Oil Sea Salt Vinegar Kettle Cooked Potato Chips</span></a><a href="/chips/calbee/honey-butter-potato-chips/" class="chip-card"><img src="/assets/photos/off-0071146007437-480.webp" alt="Calbee Honey Butter Potato Chips" width="240" height="180" loading="lazy" decoding="async"><span>Calbee Honey Butter Potato Chips</span></a><a href="/chips/great-value/barbecue-potato-chips/" class="chip-card"><img src="/assets/photos/off-0078742355023-480.webp" alt="Great Value Barbecue Potato Chips" width="240" height="180" loading="lazy" decoding="async"><span>Great Value Barbecue Potato Chips</span></a><a href="/chips/herrs/mozzarella-sticks-and-marinara/" class="chip-card"><img src="/assets/photos/off-0072600033771-480.webp" alt="Herr’s Mozzarella Sticks Marinara" width="240" height="180" loading="lazy" decoding="async"><span>Herr’s Mozzarella Sticks Marinara</span></a><a href="/chips/miss-vickies/sea-salt/" class="chip-card"><img src="/assets/photos/off-0028400009973-480.webp" alt="Miss Vickie's Sea Salt" width="240" height="180" loading="lazy" decoding="async"><span>Miss Vickie's Sea Salt</span></a><a href="/chips/pringles/original/" class="chip-card"><img src="/assets/photos/pringles-original-480.webp" alt="Pringles Original" width="240" height="180" loading="lazy" decoding="async"><span>Pringles Original</span></a><a href="/chips/boulder-canyon/avocado-oil-spicy-green-chili-kettle-style-potat-261046/" class="chip-card"><img src="/assets/photos/off-0708163261046-480.webp" alt="Boulder Canyon Avocado Oil Spicy Green Chili Kettle Style Potato Chips" width="240" height="180" loading="lazy" decoding="async"><span>Boulder Canyon Avocado Oil Spicy Green Chili Kettle Style Potato Chips</span></a><a href="/chips/cheetos/cheetos-crunchy/" class="chip-card"><img src="/assets/photos/off-0028400768917-480.webp" alt="Cheetos Crunchy" width="240" height="180" loading="lazy" decoding="async"><span>Cheetos Crunchy</span></a></div>
+      <p class="chip-cards-credit">Photos: <a href="https://world.openfoodfacts.org/" target="_blank" rel="noopener">Open Food Facts</a> contributors, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>, and others. Full credit on each chip page.</p>
       <p style="margin-top:1rem"><strong>Brand pages:</strong> <a href="/brands/lays/">Lay's</a>, <a href="/brands/trader-joes/">Trader Joe's</a>, <a href="/brands/ruffles/">Ruffles</a>, <a href="/brands/cape-cod/">Cape Cod</a>, <a href="/brands/clancys/">Clancys</a>, <a href="/brands/calbee/">Calbee</a>, <a href="/brands/great-value/">Great Value</a>, <a href="/brands/herrs/">Herrs</a>, <a href="/brands/miss-vickies/">Miss Vickies</a>, <a href="/brands/pringles/">Pringles</a></p>
       <p style="margin-top:1rem">Showing 12 of 101. <a href="/chips/">Search the full chip database &#8594;</a></p>
     </section>
@@ -255,6 +268,14 @@
         <p>Fredric Baur, the Procter &amp; Gamble chemist who designed the Pringles can, was so proud of it that when he died in 2008 his family buried part of his ashes in one.</p>
       </div>
     </section>
+    <nav class="next-steps" aria-label="Where next">
+      <h2>Where next?</h2>
+      <div class="next-steps-grid">
+        <a href="/canada/" class="next-step"><span class="next-step-icon" aria-hidden="true">🇨🇦</span><span class="next-step-title">Chips in Canada</span><span class="next-step-line">A neighbour with its own brands and flavours</span></a>
+        <a href="/spiciest-chips/" class="next-step"><span class="next-step-icon" aria-hidden="true">&#127798;&#65039;</span><span class="next-step-title">The Spice Ladder</span><span class="next-step-line">Eleven spicy chips ranked by heat</span></a>
+        <a href="/which-chip-are-you/" class="next-step"><span class="next-step-icon" aria-hidden="true">&#10067;</span><span class="next-step-title">Which chip are you?</span><span class="next-step-line">A one-minute quiz</span></a>
+      </div>
+    </nav>
 
     <section class="cp-section cp-faq" id="faq">
       <h2>FAQ: Potato Chips in the United States</h2>
