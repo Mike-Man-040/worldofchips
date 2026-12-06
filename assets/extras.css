@@ -99,3 +99,15 @@
 .chip-cards-credit{font-size:.75rem;color:var(--muted,#8B7355);margin-top:.5rem}
 @media (max-width:640px){.chip-cards{grid-template-columns:repeat(2,1fr)}}
 .chip-cards-credit a{color:inherit}
+
+/* Printing (6 Dec 2026): worksheets print clean. */
+.answers summary{cursor:pointer;font-weight:700;color:var(--gold-dark,#A0701C)}
+@media print{
+  nav.nav,footer,.woc-share,.cp-cta,.cp-crumbs,.cp-back,nav.cp-section,.nl,.xmas-strip,.print-hide,.next-steps,#faq{display:none!important}
+  body,.cp-body{background:#fff!important;color:#000!important}
+  .cp-hero{background:#fff!important;color:#000!important;padding:.5rem 0!important}
+  .cp-hero *{color:#000!important}
+  .sb-table td,.sb-table th{border:1px solid #999!important}
+  .sb-table-wrap,table{break-inside:avoid}
+  #unit-price,#discuss{break-before:page}
+}

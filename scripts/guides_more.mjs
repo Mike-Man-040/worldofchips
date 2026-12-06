@@ -722,5 +722,101 @@ var m=location.search.match(/[?&]r=([a-z-]+)/);if(m)show(m[1],false);})();`;
     sources: [HP, REG, PARMCASE, FETACASE, FETAEC, CHAMP],
     related: [['sweden', '🇸🇪 Chips in Sweden'], ['italy', '🇮🇹 Chips in Italy'], ['flavors/cheese-and-onion', '🧀 Cheese &amp; onion'], ['flavors/dill-pickle', '🥒 Dill pickle'], ['flavors', '🌍 All chip flavours']] };
 
-  return [...hubAndRecipe, ...cluster.map((g) => ({ ...CK, ...g })), spice, flavorIndex, ...flavorPages, calendar, halloween, quiz, submit, pringlesPage({ esc, ROOT, CK }), shrink, study, parmesan].map((g) => ({ ...CK, ...g }));
+  // ---------- classroom page (6 Dec 2026): for teachers, no affiliate links ----------
+  const PI = (() => {
+    const lines = fs.readFileSync(path.join(ROOT, 'data', 'pringles_index_2026-10.csv'), 'utf8').trim().split('\n');
+    const head = lines[0].split(',');
+    const rows = lines.slice(1).map((l) => { const v = l.match(/("([^"]|"")*"|[^,]*)(,|$)/g).map((x) => x.replace(/,$/, '').replace(/^"|"$/g, '')); return Object.fromEntries(head.map((h, i) => [h, v[i]])); });
+    return (c) => rows.find((r) => r.country === c);
+  })();
+  const SYM = { USD: '$', GBP: '£', AUD: 'A$', EUR: '€', MXN: 'MX$' };
+  const mathRows = ['United States', 'United Kingdom', 'France', 'Australia', 'Mexico'].map((c) => {
+    const r = PI(c); const price = +r.local_price, g = +r.pack_grams, fx = +r.fx_local_per_usd;
+    const per100 = price / g * 100, usd = per100 / fx;
+    return { c, cur: r.currency, sym: SYM[r.currency], price, g, fx, per100, usd };
+  });
+  const ranked = [...mathRows].sort((a, b) => b.usd - a.usd);
+  const money = (sym, v) => `${sym}${v.toFixed(2)}`;
+  const MAP_ROWS = [
+    ['Canada', 'Ketchup', 'North America'], ['Mexico', 'Esquites (street-corn flavour)', 'North America'], ['Peru', 'Papas Nativas (native Andean potatoes)', 'South America'],
+    ['United Kingdom', 'Marmite', 'Europe'], ['Germany', 'Currywurst', 'Europe'], ['Spain', 'Iberian Ham', 'Europe'], ['Egypt', 'Kebab', 'Africa'],
+    ['India', 'Chaat Chaska', 'Asia'], ['South Korea', 'Honey Butter', 'Asia'], ['Japan', 'Wasabi', 'Asia'], ['Australia', 'Honey Soy Chicken', 'Oceania'],
+  ];
+  const classroom = { slug: 'chips-around-the-world-classroom', flag: '🏫', crumb: 'For Teachers', checked: '2026-12-06', checkedLabel: '6 December 2026', checkedVerb: 'Updated', disc: false,
+    h1: 'Chips Around the World: Free Classroom Activities',
+    title: 'Chips Around the World: Free Lesson Ideas | World of Chips',
+    desc: 'Three free, printable classroom activities about potato chips around the world: a flavour map hunt, a unit-price maths task with real Pringles prices from five countries, and discussion questions. With answers.',
+    introDark: 'Three printable activities for ages 9 to 14: geography, maths and culture, using real data from 28 countries.',
+    intro: 'Potato chips are sold almost everywhere, but the flavours change from country to country, and so does the price of the same can. That makes them a friendly way into geography, unit prices and culture. Below are three activities for pupils aged about 9 to 14, each 15 to 30 minutes, with answers at the end. They are free to print and copy for classroom use, with no sign-up. This page has no shop links.',
+    sections: [],
+    body: `
+    <p class="print-hide"><button type="button" class="btn-primary" onclick="window.print()">&#128424; Print the worksheets</button></p>
+    <section class="cp-section" id="map-hunt">
+      <h2>Activity 1: The Flavour Map Hunt (geography, 20 minutes)</h2>
+      <p>Each country below sells a chip flavour you are unlikely to find anywhere else. Give pupils a blank world map, such as the free <a href="https://commons.wikimedia.org/wiki/File:BlankMap-World.svg" target="_blank" rel="noopener">blank world map on Wikimedia Commons</a>.</p>
+      <ol class="sb-list">
+        <li>Find each country and colour it in. Write the flavour next to it.</li>
+        <li>Which continent has the most countries on the list?</li>
+        <li>Choose one flavour you don&#8217;t know. Find out what the food is and where it comes from.</li>
+        <li>Invent a chip flavour for where you live. Which local food would you choose, and why?</li>
+      </ol>
+      <div class="sb-table-wrap">
+      <table class="sb-table">
+        <thead><tr><th scope="col">Country</th><th scope="col">A flavour sold there</th><th scope="col">Continent</th></tr></thead>
+        <tbody>
+          ${MAP_ROWS.map(([c, f]) => `<tr><td>${esc(c)}</td><td>${esc(f)}</td><td>&nbsp;</td></tr>`).join('\n          ')}
+        </tbody>
+      </table>
+      </div>
+      <p class="sb-muted">Flavours from our country guides, such as <a href="/canada/">Canada</a>, <a href="/japan/">Japan</a> and <a href="/egypt/">Egypt</a>.</p>
+    </section>
+    <section class="cp-section" id="unit-price">
+      <h2>Activity 2: Same Can, Different Price (maths, 25 minutes)</h2>
+      <p>A can of Pringles Original is sold in many countries, but cans come in different sizes and prices are in different currencies. To compare fairly, work out the price of 100 grams, then change it into US dollars.</p>
+      <div class="sb-table-wrap">
+      <table class="sb-table">
+        <thead><tr><th scope="col">Country</th><th scope="col">Price of one can</th><th scope="col">Can size</th><th scope="col">1 US dollar =</th><th scope="col">Price per 100 g</th><th scope="col">In US dollars</th></tr></thead>
+        <tbody>
+          ${mathRows.map((r) => `<tr><td>${esc(r.c)}</td><td>${esc(r.sym)}${r.price.toFixed(2)}</td><td>${r.g} g</td><td>${r.fx.toFixed(4)} ${esc(r.cur)}</td><td>&nbsp;</td><td>&nbsp;</td></tr>`).join('\n          ')}
+        </tbody>
+      </table>
+      </div>
+      <ol class="sb-list">
+        <li><strong>Price per 100 g</strong> = price &#247; can size &#215; 100. Round to 2 decimal places.</li>
+        <li><strong>In US dollars</strong> = price per 100 g &#247; the exchange rate.</li>
+        <li>Rank the five countries from most to least expensive.</li>
+        <li>Discuss: why might the same product cost more in one country than another? Think about taxes, importing, shop prices and wages.</li>
+      </ol>
+      <p class="sb-muted">Prices are regular shelf prices from our <a href="/pringles-index/">Pringles Index</a> (October 2026 edition, prices checked 27&#8211;29 October 2026), with the exchange rates used there. Prices change; the method is the point.</p>
+    </section>
+    <section class="cp-section" id="discuss">
+      <h2>Activity 3: Why Do Flavours Differ? (culture, 15 to 30 minutes)</h2>
+      <ul class="sb-list">
+        <li><strong>Warm-up:</strong> take the one-minute quiz <a href="/which-chip-are-you/">Which country&#8217;s chip are you?</a> as a class.</li>
+        <li>Several flavours on the map are named after a dish: currywurst, esquites, kebab. Why would a chip company copy a famous local dish?</li>
+        <li>Peru&#8217;s flavour is about the potatoes themselves. What does that tell you about where potatoes come from?</li>
+        <li>For older pupils: <a href="/whats-in-a-bag-of-chips/">What&#8217;s in a bag of chips?</a> compares ingredient labels in four countries, and <a href="/shrinkflation/">Shrinkflation</a> shows packs getting smaller. Ask: what can a label tell you, and what can&#8217;t it?</li>
+      </ul>
+    </section>
+    <section class="cp-section" id="answers">
+      <h2>Answers</h2>
+      <details class="answers">
+        <summary>Show the answers</summary>
+        <p><strong>Activity 1.</strong> ${MAP_ROWS.map(([c, , k]) => `${esc(c)}: ${k}`).join('; ')}. Asia and Europe have three countries each; North America has two.</p>
+        <p><strong>Activity 2.</strong></p>
+        <ul class="sb-list">
+          ${mathRows.map((r) => `<li>${esc(r.c)}: ${esc(r.sym)}${r.price.toFixed(2)} &#247; ${r.g} &#215; 100 = ${money(r.sym, r.per100)} per 100 g; ${money(r.sym, r.per100)} &#247; ${r.fx.toFixed(4)} = ${money('$', r.usd)}</li>`).join('\n          ')}
+        </ul>
+        <p>Most to least expensive: ${ranked.map((r) => `${esc(r.c)} (${money('$', r.usd)})`).join(', ')}.</p>
+      </details>
+    </section>`,
+    faqs: [
+      ['Can I print and copy these activities?', 'Yes. They are free to print and copy for classroom use. A link back to this page is appreciated.'],
+      ['What age are the activities for?', 'They are written for pupils aged about 9 to 14. Activity 2 suits pupils who can divide decimals; younger pupils can do just the price-per-100-grams step.'],
+      ['Where do the figures come from?', 'The flavours come from our country guides and the prices from the World of Chips Pringles Index, October 2026 edition, which lists the shop and date for every price.'],
+    ],
+    sources: [],
+    related: [['which-chip-are-you', '❓ Chip quiz'], ['pringles-index', '📊 Pringles Index'], ['flavors', '🌍 Chip flavours'], ['whats-in-a-bag-of-chips', '🧪 What’s in a bag?']],
+  };
+  return [...hubAndRecipe, ...cluster.map((g) => ({ ...CK, ...g })), spice, flavorIndex, ...flavorPages, calendar, halloween, quiz, submit, pringlesPage({ esc, ROOT, CK }), shrink, study, parmesan, classroom].map((g) => ({ ...CK, ...g }));
 }
