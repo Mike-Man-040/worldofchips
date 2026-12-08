@@ -15,7 +15,7 @@ NEWS_CATEGORIES = {"Industry", "New Flavor", "Safety Recall", "Innovation", "Sus
 NEWS_FIELDS = ("id", "date", "title", "summary", "category", "source_name", "source_url")
 # Pages whose daebak.co links must use our referral (sca_ref) link.
 DAEBAK_PAGES = {"south-korea", "best-korean-chips-to-buy-online", "snack-boxes", "christmas-chip-gifts-2026", "christmas-snack-box-comparison-2026"}
-AFFILIATE_BRANDS = {"bokksu", "tokyotreat", "sakuraco", "japancrate", "daebak", "japancandystore", "universalyums", "mexicrate", "snackcrate", "bol"}
+AFFILIATE_BRANDS = {"bokksu", "tokyotreat", "sakuraco", "japancrate", "daebak", "japancandystore", "universalyums", "mexicrate", "snackcrate", "bol", "paku"}
 VOID = {"area","base","br","col","embed","hr","img","input","link","meta","source","track","wbr"}
 
 

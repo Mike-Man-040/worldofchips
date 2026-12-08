@@ -18,15 +18,17 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { photoFigure, ogPhoto, shareRow, PHOTO_CSS_LINK } from './photos.mjs';
-import { UNIVERSAL_YUMS_AWIN, AWIN_REL, YUMS_BOX_CSS, yumsBox, DAEBAK_LINK, DAEBAK_REL, bolBox } from './affiliate_tags.mjs';
+import { UNIVERSAL_YUMS_AWIN, AWIN_REL, YUMS_BOX_CSS, yumsBox, DAEBAK_LINK, DAEBAK_REL, PAKU_URL, PAKU_REL, bolBox } from './affiliate_tags.mjs';
 
 process.on('uncaughtException', (e) => { console.error(`build_snack_boxes: ${e.message}`); process.exit(1); });
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://worldofchips.com';
 const CHECK = process.argv.includes('--check');
-const LAST_CHECKED = '2026-10-18'; // ISO date the facts below were verified
+const LAST_CHECKED = '2026-10-18'; // ISO date the subscription-box facts below were verified
 const LAST_CHECKED_LABEL = 'October 2026';
+const PAGE_UPDATED = '2026-12-08'; // Paku Mystery Box added; other boxes stay on LAST_CHECKED
+const PAGE_UPDATED_LABEL = '8 December 2026';
 const AMAZON_TAG = 'worldofchips-20';
 
 // ---------- helpers ----------
@@ -132,6 +134,20 @@ const BOXES = [
     bestFor: 'Families and curious snackers in the US or Canada who want variety beyond Asia at a low entry price.',
     sources: ['https://www.universalyums.com/', 'https://www.universalyums.com/join', 'https://www.universalyums.com/faq'],
   },
+  {
+    id: 'paku', name: 'Paku Mystery Box', affiliate: 'paku', url: PAKU_URL, rel: PAKU_REL, flag: '🇺🇸',
+    checkedLabel: PAGE_UPDATED_LABEL,
+    tagline: 'One-time box of full-size Japanese and Taiwanese snacks, shipped from New York. No subscription',
+    focus: 'One-time Japanese &amp; Taiwanese snacks', chips: 'Usually (chips or other savory snacks)', chipScore: 1,
+    items: 'Varies (full-size surprise mix)',
+    priceFrom: '$29.99', priceTo: '$29.99', cadence: 'one-time, no subscription',
+    plans: [['One box', '$29.99']],
+    shipEU: 'No (US only)', shipEUCost: 'n/a', shipUS: '$5.99 below $49; free to the US mainland at $49+',
+    inside: 'A one-time surprise mix of full-size Japanese and Taiwanese snacks and candy, packed in New York by Paku, a New York shop for Japanese and Asian snacks. A box usually includes chips or other savory snacks, chocolate, cookies or biscuits, and candy, gummies or jelly. Some boxes also include a drink. How many items are inside varies, and the mix can&#8217;t be chosen or swapped. Nothing renews. Paku says the mystery box isn&#8217;t suitable for food allergies, because the contents aren&#8217;t known ahead of time.',
+    shipping: 'Ships from New York to US addresses only. No international shipping, and no P.O. boxes or APO/FPO addresses. Shipping to the US mainland is $5.99 below $49, so one $29.99 box is $5.99, and free on orders of $49 or more (two boxes qualify). Hawaii, Alaska, Puerto Rico and US territories ship at carrier rates. Order by Tuesday 15 December 2026 for Christmas delivery to most US addresses; Hawaii, Alaska and Puerto Rico take longer. A box usually arrives 3&#8211;7 business days after it ships.',
+    bestFor: 'A one-time US gift with no subscription: full-size Japanese and Taiwanese snacks and candy, shipped from New York.',
+    sources: [PAKU_URL, 'https://gopaku.com/policies/shipping-policy'],
+  },
 ];
 
 const JAPAN_CRATE = {
@@ -159,7 +175,7 @@ const FAQS = [
   ['Is there a Korean snack box?',
     'Yes. Daebak&#8217;s SnackFever ships Korean convenience-store snacks from Seoul: 8+ snacks for $40 (Original) or 12+ for $55 (Deluxe). It is seasonal (four boxes a year), with 10% off on a seasonal subscription or 15% off on an annual plan. Universal Yums also lets you pick South Korea as your first box (US and Canada only).'],
   ['Which snack boxes ship to Europe, and will I pay customs?',
-    'Bokksu ($15.99 a box to the UK and EU), TokyoTreat and Sakuraco ($16.99), Daebak (from $6.99) and Japan Candy Box (fee shown at checkout) all ship to Europe. Universal Yums does not. Daebak includes VAT and duties in its shipping price. TokyoTreat and Sakuraco collect EU VAT at checkout but warn that customs duty may be charged on delivery since the EU dropped its low-value duty exemption on 1 July 2026. Bokksu and Japan Candy Box say EU buyers may have to pay duties or VAT on import.'],
+    'Bokksu ($15.99 a box to the UK and EU), TokyoTreat and Sakuraco ($16.99), Daebak (from $6.99) and Japan Candy Box (fee shown at checkout) all ship to Europe. Universal Yums and the Paku Mystery Box do not: Paku ships within the US only. Daebak includes VAT and duties in its shipping price. TokyoTreat and Sakuraco collect EU VAT at checkout but warn that customs duty may be charged on delivery since the EU dropped its low-value duty exemption on 1 July 2026. Bokksu and Japan Candy Box say EU buyers may have to pay duties or VAT on import.'],
   ['What happened to Japan Crate?',
     'Japan Crate has shut down its snack box. Its homepage now shows a farewell message and points former subscribers to Bokksu and Sugoi Mart. If you want a similar monthly box, look at TokyoTreat (modern snacks) or Bokksu (traditional snacks).'],
   ['Is Sakuraco the same company as TokyoTreat?',
@@ -206,7 +222,7 @@ const ld = {
       url,
       mainEntityOfPage: { '@type': 'WebPage', '@id': url },
       inLanguage: 'en',
-      dateModified: LAST_CHECKED,
+      dateModified: PAGE_UPDATED,
       author: { '@type': 'Organization', name: 'World of Chips', url: `${SITE}/` },
       publisher: { '@type': 'Organization', name: 'World of Chips', url: `${SITE}/` },
       isPartOf: { '@type': 'WebSite', name: 'World of Chips', url: `${SITE}/` },
@@ -241,12 +257,12 @@ const card = (b) => `<article class="sb-box" id="${b.id}">
       <h3>${b.flag} ${esc(b.name)}</h3>
       <p class="sb-tagline">${b.tagline}</p>
       <dl class="sb-facts">
-        <dt>Price (USD)</dt><dd><ul>${b.plans.map(([k, v]) => `<li><strong>${k}:</strong> ${v}</li>`).join('')}</ul><span class="sb-muted">Shipping is extra unless noted. Prices checked ${LAST_CHECKED_LABEL}.</span></dd>
+        <dt>Price (USD)</dt><dd><ul>${b.plans.map(([k, v]) => `<li><strong>${k}:</strong> ${v}</li>`).join('')}</ul><span class="sb-muted">Shipping is extra unless noted. Prices checked ${b.checkedLabel || LAST_CHECKED_LABEL}.</span></dd>
         <dt>What&#8217;s inside</dt><dd>${b.inside}</dd>
         <dt>Shipping</dt><dd>${b.shipping}</dd>
         <dt>Best for</dt><dd>${b.bestFor}</dd>
       </dl>
-      <p class="sb-cta">${brandLink(b, `Visit ${esc(b.name.split(' / ')[0])} &#8599;`)}${b.boxUrl ? ` ${brandLink(b, 'Japan Candy Box subscription &#8599;', b.boxUrl)}` : ''}</p>
+      ${b.id === 'paku' ? '<!-- TODO-PAKU-AFFILIATE: swap https://gopaku.com/products/ten-ichi-mart-x-paku-mystery-box for https://gopaku.com/WORLD20 when the affiliate link is issued. Every Paku product link on this page uses that URL. -->\n      ' : ''}<p class="sb-cta">${brandLink(b, `Visit ${esc(b.name.split(' / ')[0])} &#8599;`)}${b.boxUrl ? ` ${brandLink(b, 'Japan Candy Box subscription &#8599;', b.boxUrl)}` : ''}</p>
       <p class="sb-sources">Sources: ${b.sources.map(srcLink).join(', ')}</p>
     </article>`;
 
@@ -330,13 +346,13 @@ ${siteNav}
     <nav class="cp-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <span>Snack Boxes</span></nav>
     <span class="cp-flag">🍱</span>
     <h1 class="cp-title">${esc(h1)}</h1>
-    <span class="cp-region">Last checked ${LAST_CHECKED_LABEL}</span>
+    <span class="cp-region">Last checked ${PAGE_UPDATED_LABEL}</span>
     <p class="cp-intro-dark">An honest comparison of the Japanese and Korean snack subscription boxes you can actually buy right now. Prices, box contents and shipping rules come from each company&#8217;s own website.</p>
   </div>
   <div class="cp-body">
     <p class="aff-disc sb-top-disc">As an Amazon Associate, World of Chips earns from qualifying purchases. This doesn&#8217;t affect our editorial content &#8212; we only feature products we genuinely think chip lovers will enjoy.</p>
 ${yumsBox()}
-    <p class="cp-intro">Does someone you love treat potato chips like a food group? Our <a href="/christmas-chip-gifts-2026/">Christmas chip gift guide</a> sorts US occasions: Secret Santa, a stocking stuffer, or a subscription that keeps arriving after Christmas. Snack boxes are the easiest way to taste chips, candy and regional treats you won&#8217;t find at home, but they vary a lot. Some send traditional sweets from family makers, some send full-size convenience-store favourites, and one well-known box no longer exists. Below you&#8217;ll find quick picks, a side-by-side table, a section for chip lovers, a full write-up of each box, and FAQs. All prices are in US dollars, per box, before shipping, and were checked in ${LAST_CHECKED_LABEL}. Where a company doesn&#8217;t publish a figure, we say &#8220;see site&#8221; rather than guess.</p>
+    <p class="cp-intro">Does someone you love treat potato chips like a food group? Our <a href="/christmas-chip-gifts-2026/">Christmas chip gift guide</a> sorts US occasions: Secret Santa, a stocking stuffer, or a subscription that keeps arriving after Christmas. Snack boxes are the easiest way to taste chips, candy and regional treats you won&#8217;t find at home, but they vary a lot. Some send traditional sweets from family makers, some send full-size convenience-store favourites, and one well-known box no longer exists. Below you&#8217;ll find quick picks, a side-by-side table, a section for chip lovers, a full write-up of each box, and FAQs. All prices are in US dollars, per box, before shipping. The subscription boxes were checked in ${LAST_CHECKED_LABEL}; the Paku Mystery Box was checked on ${PAGE_UPDATED_LABEL}. Where a company doesn&#8217;t publish a figure, we say &#8220;see site&#8221; rather than guess.</p>
 
 ${photoFigure('japanese-snacks', { eager: true })}    <section class="cp-section" id="quick-picks">
       <h2>Quick Picks</h2>
@@ -347,6 +363,7 @@ ${photoFigure('japanese-snacks', { eager: true })}    <section class="cp-section
         <li><strong>Best Korean box (and for chip lovers)</strong>${brandLink(byId.daebak, 'Daebak SnackFever')}: 8+ or 12+ snacks, $40/$55 per seasonal box</li>
         <li><strong>Cheapest Japanese monthly box</strong>${brandLink(byId.japancandybox, 'Japan Candy Box', byId.japancandybox.boxUrl)}: 10+ snacks, $25&#8211;$31</li>
         <li><strong>Best for variety (US/Canada)</strong>${brandLink(byId.universalyums, 'Universal Yums')}: a new country each month, from $18</li>
+        <li><strong>Best one-time box (no subscription)</strong>${brandLink(byId.paku, 'Paku Mystery Box')}: full-size Japanese and Taiwanese snacks, $29.99, US only</li>
       </ul>
     </section>
 
@@ -390,7 +407,7 @@ ${photoFigure('japanese-snacks', { eager: true })}    <section class="cp-section
 
     <section class="cp-section" id="europe">
       <h2>Ordering from Europe?</h2>
-      <p>Every box here except Universal Yums ships to Europe, but the final cost varies. Daebak is the simplest: VAT and duties are included in its shipping fee. TokyoTreat and Sakuraco collect EU VAT at checkout but warn that, since the EU removed its duty exemption for parcels under &#8364;150 on 1 July 2026, customs duty may be charged on delivery. Bokksu and Japan Candy Box both say EU buyers may need to pay duties or VAT on import. The UK, Norway and Switzerland have their own customs rules.</p>
+      <p>Every box here except Universal Yums and the Paku Mystery Box ships to Europe. Paku ships within the US only. For the boxes that do ship, the final cost varies. Daebak is the simplest: VAT and duties are included in its shipping fee. TokyoTreat and Sakuraco collect EU VAT at checkout but warn that, since the EU removed its duty exemption for parcels under &#8364;150 on 1 July 2026, customs duty may be charged on delivery. Bokksu and Japan Candy Box both say EU buyers may need to pay duties or VAT on import. The UK, Norway and Switzerland have their own customs rules.</p>
     </section>
 
     <section class="cp-section" id="amazon">
@@ -409,7 +426,7 @@ ${bolBox([{ n: 'Japanese snacks', q: 'japanse snacks' }, { n: 'Korean snacks', q
 
     <section class="cp-section" id="method">
       <h2>How We Checked</h2>
-      <p>Every price, plan, item count and shipping rule on this page was read from the company&#8217;s own website or help center in ${LAST_CHECKED_LABEL}. The sources are listed under each box. Prices, shipping fees and customs rules change often, and promotions come and go, so always confirm the total at checkout. Universal Yums and Daebak links on this page are affiliate links: World of Chips may earn a commission if you subscribe, at no extra cost to you. The other snack-box links are plain links to each company&#8217;s own site. That doesn&#8217;t change which boxes we include.</p>
+      <p>Every price, plan, item count and shipping rule on this page was read from the company&#8217;s own website or help center in ${LAST_CHECKED_LABEL}, except the Paku Mystery Box, which was read from gopaku.com on ${PAGE_UPDATED_LABEL}. The sources are listed under each box. Prices, shipping fees and customs rules change often, and promotions come and go, so always confirm the total at checkout. Universal Yums and Daebak links on this page are affiliate links: World of Chips may earn a commission if you subscribe, at no extra cost to you. The Paku Mystery Box link is a direct product link. The other snack-box links are plain links to each company&#8217;s own site. That doesn&#8217;t change which boxes we include.</p>
     </section>
 
     ${newsletterBlock('    ')}
@@ -432,7 +449,7 @@ ${footerHtml}
 // ---------- sitemap entry ----------
 const sitemapPath = path.join(ROOT, 'sitemap.xml');
 const sitemap = fs.readFileSync(sitemapPath, 'utf8');
-const block = `  <url>\n    <loc>${url}</loc>\n    <lastmod>${LAST_CHECKED}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>\n`;
+const block = `  <url>\n    <loc>${url}</loc>\n    <lastmod>${PAGE_UPDATED}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>\n`;
 const stripped = sitemap.replace(/  <url>\n    <loc>https:\/\/worldofchips\.com\/snack-boxes\/<\/loc>\n[\s\S]*?<\/url>\n/, '');
 // Insert after /news/ if present, else after the homepage (same order build_country_pages.mjs writes).
 const newsAt = stripped.indexOf(`<loc>${SITE}/news/</loc>`);

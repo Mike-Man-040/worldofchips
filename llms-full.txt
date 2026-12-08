@@ -758,7 +758,7 @@ A: Daebak’s Korean SnackFever box (chips and crackers in every box) and TokyoT
 A: Yes. Daebak’s SnackFever ships Korean convenience-store snacks from Seoul: 8+ snacks for $40 (Original) or 12+ for $55 (Deluxe). It is seasonal (four boxes a year), with 10% off on a seasonal subscription or 15% off on an annual plan. Universal Yums also lets you pick South Korea as your first box (US and Canada only).
 
 **Q: Which snack boxes ship to Europe, and will I pay customs?**
-A: Bokksu ($15.99 a box to the UK and EU), TokyoTreat and Sakuraco ($16.99), Daebak (from $6.99) and Japan Candy Box (fee shown at checkout) all ship to Europe. Universal Yums does not. Daebak includes VAT and duties in its shipping price. TokyoTreat and Sakuraco collect EU VAT at checkout but warn that customs duty may be charged on delivery since the EU dropped its low-value duty exemption on 1 July 2026. Bokksu and Japan Candy Box say EU buyers may have to pay duties or VAT on import.
+A: Bokksu ($15.99 a box to the UK and EU), TokyoTreat and Sakuraco ($16.99), Daebak (from $6.99) and Japan Candy Box (fee shown at checkout) all ship to Europe. Universal Yums and the Paku Mystery Box do not: Paku ships within the US only. Daebak includes VAT and duties in its shipping price. TokyoTreat and Sakuraco collect EU VAT at checkout but warn that customs duty may be charged on delivery since the EU dropped its low-value duty exemption on 1 July 2026. Bokksu and Japan Candy Box say EU buyers may have to pay duties or VAT on import.
 
 **Q: What happened to Japan Crate?**
 A: Japan Crate has shut down its snack box. Its homepage now shows a farewell message and points former subscribers to Bokksu and Sugoi Mart. If you want a similar monthly box, look at TokyoTreat (modern snacks) or Bokksu (traditional snacks).
@@ -1211,7 +1211,7 @@ Compare international snack boxes to give this Christmas: Universal Yums, Bokksu
 A: For a premium-feeling present, Bokksu (traditional Japanese snacks and tea, $32.99–$39.99 a box). For full-size modern Japanese snacks and chips, TokyoTreat ($32.50–$37.50). For a cheaper gift in the US or Canada, MexiCrate starts at $14.99 and Universal Yums at $18 a box.
 
 **Q: Which snack boxes ship outside North America?**
-A: Bokksu, TokyoTreat, Sakuraco and Daebak ship internationally, including to Europe. Universal Yums and MexiCrate ship only to the US and Canada, and SnackCrate ships within the US, US territories and to military bases and embassies.
+A: Bokksu, TokyoTreat, Sakuraco and Daebak ship internationally, including to Europe. Universal Yums and MexiCrate ship only to the US and Canada, SnackCrate ships within the US, US territories and to military bases and embassies, and the Paku Mystery Box ships within the US only.
 
 **Q: What is the cheapest international snack box?**
 A: MexiCrate’s Pequeña box costs $14.99 (10–15 Mexican candies and snacks). Universal Yums’ smallest Yum Box costs $18–$20 a box with free shipping in the contiguous US.
@@ -1220,10 +1220,10 @@ A: MexiCrate’s Pequeña box costs $14.99 (10–15 Mexican candies and snacks).
 A: No. They are separate companies with a similar idea: a different country every month. SnackCrate says its snacks are imported from the featured country and each crate includes a local drink. Universal Yums ships to the US and Canada, while SnackCrate ships within the US.
 
 **Q: Do snack box prices include shipping?**
-A: Mostly not. Universal Yums ships free in the contiguous US and Daebak’s shipping fee includes VAT and duties, but Bokksu, TokyoTreat and Sakuraco charge shipping per box. MexiCrate offers free US shipping on orders over $75.
+A: Mostly not. Universal Yums ships free in the contiguous US and Daebak’s shipping fee includes VAT and duties, but Bokksu, TokyoTreat and Sakuraco charge shipping per box. MexiCrate offers free US shipping on orders over $75. The Paku Mystery Box is $5.99 to ship one box, and free to the US mainland on orders of $49 or more.
 
 **Q: When is the Christmas shipping cut-off?**
-A: Only Universal Yums published dates for arrival by 25 December 2026, on its own FAQ (checked 6 November 2026): 17 December for ground shipping or 18 December for Priority Mail in the contiguous US, and 16 December (ground) or 18 December (Priority Mail) for Alaska, Hawaii, Puerto Rico and US territories. Through 25 November, a new gift or subscription can ship its first box on 4 December. The other boxes did not publish a guaranteed Christmas arrival date. Order early and confirm with the seller. The holiday shipping section has the notes.
+A: Universal Yums published dates for arrival by 25 December 2026, on its own FAQ (checked 6 November 2026): 17 December for ground shipping or 18 December for Priority Mail in the contiguous US, and 16 December (ground) or 18 December (Priority Mail) for Alaska, Hawaii, Puerto Rico and US territories. Through 25 November, a new gift or subscription can ship its first box on 4 December. Paku says to order the Mystery Box by Tuesday 15 December 2026 for Christmas delivery to most US addresses; Hawaii, Alaska and Puerto Rico take longer (checked 8 December 2026). The other boxes did not publish a guaranteed Christmas arrival date. Order early and confirm with the seller. The holiday shipping section has the notes.
 
 ### About World of Chips: Who Runs the Site
 

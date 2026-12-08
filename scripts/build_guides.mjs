@@ -18,7 +18,7 @@
 //         node scripts/build_guides.mjs --check   exit 1 if any output is out of date
 // build_country_pages.mjs, build_news.mjs and build_snack_boxes.mjs preserve these sitemap entries.
 
-import { DEFAULT_AMAZON_TAG, guideSection, retag, UNIVERSAL_YUMS_AWIN, AWIN_REL, yumsBox, daebakBox, snackBoxLead, DAEBAK_LINK, DAEBAK_REL, bolBox } from './affiliate_tags.mjs';
+import { DEFAULT_AMAZON_TAG, guideSection, retag, UNIVERSAL_YUMS_AWIN, AWIN_REL, yumsBox, daebakBox, snackBoxLead, DAEBAK_LINK, DAEBAK_REL, PAKU_URL, PAKU_REL, bolBox } from './affiliate_tags.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -816,11 +816,19 @@ ${HOLIDAY_SHIPPING}`,
 GUIDES.push(...morePages({ amazonSearch, esc, ROOT }));
 // Christmas snack-box comparison (gift page). Prices/facts from each company's own site; the first four boxes
 // reuse the figures verified for /snack-boxes/ (build_snack_boxes.mjs, checked 2026-10-18); MexiCrate and
-// SnackCrate were read on 2026-10-28. Most brand links are plain official URLs.
-// Universal Yums (Awin) and Daebak (sca_ref) are already affiliate links (rel includes "sponsored").
+// SnackCrate were read on 2026-10-28. The Paku Mystery Box was read on 2026-12-08. Most brand links are
+// plain official URLs. Universal Yums (Awin) and Daebak (sca_ref) are already affiliate links (rel includes
+// "sponsored"). Paku uses the product URL in affiliate_tags.mjs until gopaku.com/WORLD20 is issued.
 // When another program is approved, swap that href and add "sponsored" to rel (search data-affiliate="<brand>").
 {
   const off = (brand, href, label) => `<a href="${href}" target="_blank" rel="${href.includes('awin1.com') || href === DAEBAK_LINK ? AWIN_REL : 'nofollow noopener'}" data-affiliate="${brand}">${label}</a>`;
+  const paku = (label) => `<a href="${PAKU_URL}" target="_blank" rel="${PAKU_REL}" data-affiliate="paku">${label}</a>`;
+  const PAKU_TODO = '<!-- TODO-PAKU-AFFILIATE: swap https://gopaku.com/products/ten-ichi-mart-x-paku-mystery-box for https://gopaku.com/WORLD20 when the affiliate link is issued. Every Paku product link on this page uses that URL. -->';
+  const pakuHoliday = HOLIDAY_SHIPPING
+    .replace('<li><strong>Japan Candy Store.</strong>', `<li><strong>Paku Mystery Box.</strong> ${paku('Its product page')} and ${ext('https://gopaku.com/policies/shipping-policy', 'shipping policy')} (checked 8 December 2026) say to order by Tuesday 15 December 2026 for Christmas delivery to most US addresses. Hawaii, Alaska and Puerto Rico take longer.</li>\n          <li><strong>Japan Candy Store.</strong>`)
+    .replace(`A Christmas arrival date is listed below only when that company&#8217;s own site stated it on ${HOLIDAY_CHECKED}.`, `A Christmas arrival date is listed below only when that company&#8217;s own site stated it. The notes below were checked on ${HOLIDAY_CHECKED}, except the Paku Mystery Box, checked on 8 December 2026.`)
+    .replace(`What each seller published (checked ${HOLIDAY_CHECKED})`, `What each seller published (checked ${HOLIDAY_CHECKED}; Paku on 8 December 2026)`)
+    .replace(`Checked ${HOLIDAY_CHECKED}. Confirm every date with the seller.`, `Checked ${HOLIDAY_CHECKED}, except Paku on 8 December 2026. Confirm every date with the seller.`);
   const U = (t) => `<span title="Not confirmed on the official site" style="color:var(--red);font-weight:700">(unconfirmed)</span>${t ? ' ' + t : ''}`;
   const rows = [
     ['🌍', off('universalyums', UNIVERSAL_YUMS_AWIN.replace(/&/g, '&amp;'), 'Universal Yums'), 'Yum Box $18&#8211;$20 &#183; Yum Yum Box $27&#8211;$31 &#183; Super Yum Box $41&#8211;$47 (per box; lower price = 12-month plan)', 'A different country each month (you can pick your first box&#8217;s country)', '5&#8211;7, 10&#8211;12 or 15&#8211;18 sweet and savoury snacks (Super Yum adds a drink), plus a booklet with trivia and games', 'US and Canada only. Free in the contiguous US; Canada $5/$8/$10 per box by size', '18 Oct 2026'],
@@ -830,15 +838,16 @@ GUIDES.push(...morePages({ amazonSearch, esc, ROOT }));
     ['🇲🇽', off('mexicrate', 'https://www.mexicrate.com/', 'MexiCrate'), 'Peque&#241;a $14.99 &#183; Mediana $29.99 &#183; Grande $39.99 (per box). Whether these renew as a subscription and any plan discounts: ' + U('check site'), 'Mexican candy and snacks, packed and shipped from MexiCrate&#8217;s Southern California office', 'Peque&#241;a 10&#8211;15, Mediana 25+, Grande 35+ rotating Mexican candies and snacks (mostly candy; spicy, tamarind and chamoy flavours)', 'US and Canada only. Free US shipping on orders over $75 (contiguous states); Canada flat $20 under 10 lb, duty/taxes possible over $40 CAD', '28 Oct 2026'],
     ['🌍', off('snackcrate', 'https://www.snackcrate.com/', 'SnackCrate'), 'Original crate $26 (12 months) / $29 (6 months) per crate; monthly price ' + U('shown as $34.01 or $40 in the sign-up page data') + '. Bigger &#8220;Family&#8221; crate $50&#8211;$54 on longer plans ' + U('monthly price unclear'), 'A new country every month; snacks imported from that country', 'Sweet, salty and savoury full-size snacks, a local drink, a culture guide and an English ingredient guide', 'US, US territories and military bases/embassies only. Shipping fee: ' + U('see site'), '28 Oct 2026'],
     ['🇰🇷', off('daebak', DAEBAK_LINK, 'Daebak SnackFever'), 'Original $40 &#183; Deluxe $55 per seasonal box (4 a year); 10&#8211;15% off on subscriptions', 'South Korea; ships from Seoul', '8+ (Original) or 12+ (Deluxe) Korean convenience-store snacks: chips, crackers, jellies, sweets', 'Ships to 100+ countries with VAT and duties included; US/Canada $4.99/$9.99', '18 Oct 2026'],
+    ['🇺🇸', paku('Paku Mystery Box'), '$29.99, paid once. No subscription', 'Japanese and Taiwanese snacks, packed and shipped from New York', 'A surprise mix of full-size snacks and candy. The item count varies. Usually chips or other savory snacks, chocolate or biscuits, and candy or gummies; some boxes include a drink', 'US only. $5.99 below $49; free to the US mainland on orders of $49+. Hawaii, Alaska, Puerto Rico and US territories ship at carrier rates and take longer. Order by Tue, Dec 15 for Christmas delivery to most US addresses', '8 Dec 2026'],
   ];
   GUIDES.push({
-    slug: 'christmas-snack-box-comparison-2026', checked: '2026-11-06', checkedLabel: '6 November 2026', flag: '🎄', crumb: 'Christmas Snack Boxes Compared',
+    slug: 'christmas-snack-box-comparison-2026', checked: '2026-12-08', checkedLabel: '8 December 2026', flag: '🎄', crumb: 'Christmas Snack Boxes Compared',
     parent: ['christmas-chip-gifts-2026', 'Christmas Chip Gifts 2026'], nlTop: true,
     h1: 'Christmas Snack Box Comparison 2026: Universal Yums vs Bokksu vs TokyoTreat vs MexiCrate & More',
     title: 'Christmas Snack Box Comparison 2026 | World of Chips',
     desc: 'Compare international snack boxes to give this Christmas: Universal Yums, Bokksu, TokyoTreat, Sakuraco, MexiCrate, SnackCrate and Daebak. Price tiers, origin, what is inside and shipping, from each company\u2019s own site.',
-    introDark: 'Seven snack boxes for someone who treats potato chips like a food group, with prices, shipping and where each one delivers.',
-    intro: 'Does someone you love treat potato chips like a food group? Here is a Christmas guide to snack boxes: a parcel from Japan, Mexico, Korea or a new country every month, and one subscription that keeps arriving after the holiday. The boxes differ a lot on price, contents and, above all, where they ship. Universal Yums, MexiCrate and SnackCrate only deliver in North America, while the Japanese and Korean boxes ship worldwide. Every price below comes from the company&#8217;s own website on the date shown in the table. Holiday shipping notes were checked on 6 November 2026. Anything we could not confirm is marked <span style="color:var(--red);font-weight:700">(unconfirmed)</span>. Prices are in US dollars per box before shipping unless noted, and offers change often, so check at checkout.',
+    introDark: 'Eight snack boxes for someone who treats potato chips like a food group, with prices, shipping and where each one delivers.',
+    intro: 'Does someone you love treat potato chips like a food group? Here is a Christmas guide to snack boxes: a parcel from Japan, Mexico, Korea or a new country every month, and one subscription that keeps arriving after the holiday. The boxes differ a lot on price, contents and, above all, where they ship. Universal Yums, MexiCrate and SnackCrate only deliver in North America, while the Japanese and Korean subscription boxes ship worldwide. The Paku Mystery Box is a one-time purchase that ships within the US only. Every price below comes from the company&#8217;s own website on the date shown in the table. Holiday shipping notes were checked on 6 November 2026, and the Paku Mystery Box on 8 December 2026. Anything we could not confirm is marked <span style="color:var(--red);font-weight:700">(unconfirmed)</span>. Prices are in US dollars per box before shipping unless noted, and offers change often, so check at checkout.',
     afterIntro: `
     <section class="cp-section" id="us-occasions" style="background:var(--paper);border:2px solid var(--gold);border-radius:14px;padding:1.1rem 1.2rem">
       <h2>For a US Christmas list</h2>
@@ -846,6 +855,7 @@ GUIDES.push(...morePages({ amazonSearch, esc, ROOT }));
         <li><strong>Secret Santa, under $30.</strong> ${off('mexicrate', 'https://www.mexicrate.com/', 'MexiCrate Peque&#241;a')} is $14.99. ${off('universalyums', UNIVERSAL_YUMS_AWIN.replace(/&/g, '&amp;'), 'Universal Yums')} starts at $18 a box. Both ship only to the US and Canada.</li>
         <li><strong>Stocking stuffer.</strong> The smaller boxes are the ones that fit a stocking budget. The Japanese boxes are closer to $33&#8211;$40 before shipping.</li>
         <li><strong>Keeps arriving after Christmas.</strong> Universal Yums sells prepaid gift subscriptions of 1, 3, 6 or 12 months (no 12-month gift on the smallest Yum box). They do not renew, and the first box includes a gift note. US and Canada only.</li>
+        <li><strong>One-time gift, no subscription.</strong> ${PAKU_TODO} ${paku('Paku Mystery Box')} is $29.99: a box of full-size Japanese and Taiwanese snacks and candy from a New York shop, shipped across the US. Nothing renews. Order by Tue, Dec 15 for Christmas delivery to most US addresses. Hawaii, Alaska and Puerto Rico take longer.</li>
       </ul>
     </section>
     <figure style="margin:1.2rem auto;max-width:480px">
@@ -876,19 +886,19 @@ GUIDES.push(...morePages({ amazonSearch, esc, ROOT }));
         </tbody>
       </table>
       </div>
-      <p class="sb-muted">Prices are per box before shipping and depend on plan length. Bokksu, TokyoTreat, Sakuraco, Daebak and Universal Yums figures match our <a href="/snack-boxes/">full snack box comparison</a> (checked 18 October 2026). MexiCrate and SnackCrate were checked on 28 October 2026.</p>
+      <p class="sb-muted">Prices are per box before shipping and depend on plan length. Bokksu, TokyoTreat, Sakuraco, Daebak and Universal Yums figures match our <a href="/snack-boxes/">full snack box comparison</a> (checked 18 October 2026). MexiCrate and SnackCrate were checked on 28 October 2026. The Paku Mystery Box was checked on 8 December 2026.</p>
     </section>
 
     <section class="cp-section" id="gifting">
       <h2>Ordering a Snack Box as a Christmas Gift</h2>
       <ul class="sb-list">
-        <li><strong>Check where it ships first.</strong> Universal Yums ships only to the US and Canada, MexiCrate only to the US and Canada, and SnackCrate only within the US (plus US territories and military bases or embassies).</li>
-        <li><strong>Allow time.</strong> Universal Yums is the only box here with published dates for arrival by 25 December 2026 (see the holiday shipping notes). TokyoTreat and Sakuraco quote 7&#8211;28 days after dispatch, Daebak says a first box usually arrives within 15&#8211;20 days, and MexiCrate ships US orders within 2 business days, with 2&#8211;7 days in transit. The others did not publish a guaranteed Christmas arrival date. Confirm with the seller.</li>
+        <li><strong>Check where it ships first.</strong> Universal Yums ships only to the US and Canada, MexiCrate only to the US and Canada, SnackCrate only within the US (plus US territories and military bases or embassies), and the Paku Mystery Box only within the US.</li>
+        <li><strong>Allow time.</strong> Universal Yums publishes dates for arrival by 25 December 2026, and Paku says to order by Tuesday 15 December 2026 for Christmas delivery to most US addresses (Hawaii, Alaska and Puerto Rico take longer). See the holiday shipping notes. TokyoTreat and Sakuraco quote 7&#8211;28 days after dispatch, Daebak says a first box usually arrives within 15&#8211;20 days, and MexiCrate ships US orders within 2 business days, with 2&#8211;7 days in transit. The others did not publish a guaranteed Christmas arrival date. Confirm with the seller.</li>
         <li><strong>Watch for customs.</strong> Daebak includes VAT and duties. TokyoTreat, Sakuraco and Bokksu warn that EU buyers may owe customs duty on delivery.</li>
         <li><strong>Gift options.</strong> Universal Yums sells prepaid gift subscriptions of 1, 3, 6 or 12 months (the 12-month gift is not available for the smallest Yum box). They do not renew, and the first box includes a gift note. SnackCrate has a &#8220;Give a gift&#8221; page. For the other boxes, check each site for gift messages and prepaid plans.</li>
       </ul>
     </section>
-${HOLIDAY_SHIPPING}
+${pakuHoliday}
 
     <section class="cp-section" id="more-gifts">
       <h2>More Chip Gift Ideas</h2>
@@ -897,13 +907,14 @@ ${HOLIDAY_SHIPPING}
     </section>`,
     faqs: [
       ['Which snack box is best as a Christmas gift?', 'For a premium-feeling present, Bokksu (traditional Japanese snacks and tea, $32.99&#8211;$39.99 a box). For full-size modern Japanese snacks and chips, TokyoTreat ($32.50&#8211;$37.50). For a cheaper gift in the US or Canada, MexiCrate starts at $14.99 and Universal Yums at $18 a box.'],
-      ['Which snack boxes ship outside North America?', 'Bokksu, TokyoTreat, Sakuraco and Daebak ship internationally, including to Europe. Universal Yums and MexiCrate ship only to the US and Canada, and SnackCrate ships within the US, US territories and to military bases and embassies.'],
+      ['Which snack boxes ship outside North America?', 'Bokksu, TokyoTreat, Sakuraco and Daebak ship internationally, including to Europe. Universal Yums and MexiCrate ship only to the US and Canada, SnackCrate ships within the US, US territories and to military bases and embassies, and the Paku Mystery Box ships within the US only.'],
       ['What is the cheapest international snack box?', 'MexiCrate&#8217;s Peque&#241;a box costs $14.99 (10&#8211;15 Mexican candies and snacks). Universal Yums&#8217; smallest Yum Box costs $18&#8211;$20 a box with free shipping in the contiguous US.'],
       ['Is SnackCrate the same as Universal Yums?', 'No. They are separate companies with a similar idea: a different country every month. SnackCrate says its snacks are imported from the featured country and each crate includes a local drink. Universal Yums ships to the US and Canada, while SnackCrate ships within the US.'],
-      ['Do snack box prices include shipping?', 'Mostly not. Universal Yums ships free in the contiguous US and Daebak&#8217;s shipping fee includes VAT and duties, but Bokksu, TokyoTreat and Sakuraco charge shipping per box. MexiCrate offers free US shipping on orders over $75.'],
-      ['When is the Christmas shipping cut-off?', 'Only Universal Yums published dates for arrival by 25 December 2026, on its own FAQ (checked 6 November 2026): 17 December for ground shipping or 18 December for Priority Mail in the contiguous US, and 16 December (ground) or 18 December (Priority Mail) for Alaska, Hawaii, Puerto Rico and US territories. Through 25 November, a new gift or subscription can ship its first box on 4 December. The other boxes did not publish a guaranteed Christmas arrival date. Order early and confirm with the seller. The holiday shipping section has the notes.'],
+      ['Do snack box prices include shipping?', 'Mostly not. Universal Yums ships free in the contiguous US and Daebak&#8217;s shipping fee includes VAT and duties, but Bokksu, TokyoTreat and Sakuraco charge shipping per box. MexiCrate offers free US shipping on orders over $75. The Paku Mystery Box is $5.99 to ship one box, and free to the US mainland on orders of $49 or more.'],
+      ['When is the Christmas shipping cut-off?', 'Universal Yums published dates for arrival by 25 December 2026, on its own FAQ (checked 6 November 2026): 17 December for ground shipping or 18 December for Priority Mail in the contiguous US, and 16 December (ground) or 18 December (Priority Mail) for Alaska, Hawaii, Puerto Rico and US territories. Through 25 November, a new gift or subscription can ship its first box on 4 December. Paku says to order the Mystery Box by Tuesday 15 December 2026 for Christmas delivery to most US addresses; Hawaii, Alaska and Puerto Rico take longer (checked 8 December 2026). The other boxes did not publish a guaranteed Christmas arrival date. Order early and confirm with the seller. The holiday shipping section has the notes.'],
     ],
-    sources: ['https://www.universalyums.com/join', 'https://www.universalyums.com/faq', 'https://www.bokksu.com/pages/faq', 'https://bokksu.com/policies/shipping-policy', 'https://tokyotreat.com/subscribe', 'https://help.tokyotreat.com/hc/en-us/articles/360059099914-Shipping-Information', 'https://help.tokyotreat.com/hc/en-us/articles/360059108554-When-is-the-cut-off-date', 'https://help.tokyotreat.com/hc/en-us/articles/360001252007-When-will-my-order-arrive', 'https://sakura.co/subscribe', 'https://daebak.co/products/snackfever', 'https://daebak.co/pages/faq', 'https://www.mexicrate.com/', 'https://www.mexicrate.com/products/pequena-box', 'https://www.mexicrate.com/products/mediana-box', 'https://www.mexicrate.com/products/grande-box', 'https://www.mexicrate.com/policies/shipping-policy', 'https://www.snackcrate.com/', 'https://www.snackcrate.com/signup/step-history', 'https://www.snackcrate.com/help-center/billing-shipping/where-do-you-ship-to/', 'https://www.snackcrate.com/help-center/billing-shipping/when-will-my-snackcrate-ship/', 'https://candybar.snackcrate.com/snack/original-holiday-crate-2/', 'https://www.japancandystore.com/pages/shipping', 'https://www.japancandybox.com/pages/tracking'],
+    sourcesNote: 'Other boxes checked on 6 November 2026; the Paku Mystery Box was checked on 8 December 2026',
+    sources: ['https://www.universalyums.com/join', 'https://www.universalyums.com/faq', 'https://www.bokksu.com/pages/faq', 'https://bokksu.com/policies/shipping-policy', 'https://tokyotreat.com/subscribe', 'https://help.tokyotreat.com/hc/en-us/articles/360059099914-Shipping-Information', 'https://help.tokyotreat.com/hc/en-us/articles/360059108554-When-is-the-cut-off-date', 'https://help.tokyotreat.com/hc/en-us/articles/360001252007-When-will-my-order-arrive', 'https://sakura.co/subscribe', 'https://daebak.co/products/snackfever', 'https://daebak.co/pages/faq', 'https://www.mexicrate.com/', 'https://www.mexicrate.com/products/pequena-box', 'https://www.mexicrate.com/products/mediana-box', 'https://www.mexicrate.com/products/grande-box', 'https://www.mexicrate.com/policies/shipping-policy', 'https://www.snackcrate.com/', 'https://www.snackcrate.com/signup/step-history', 'https://www.snackcrate.com/help-center/billing-shipping/where-do-you-ship-to/', 'https://www.snackcrate.com/help-center/billing-shipping/when-will-my-snackcrate-ship/', 'https://candybar.snackcrate.com/snack/original-holiday-crate-2/', 'https://www.japancandystore.com/pages/shipping', 'https://www.japancandybox.com/pages/tracking', PAKU_URL, 'https://gopaku.com/policies/shipping-policy'],
     related: [['christmas-chip-gifts-2026', '🎄 Christmas chip gift guide 2026'], ['best-chip-gift-boxes', '🎁 Chip gift boxes'], ['snack-boxes', '🍱 Asian snack boxes in depth'], ['best-international-chip-variety-packs', '🌍 International variety packs'], ['best-mexican-chips-to-buy-online', '🇲🇽 Best Mexican chips'], ['best-japanese-chips', '🇯🇵 Best Japanese chips']],
   });
 }
@@ -1129,7 +1140,7 @@ ${hasAuthor(g) ? authorBox : ''}    <section class="cp-section sb-faq" id="faq">
 ${g.sources.length ? `
     <section class="cp-section" id="sources">
       <h2>Sources</h2>
-      <p class="sb-sources">Checked on ${CKL}: ${g.sources.map(srcLink).join(', ')}</p>
+      <p class="sb-sources">${g.sourcesNote || `Checked on ${CKL}`}: ${g.sources.map(srcLink).join(', ')}</p>
     </section>
 ` : ''}
 ${g.disc === false ? '' : `    <p class="aff-disc">${DISCLOSURE}</p>
