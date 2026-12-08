@@ -119,10 +119,13 @@ function brandTag(b) {
   return esc(b);
 }
 
+// Amazon search-result links (no single product page) get honest labels, and product links go first.
+const isSearch = (u) => /amazon\.com\/s\?k=/.test(u);
+const productFirst = (arr) => [...arr.filter((l) => !isSearch(l.u)), ...arr.filter((l) => isSearch(l.u))];
 function shopLinks(name) {
   const lnks = csm[name] || defaultShop;
   return lnks.map((l) =>
-    `<a href="${esc(retag(l.u, 'country'))}" target="_blank" rel="sponsored nofollow noopener" style="display:flex;align-items:center;gap:.8rem;padding:.7rem 1rem;background:var(--paper);border:1px solid var(--light-border);border-radius:10px;text-decoration:none;color:var(--ink);transition:all .3s"><div style="flex:1"><div style="font-weight:700;font-size:.88rem">${esc(l.n)}</div><div style="font-size:.72rem;color:var(--muted)">${esc(l.d)}</div></div><span style="color:var(--gold);font-weight:700">Shop &#8594;</span></a>`,
+    `<a href="${esc(retag(l.u, 'country'))}" target="_blank" rel="sponsored nofollow noopener" style="display:flex;align-items:center;gap:.8rem;padding:.7rem 1rem;background:var(--paper);border:1px solid var(--light-border);border-radius:10px;text-decoration:none;color:var(--ink);transition:all .3s"><div style="flex:1"><div style="font-weight:700;font-size:.88rem">${esc(l.n)}</div><div style="font-size:.72rem;color:var(--muted)">${esc(l.d)}</div></div><span style="color:var(--gold);font-weight:700">${isSearch(l.u) ? 'See options' : 'Shop'} &#8594;</span></a>`,
   ).join('\n            ');
 }
 
@@ -269,14 +272,14 @@ function snackLead(slug) {
   return snackBoxLead({ shipsToCanada: slug === 'canada', tone: slug === 'canada' ? 'canada' : 'country' });
 }
 function buyBox(x) {
-  const all = (csm[x.name] || defaultShop).slice(0, 3).map((l) => ({ ...l, u: retag(l.u, 'country') }));
+  const all = productFirst(csm[x.name] || defaultShop).slice(0, 3).map((l) => ({ ...l, u: retag(l.u, 'country') }));
   const [first, ...rest] = all;
   return `    <aside class="cp-section buy-box shop-top" id="buy" aria-labelledby="buy-title">
       <h2 id="buy-title">Buy ${esc(inName(x.name))} Chips on Amazon</h2>
       <p>Our top pick to taste ${esc(x.name)}&#8217;s chips at home: <strong>${esc(first.n)}</strong></p>
-      <a href="${esc(first.u)}" target="_blank" rel="sponsored nofollow noopener" class="buy-btn buy-btn-lg">🛒 Shop on Amazon &#8594;</a>
+      <a href="${esc(first.u)}" target="_blank" rel="sponsored nofollow noopener" class="buy-btn buy-btn-lg">${isSearch(first.u) ? '🔎 See options on Amazon' : '🛒 Shop on Amazon'} &#8594;</a>
 ${rest.length ? `      <div class="buy-grid" style="justify-content:center">
-        ${rest.map((l) => `<a href="${esc(l.u)}" target="_blank" rel="sponsored nofollow noopener" class="buy-btn">${esc(l.n)} &#8594;</a>`).join('\n        ')}
+        ${rest.map((l) => `<a href="${esc(l.u)}" target="_blank" rel="sponsored nofollow noopener" class="buy-btn">${esc(l.n)}${isSearch(l.u) ? ' (see options)' : ''} &#8594;</a>`).join('\n        ')}
       </div>
 ` : ''}      <p class="aff-disc">As an Amazon Associate, World of Chips earns from qualifying purchases. <a href="#shop">More picks below</a>.</p>
     </aside>
@@ -285,14 +288,22 @@ ${rest.length ? `      <div class="buy-grid" style="justify-content:center">
 }
 // Answer-first box at the top of every guide (19 Nov 2026): the page's own data, no new claims.
 // Pages with a snack-box lead point to it; Amazon never sits above a snack box.
+// Country -> its ranked buying guide (Spice Ladder-style pages convert best). Others get the variety-pack guide.
+const BUY_GUIDE = {
+  'japan': ['/best-japanese-chips/', 'The best Japanese chips to buy online'],
+  'south-korea': ['/best-korean-chips-to-buy-online/', 'The best Korean chips to buy online'],
+  'united-kingdom': ['/best-british-crisps-to-buy-online/', 'The best British crisps to buy online'],
+  'mexico': ['/best-mexican-chips-to-buy-online/', 'The best Mexican chips to buy online'],
+};
+const BUY_GUIDE_DEFAULT = ['/best-international-chip-variety-packs/', 'Try chips from many countries: best variety packs'];
 function glanceBox(x) {
   const { name, slug, d } = x;
   const N = esc(inName(name));
-  const first = (csm[name] || defaultShop)[0];
+  const first = productFirst(csm[name] || defaultShop)[0];
   let buy;
   if (slug === 'south-korea') buy = '<a href="#daebak">Korean snack box and Amazon picks &#8595;</a>';
   else if (SNACK_LEAD.has(slug)) buy = '<a href="#snack-box">Snack box and Amazon picks &#8595;</a>';
-  else buy = `<a href="${esc(retag(first.u, 'country'))}" target="_blank" rel="sponsored nofollow noopener">${esc(first.n)}</a> <span class="cp-glance-note">(Amazon)</span>`;
+  else buy = `<a href="${esc(retag(first.u, 'country'))}" target="_blank" rel="sponsored nofollow noopener">${esc(first.n)}</a> <span class="cp-glance-note">(${isSearch(first.u) ? 'Amazon search' : 'Amazon'})</span>`;
   const rows = [
     ['Top brands', esc(listAnd(d.topBrands))],
     ['Most popular flavors', esc(listAnd(d.popularFlavors.slice(0, 3)))],
@@ -306,6 +317,7 @@ function glanceBox(x) {
       <dl class="cp-glance-grid">
 ${rows.map(([k, v]) => `        <div><dt>${k}</dt><dd>${v}</dd></div>`).join('\n')}
       </dl>
+      <p class="cp-glance-guide"><a href="${(BUY_GUIDE[slug] || BUY_GUIDE_DEFAULT)[0]}">${(BUY_GUIDE[slug] || BUY_GUIDE_DEFAULT)[1]} &#8594;</a></p>
       <nav class="cp-jump" aria-label="On this page">${jump.map(([id, l]) => `<a href="#${id}">${l}</a>`).join('')}</nav>
     </section>
 `;
