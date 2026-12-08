@@ -96,7 +96,7 @@ export default function morePages({ amazonSearch, esc, ROOT }) {
         ['Ninja Air Fryer (AF101 and successors)', 'Ninja&#8217;s basic basket air fryer is one of the best-known models. Check which generation the listing is selling.', D('B07FDJMC9Q')],
         ['Ninja Foodi DualZone Air Fryer', 'Two separate baskets, which lets you cook two batches of slices, or two seasonings, at the same time.', S('Ninja Foodi DualZone air fryer')],
         ['COSORI Pro LE Air Fryer', 'A popular COSORI basket model.', D('B0936FGLQS')],
-        ['Instant Vortex Plus Air Fryer', 'From the maker of the Instant Pot. Several sizes are sold under the Vortex name.', S('Instant Vortex Plus air fryer')],
+        ['Instant Vortex Plus Air Fryer', 'From the maker of the Instant Pot. Several sizes are sold under the Vortex name.', D('B07VHFMZHJ')],
         ['Philips Essential Airfryer', 'Philips&#8217; mainstream basket air fryer.', S('Philips Essential Airfryer')],
       ] }],
       extra: `
@@ -122,7 +122,7 @@ export default function morePages({ amazonSearch, esc, ROOT }) {
       introDark: 'Season while the chips are still warm, so the powder sticks.',
       intro: 'Factory chips are seasoned in a tumbling drum straight after frying. At home, the equivalent is to toss warm chips in a bowl with the seasoning; BBC Food says to season crisps while they&#8217;re still warm. BBC Good Food&#8217;s air-fryer recipe suggests barbecue rub, garlic granules or paprika. Below are six widely sold seasonings that work on chips. Each one links to an Amazon search; check the ingredients and pack size on the listing.',
       sections: [{ id: 'picks', h2: 'Seasonings to Try', items: [
-        ['Tajín Clásico Seasoning', 'Mexico&#8217;s chilli-lime-salt seasoning, close to the chile-and-lime chips in our <a href="/mexico/">Mexico guide</a>.', S('Tajin Clasico seasoning')],
+        ['Tajín Clásico Seasoning', 'Mexico&#8217;s chilli-lime-salt seasoning, close to the chile-and-lime chips in our <a href="/mexico/">Mexico guide</a>.', D('B008C98U3K')],
         ['Old Bay Seasoning', 'The classic Chesapeake Bay seafood seasoning, also used on chips in the US. <a href="/united-states/">United States guide</a>.', S('Old Bay seasoning')],
         ['Ranch seasoning mix', 'Dry ranch mix (for example Hidden Valley) gives a ranch-style chip. Toss it on the chips sparingly, because the mixes are salty.', S('Hidden Valley ranch seasoning mix')],
         ['Smoked paprika', 'For a paprika chip like the ones popular in <a href="/germany/">Germany</a>, <a href="/netherlands/">the Netherlands</a> and <a href="/poland/">Poland</a>. See our <a href="/flavors/paprika/">paprika chips page</a>.', S('smoked paprika')],
@@ -167,7 +167,7 @@ export default function morePages({ amazonSearch, esc, ROOT }) {
         <li><strong>A mandoline slicer</strong> for even, paper-thin slices: <a href="/best-mandoline-slicers-for-chips/">our mandoline guide</a> &#183; ${buy(D('B0716HGWWK'), 'OXO Good Grips Chef&#8217;s Mandoline on Amazon')} &#183; ${buy(S('cut resistant gloves kitchen'), 'cut-resistant gloves on Amazon')}</li>
         <li><strong>A deep fryer</strong> (classic crisps): <a href="/best-deep-fryers-for-chips/">our deep fryer guide</a> &#183; ${buy(D('B00NQ7QFGM'), 'T-fal Ultimate EZ Clean on Amazon')}</li>
         <li><strong>Or an air fryer</strong> (less oil): <a href="/best-air-fryers-for-chips/">our air fryer guide</a> &#183; ${buy(D('B07FDJMC9Q'), 'Ninja Air Fryer on Amazon')}</li>
-        <li><strong>Seasoning</strong>: <a href="/chip-seasoning-powders/">our chip seasoning guide</a> &#183; ${buy(S('Tajin Clasico seasoning'), 'Taj&#237;n Cl&#225;sico on Amazon')} &#183; ${buy(S('smoked paprika'), 'smoked paprika on Amazon')}</li>
+        <li><strong>Seasoning</strong>: <a href="/chip-seasoning-powders/">our chip seasoning guide</a> &#183; ${buy(D('B008C98U3K'), 'Taj&#237;n Cl&#225;sico on Amazon')} &#183; ${buy(S('smoked paprika'), 'smoked paprika on Amazon')}</li>
       </ul>
       <p class="sb-muted">${SEARCH_NOTE}</p>
       </div>
