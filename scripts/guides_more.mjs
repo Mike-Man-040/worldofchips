@@ -19,6 +19,8 @@ const SEARCH_NOTE = 'Links open an Amazon search for the named model, because si
 import { DEFAULT_AMAZON_TAG } from './affiliate_tags.mjs';
 export default function morePages({ amazonSearch, esc, ROOT }) {
   const S = (q) => amazonSearch(q);
+  // Product page link with the same tag (ASINs checked against amazon.com listings, 8 Dec 2026)
+  const D = (asin) => amazonSearch('x').replace('/s?k=x&', `/dp/${asin}?`);
   const buy = (href, label) => `<a href="${esc(href)}" target="_blank" rel="sponsored nofollow noopener">${label}</a>`;
   const homeRelated = [['make-chips-at-home', '🥔 Make chips at home'], ['homemade-crisps-recipe', '📌 Homemade crisps recipe'], ['best-mandoline-slicers-for-chips', '🔪 Mandoline slicers'], ['best-deep-fryers-for-chips', '🍳 Deep fryers'], ['best-air-fryers-for-chips', '💨 Air fryers'], ['chip-seasoning-powders', '🧂 Chip seasonings']];
   const rel = (self) => homeRelated.filter(([s]) => s !== self);
@@ -32,9 +34,9 @@ export default function morePages({ amazonSearch, esc, ROOT }) {
       introDark: 'Thin, even slices are the single biggest factor in crisp homemade chips.',
       intro: 'Recipe writers agree on the tool: the mandoline. Food52&#8217;s homemade potato chip recipe slices at a 1.3&#160;mm setting, and BBC Food recommends a mandoline &#8220;to get the thinnest possible slices&#8221;. Below are five widely sold mandolines plus cut-resistant gloves. We don&#8217;t quote prices or blade specs, because they change between model years and sellers; check the listing.',
       sections: [{ id: 'picks', h2: 'Mandolines to Consider', items: [
-        ['OXO Good Grips Chef&#8217;s Mandoline Slicer', 'OXO&#8217;s full-size mandoline with a stand. A sensible pick if you want one tool for chips, fries and vegetables.', S('OXO Good Grips Chefs Mandoline Slicer')],
+        ['OXO Good Grips Chef&#8217;s Mandoline Slicer', 'OXO&#8217;s full-size mandoline with a stand. A sensible pick if you want one tool for chips, fries and vegetables.', D('B0716HGWWK')],
         ['OXO Good Grips V-Blade Mandoline Slicer', 'A V-shaped blade, which slices round potatoes from two angles at once. Compare it with the Chef&#8217;s model before buying.', S('OXO Good Grips V-Blade Mandoline Slicer')],
-        ['Benriner Japanese Mandoline', 'The plastic-bodied Japanese slicer many cooks keep for paper-thin cuts. It&#8217;s compact, with fewer extras than the OXO models.', S('Benriner Japanese Mandoline Slicer')],
+        ['Benriner Japanese Mandoline', 'The plastic-bodied Japanese slicer many cooks keep for paper-thin cuts. It&#8217;s compact, with fewer extras than the OXO models.', D('B01D2C09LW')],
         ['KitchenAid Mandoline Slicer', 'A kitchen-brand option if you prefer to buy from a maker you already use.', S('KitchenAid Mandoline Slicer')],
         ['Mueller Multi Blade Mandoline', 'A budget-friendly multi-blade slicer that is widely sold on Amazon. Check the reviews of the current version before you buy.', S('Mueller mandoline slicer')],
         ['Cut-resistant kitchen gloves', 'Recipe writers stress always using the guard, and gloves add a second layer of protection. Pick a pair rated for cut resistance.', S('cut resistant gloves kitchen')],
@@ -62,8 +64,8 @@ export default function morePages({ amazonSearch, esc, ROOT }) {
       introDark: 'A thermostat-controlled fryer keeps the oil at the 180°C (350°F) that chip recipes call for.',
       intro: 'Classic chip recipes fry thin slices in small batches at around 180&#160;&#176;C (350&#160;&#176;F). That is the temperature in Food52&#8217;s homemade potato chip recipe and BBC Good Food&#8217;s deep-fried matchstick chips. An electric deep fryer with a thermostat makes that easier to hold than a pan on the hob. Below are five widely sold fryers. We don&#8217;t quote capacities or prices, which differ by model and region.',
       sections: [{ id: 'picks', h2: 'Deep Fryers to Consider', items: [
-        ['T-fal Ultimate EZ Clean Deep Fryer', 'Known for its built-in oil filtration and storage system, which drains and stores the oil after frying. Check the listing for the current model.', S('T-fal Ultimate EZ Clean deep fryer')],
-        ['Presto FryDaddy Electric Deep Fryer', 'A long-running, simple, compact fryer. Look at the current listing for its temperature control, which is more basic than on larger fryers.', S('Presto FryDaddy electric deep fryer')],
+        ['T-fal Ultimate EZ Clean Deep Fryer', 'Known for its built-in oil filtration and storage system, which drains and stores the oil after frying. Check the listing for the current model.', D('B00NQ7QFGM')],
+        ['Presto FryDaddy Electric Deep Fryer', 'A long-running, simple, compact fryer. Look at the current listing for its temperature control, which is more basic than on larger fryers.', D('B00005KB37')],
         ['Cuisinart Deep Fryer', 'A stainless-steel countertop fryer from a major kitchen brand.', S('Cuisinart deep fryer stainless')],
         ['Hamilton Beach Professional-Style Deep Fryer', 'A basket fryer with an adjustable temperature dial. Hamilton Beach sells several sizes.', S('Hamilton Beach professional style deep fryer')],
         ['Breville Smart Fryer', 'A higher-end fryer from Breville; compare it with the others if you fry often.', S('Breville Smart Fryer')],
@@ -91,9 +93,9 @@ export default function morePages({ amazonSearch, esc, ROOT }) {
       introDark: 'Lower-oil crisps: thin slices, a little oil, a hot basket and a shake halfway through.',
       intro: 'BBC Good Food&#8217;s air-fryer crisps soak mandoline-thin slices in ice-cold water for 15 minutes and dry them thoroughly. The slices are tossed with a little oil and seasoning, then cooked at 210&#160;&#176;C for 12 to 15 minutes, with a shake halfway. Basket size matters most here, because the slices need to sit in a single layer. Below are five widely sold air fryers. We don&#8217;t quote capacities or prices; check the listing.',
       sections: [{ id: 'picks', h2: 'Air Fryers to Consider', items: [
-        ['Ninja Air Fryer (AF101 and successors)', 'Ninja&#8217;s basic basket air fryer is one of the best-known models. Check which generation the listing is selling.', S('Ninja air fryer AF101')],
+        ['Ninja Air Fryer (AF101 and successors)', 'Ninja&#8217;s basic basket air fryer is one of the best-known models. Check which generation the listing is selling.', D('B07FDJMC9Q')],
         ['Ninja Foodi DualZone Air Fryer', 'Two separate baskets, which lets you cook two batches of slices, or two seasonings, at the same time.', S('Ninja Foodi DualZone air fryer')],
-        ['COSORI Pro LE Air Fryer', 'A popular COSORI basket model.', S('COSORI Pro LE air fryer')],
+        ['COSORI Pro LE Air Fryer', 'A popular COSORI basket model.', D('B0936FGLQS')],
         ['Instant Vortex Plus Air Fryer', 'From the maker of the Instant Pot. Several sizes are sold under the Vortex name.', S('Instant Vortex Plus air fryer')],
         ['Philips Essential Airfryer', 'Philips&#8217; mainstream basket air fryer.', S('Philips Essential Airfryer')],
       ] }],
@@ -162,9 +164,9 @@ export default function morePages({ amazonSearch, esc, ROOT }) {
       <h2 style="margin-top:0">What You&#8217;ll Need</h2>
       <ul class="sb-list">
         <li><strong>Potatoes, oil and salt.</strong> See the <a href="/homemade-crisps-recipe/">homemade crisps recipe</a> for quantities and method.</li>
-        <li><strong>A mandoline slicer</strong> for even, paper-thin slices: <a href="/best-mandoline-slicers-for-chips/">our mandoline guide</a> &#183; ${buy(S('OXO Good Grips Chefs Mandoline Slicer'), 'OXO Good Grips Chef&#8217;s Mandoline on Amazon')} &#183; ${buy(S('cut resistant gloves kitchen'), 'cut-resistant gloves on Amazon')}</li>
-        <li><strong>A deep fryer</strong> (classic crisps): <a href="/best-deep-fryers-for-chips/">our deep fryer guide</a> &#183; ${buy(S('T-fal Ultimate EZ Clean deep fryer'), 'T-fal Ultimate EZ Clean on Amazon')}</li>
-        <li><strong>Or an air fryer</strong> (less oil): <a href="/best-air-fryers-for-chips/">our air fryer guide</a> &#183; ${buy(S('Ninja air fryer AF101'), 'Ninja Air Fryer on Amazon')}</li>
+        <li><strong>A mandoline slicer</strong> for even, paper-thin slices: <a href="/best-mandoline-slicers-for-chips/">our mandoline guide</a> &#183; ${buy(D('B0716HGWWK'), 'OXO Good Grips Chef&#8217;s Mandoline on Amazon')} &#183; ${buy(S('cut resistant gloves kitchen'), 'cut-resistant gloves on Amazon')}</li>
+        <li><strong>A deep fryer</strong> (classic crisps): <a href="/best-deep-fryers-for-chips/">our deep fryer guide</a> &#183; ${buy(D('B00NQ7QFGM'), 'T-fal Ultimate EZ Clean on Amazon')}</li>
+        <li><strong>Or an air fryer</strong> (less oil): <a href="/best-air-fryers-for-chips/">our air fryer guide</a> &#183; ${buy(D('B07FDJMC9Q'), 'Ninja Air Fryer on Amazon')}</li>
         <li><strong>Seasoning</strong>: <a href="/chip-seasoning-powders/">our chip seasoning guide</a> &#183; ${buy(S('Tajin Clasico seasoning'), 'Taj&#237;n Cl&#225;sico on Amazon')} &#183; ${buy(S('smoked paprika'), 'smoked paprika on Amazon')}</li>
       </ul>
       <p class="sb-muted">${SEARCH_NOTE}</p>
