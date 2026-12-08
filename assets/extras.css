@@ -111,3 +111,9 @@
   .sb-table-wrap,table{break-inside:avoid}
   #unit-price,#discuss{break-before:page}
 }
+
+/* Buying-guide button in the country At a Glance box (8 Dec 2026). */
+.cp-glance-guide{margin:.9rem 0 .2rem}
+.cp-glance-guide a{display:inline-flex;align-items:center;min-height:44px;padding:.55rem 1.1rem;border-radius:999px;background:var(--gold,#E8A838);color:#1A1108;font-weight:700;text-decoration:none;font-size:.95rem}
+.cp-glance-guide a:hover{filter:brightness(1.06)}
+@media (max-width:640px){.cp-glance-guide a{width:100%;justify-content:center;text-align:center}}

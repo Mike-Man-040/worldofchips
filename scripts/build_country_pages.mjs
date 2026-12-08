@@ -285,6 +285,14 @@ ${rest.length ? `      <div class="buy-grid" style="justify-content:center">
 }
 // Answer-first box at the top of every guide (19 Nov 2026): the page's own data, no new claims.
 // Pages with a snack-box lead point to it; Amazon never sits above a snack box.
+// Country -> its ranked buying guide (Spice Ladder-style pages convert best). Others get the variety-pack guide.
+const BUY_GUIDE = {
+  'japan': ['/best-japanese-chips/', 'The best Japanese chips to buy online'],
+  'south-korea': ['/best-korean-chips-to-buy-online/', 'The best Korean chips to buy online'],
+  'united-kingdom': ['/best-british-crisps-to-buy-online/', 'The best British crisps to buy online'],
+  'mexico': ['/best-mexican-chips-to-buy-online/', 'The best Mexican chips to buy online'],
+};
+const BUY_GUIDE_DEFAULT = ['/best-international-chip-variety-packs/', 'Try chips from many countries: best variety packs'];
 function glanceBox(x) {
   const { name, slug, d } = x;
   const N = esc(inName(name));
@@ -306,6 +314,7 @@ function glanceBox(x) {
       <dl class="cp-glance-grid">
 ${rows.map(([k, v]) => `        <div><dt>${k}</dt><dd>${v}</dd></div>`).join('\n')}
       </dl>
+      <p class="cp-glance-guide"><a href="${(BUY_GUIDE[slug] || BUY_GUIDE_DEFAULT)[0]}">${(BUY_GUIDE[slug] || BUY_GUIDE_DEFAULT)[1]} &#8594;</a></p>
       <nav class="cp-jump" aria-label="On this page">${jump.map(([id, l]) => `<a href="#${id}">${l}</a>`).join('')}</nav>
     </section>
 `;
