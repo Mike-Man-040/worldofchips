@@ -630,6 +630,23 @@ def check_chip_db(problems):
             problems.append(f"{rel}: Ministry page still points at the preview")
 
 
+def check_hreflang(problems, pages):
+    """Localized pages (/nl/, /de/, built by build_i18n.mjs): every hreflang link must be returned by the page it
+    points to. Builders that rewrite English pages drop the block, so run build_i18n.mjs last."""
+    alts = {}
+    for path in pages:
+        h = open(path, encoding="utf-8").read()
+        rel = "/" + os.path.relpath(os.path.dirname(path), ROOT).replace(os.sep, "/").strip(".") + "/"
+        rel = rel.replace("//", "/")
+        alts[rel] = set(re.findall(r'<link rel="alternate" hreflang="[a-z-]+" href="https://worldofchips\.com(/[^"]*)">', h))
+    for u, links in alts.items():
+        if u.split("/")[1] in ("nl", "de") and not links:
+            problems.append(f"{u}: localized page without hreflang links (run node scripts/build_i18n.mjs)")
+        for v in links:
+            if v != u and u not in alts.get(v, set()):
+                problems.append(f"hreflang: {v} does not link back to {u} (run node scripts/build_i18n.mjs last)")
+
+
 def main():
     problems = []
     pages, form_ids = {}, set()
@@ -673,6 +690,7 @@ def main():
         problems.append(f"sitemap mismatch: {set(locs) ^ expected}")
     n_news = check_news(problems, sitemap_root, ns)
     check_snack_boxes(problems, pages)
+    check_hreflang(problems, pages)
     check_ai_search(problems, pages)
     r = subprocess.run(["node", os.path.join(ROOT, "scripts", "build_guides.mjs"), "--check"], capture_output=True, text=True)
     if r.returncode:

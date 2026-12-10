@@ -117,3 +117,7 @@
 .cp-glance-guide a{display:inline-flex;align-items:center;min-height:44px;padding:.55rem 1.1rem;border-radius:999px;background:var(--gold,#E8A838);color:#1A1108;font-weight:700;text-decoration:none;font-size:.95rem}
 .cp-glance-guide a:hover{filter:brightness(1.06)}
 @media (max-width:640px){.cp-glance-guide a{width:100%;justify-content:center;text-align:center}}
+
+/* Localized pages (/nl/, /de/): language switch in the hero (10 Dec 2026). */
+.lang-switch{margin:.9rem 0 0;font-size:.88rem;color:rgba(245,236,215,.85)}
+.lang-switch a{color:#F5D78E;font-weight:700}

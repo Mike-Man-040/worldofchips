@@ -1212,7 +1212,8 @@ const quizOutputs = quizG ? Object.entries(quizG.quizResults).map(([k, r]) => [p
 const FROZEN = new Set(['pringles-index']);
 const outputs = [...GUIDES.filter((g) => !FROZEN.has(g.slug)).map((g) => [path.join(ROOT, g.slug, 'index.html'), retag(render(g), guideSection(g.slug))]), ...quizOutputs, [sitemapPath, newSitemap]];
 if (CHECK) {
-  const stale = outputs.filter(([p, body]) => !fs.existsSync(p) || fs.readFileSync(p, 'utf8') !== body).map(([p]) => path.relative(ROOT, p));
+  // Ignore the hreflang block that build_i18n.mjs adds to pages with translations.
+  const stale = outputs.filter(([p, body]) => !fs.existsSync(p) || fs.readFileSync(p, 'utf8').replace(/\n?<!-- HREFLANG:START -->[\s\S]*?<!-- HREFLANG:END -->/, '') !== body).map(([p]) => path.relative(ROOT, p));
   if (stale.length) { console.error(`Guide output out of date: ${stale.join(', ')}. Run: node scripts/build_guides.mjs`); process.exit(1); }
   console.log(`Guide pages up to date (${GUIDES.length}, checked ${LAST_CHECKED}).`);
 } else {
