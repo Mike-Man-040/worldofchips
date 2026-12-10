@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Localized pages (pilot, Dec 2026): /nl/, /de/, /sv/ and /fr/
+// Localized pages (pilot, Dec 2026): /nl/, /de/, /sv/, /fr/ and /es/
 //
 // Source: data/i18n/<lang>/<name>.html. Each file starts with a JSON front-matter comment:
 //   <!--{"key":"spice","slug":"pittigste-chips","title":"…","desc":"…","h1":"…","flag":"🌶️","crumb":"…",
@@ -21,20 +21,22 @@ import { bolLink, bolSearchUrl, BOL_REL, DEFAULT_AMAZON_TAG } from './affiliate_
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://worldofchips.com';
-const LANGS = ['nl', 'de', 'sv', 'fr'];
-export const KEYS = { hub: '/', spice: '/spiciest-chips/', 'nl-country': '/netherlands/', 'de-country': '/germany/', 'sv-country': '/sweden/', 'fr-country': '/france/' };
+const LANGS = ['nl', 'de', 'sv', 'fr', 'es'];
+export const KEYS = { hub: '/', spice: '/spiciest-chips/', 'nl-country': '/netherlands/', 'de-country': '/germany/', 'sv-country': '/sweden/', 'fr-country': '/france/', 'mx-country': '/mexico/' };
 const UI = {
-  nl: { home: 'Home', back: '← Terug naar World of Chips', read: 'Deze pagina in het', langs: { en: 'Engels', de: 'Duits', nl: 'Nederlands', sv: 'Zweeds', fr: 'Frans' }, upd: 'Bijgewerkt' },
-  de: { home: 'Start', back: '← Zurück zu World of Chips', read: 'Diese Seite auf', langs: { en: 'Englisch', de: 'Deutsch', nl: 'Niederländisch', sv: 'Schwedisch', fr: 'Französisch' }, upd: 'Aktualisiert' },
-  sv: { home: 'Start', back: '← Tillbaka till World of Chips', read: 'Den här sidan på', langs: { en: 'engelska', de: 'tyska', nl: 'nederländska', sv: 'svenska', fr: 'franska' }, upd: 'Uppdaterad' },
-  fr: { home: 'Accueil', back: '← Retour à World of Chips', read: 'Cette page en', langs: { en: 'anglais', de: 'allemand', nl: 'néerlandais', sv: 'suédois', fr: 'français' }, upd: 'Mis à jour le' },
+  nl: { home: 'Home', back: '← Terug naar World of Chips', read: 'Deze pagina in het', langs: { en: 'Engels', de: 'Duits', nl: 'Nederlands', sv: 'Zweeds', fr: 'Frans', es: 'Spaans' }, upd: 'Bijgewerkt' },
+  de: { home: 'Start', back: '← Zurück zu World of Chips', read: 'Diese Seite auf', langs: { en: 'Englisch', de: 'Deutsch', nl: 'Niederländisch', sv: 'Schwedisch', fr: 'Französisch', es: 'Spanisch' }, upd: 'Aktualisiert' },
+  sv: { home: 'Start', back: '← Tillbaka till World of Chips', read: 'Den här sidan på', langs: { en: 'engelska', de: 'tyska', nl: 'nederländska', sv: 'svenska', fr: 'franska', es: 'spanska' }, upd: 'Uppdaterad' },
+  es: { home: 'Inicio', back: '← Volver a World of Chips', read: 'Esta página en', langs: { en: 'inglés', de: 'alemán', nl: 'neerlandés', sv: 'sueco', fr: 'francés', es: 'español' }, upd: 'Actualizado el' },
+  fr: { home: 'Accueil', back: '← Retour à World of Chips', read: 'Cette page en', langs: { en: 'anglais', de: 'allemand', nl: 'néerlandais', sv: 'suédois', fr: 'français', es: 'espagnol' }, upd: 'Mis à jour le' },
 };
 const MONTHS = { nl: ['januari', 'februari', 'maart', 'april', 'mei', 'juni', 'juli', 'augustus', 'september', 'oktober', 'november', 'december'],
   de: ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'],
   sv: ['januari', 'februari', 'mars', 'april', 'maj', 'juni', 'juli', 'augusti', 'september', 'oktober', 'november', 'december'],
+  es: ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'],
   fr: ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'] };
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-const fmtDate = (d, lang) => { const [y, m, day] = d.split('-').map(Number); return lang === 'de' ? `${day}. ${MONTHS.de[m - 1]} ${y}` : `${day} ${MONTHS[lang][m - 1]} ${y}`; };
+const fmtDate = (d, lang) => { const [y, m, day] = d.split('-').map(Number); return lang === 'de' ? `${day}. ${MONTHS.de[m - 1]} ${y}` : lang === 'es' ? `${day} de ${MONTHS.es[m - 1]} de ${y}` : `${day} ${MONTHS[lang][m - 1]} ${y}`; };
 
 const previewIdx = process.argv.indexOf('--preview');
 const PREVIEW = previewIdx > -1 ? path.resolve(process.argv[previewIdx + 1]) : null;
@@ -98,7 +100,7 @@ ${hreflangBlock(g)}
 <meta property="og:url" content="${url}">
 <meta property="og:title" content="${esc(p.title)}">
 <meta property="og:description" content="${esc(p.desc)}">
-<meta property="og:locale" content="${{ nl: 'nl_NL', de: 'de_DE', sv: 'sv_SE', fr: 'fr_FR' }[p.lang]}">
+<meta property="og:locale" content="${{ nl: 'nl_NL', de: 'de_DE', sv: 'sv_SE', fr: 'fr_FR', es: 'es_MX' }[p.lang]}">
 <meta property="og:site_name" content="World of Chips">
 <meta property="og:image" content="${og}">
 <meta property="og:image:width" content="1200">
@@ -169,7 +171,7 @@ for (const key of Object.keys(KEYS)) {
 
 // ---------- sitemap ----------
 const smPath = path.join(ROOT, 'sitemap.xml');
-let sm = fs.readFileSync(smPath, 'utf8').replace(/\s*<url>\s*<loc>https:\/\/worldofchips\.com\/(nl|de|sv|fr)\/[^<]*<\/loc>[\s\S]*?<\/url>/g, '');
+let sm = fs.readFileSync(smPath, 'utf8').replace(/\s*<url>\s*<loc>https:\/\/worldofchips\.com\/(nl|de|sv|fr|es)\/[^<]*<\/loc>[\s\S]*?<\/url>/g, '');
 const entries = live.map((p) => `  <url>\n    <loc>${SITE}${p.url}</loc>\n    <lastmod>${p.date}</lastmod>\n    <changefreq>monthly</changefreq>\n  </url>`).join('\n');
 if (entries) sm = sm.replace('</urlset>', `${entries}\n</urlset>`);
 fs.writeFileSync(smPath, sm);

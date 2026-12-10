@@ -640,7 +640,7 @@ def check_hreflang(problems, pages):
         rel = rel.replace("//", "/")
         alts[rel] = set(re.findall(r'<link rel="alternate" hreflang="[a-z-]+" href="https://worldofchips\.com(/[^"]*)">', h))
     for u, links in alts.items():
-        if u.split("/")[1] in ("nl", "de", "sv", "fr") and not links:
+        if u.split("/")[1] in ("nl", "de", "sv", "fr", "es") and not links:
             problems.append(f"{u}: localized page without hreflang links (run node scripts/build_i18n.mjs)")
         for v in links:
             if v != u and u not in alts.get(v, set()):
