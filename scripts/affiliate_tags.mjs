@@ -27,9 +27,8 @@ export const retag = (html, section) => (section
 // Copy is limited to: Korean snack subscription box, ships internationally from daebak.co.
 export const DAEBAK_LINK = 'https://daebak.co?sca_ref=12575992.ZFUvl8WKOqs2QeWy';
 export const DAEBAK_REL = 'sponsored nofollow noopener';
-// Paku Mystery Box. Direct product URL until the affiliate path gopaku.com/WORLD20 is issued.
-// Visible pages mark that swap with one HTML comment: TODO-PAKU-AFFILIATE.
-export const PAKU_URL = 'https://gopaku.com/products/ten-ichi-mart-x-paku-mystery-box';
+// Paku Mystery Box affiliate link (code WORLD20: 20% off orders of $29.99+, once per customer).
+export const PAKU_URL = 'https://gopaku.com/WORLD20';
 export const PAKU_REL = 'sponsored nofollow noopener';
 // Box styled like the "Shop on Amazon" / Universal Yums boxes (.shop-top/.buy-btn-lg); place ABOVE Amazon picks.
 export const daebakBox = (indent = '    ') => `

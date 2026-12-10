@@ -142,11 +142,12 @@ const BOXES = [
     items: 'Varies (full-size surprise mix)',
     priceFrom: '$29.99', priceTo: '$29.99', cadence: 'one-time, no subscription',
     plans: [['One box', '$29.99']],
+    note: 'Code WORLD20 takes 20% off orders of $29.99 or more, once per customer.',
     shipEU: 'No (US only)', shipEUCost: 'n/a', shipUS: '$5.99 below $49; free to the US mainland at $49+',
     inside: 'A one-time surprise mix of full-size Japanese and Taiwanese snacks and candy, packed in New York by Paku, a New York shop for Japanese and Asian snacks. A box usually includes chips or other savory snacks, chocolate, cookies or biscuits, and candy, gummies or jelly. Some boxes also include a drink. How many items are inside varies, and the mix can&#8217;t be chosen or swapped. Nothing renews. Paku says the mystery box isn&#8217;t suitable for food allergies, because the contents aren&#8217;t known ahead of time.',
     shipping: 'Ships from New York to US addresses only. No international shipping, and no P.O. boxes or APO/FPO addresses. Shipping to the US mainland is $5.99 below $49, so one $29.99 box is $5.99, and free on orders of $49 or more (two boxes qualify). Hawaii, Alaska, Puerto Rico and US territories ship at carrier rates. Order by Tuesday 15 December 2026 for Christmas delivery to most US addresses; Hawaii, Alaska and Puerto Rico take longer. A box usually arrives 3&#8211;7 business days after it ships.',
     bestFor: 'A one-time US gift with no subscription: full-size Japanese and Taiwanese snacks and candy, shipped from New York.',
-    sources: [PAKU_URL, 'https://gopaku.com/policies/shipping-policy'],
+    sources: ['https://gopaku.com/products/ten-ichi-mart-x-paku-mystery-box', 'https://gopaku.com/policies/shipping-policy'],
   },
 ];
 
@@ -257,12 +258,12 @@ const card = (b) => `<article class="sb-box" id="${b.id}">
       <h3>${b.flag} ${esc(b.name)}</h3>
       <p class="sb-tagline">${b.tagline}</p>
       <dl class="sb-facts">
-        <dt>Price (USD)</dt><dd><ul>${b.plans.map(([k, v]) => `<li><strong>${k}:</strong> ${v}</li>`).join('')}</ul><span class="sb-muted">Shipping is extra unless noted. Prices checked ${b.checkedLabel || LAST_CHECKED_LABEL}.</span></dd>
+        <dt>Price (USD)</dt><dd><ul>${b.plans.map(([k, v]) => `<li><strong>${k}:</strong> ${v}</li>`).join('')}</ul><span class="sb-muted">Shipping is extra unless noted. Prices checked ${b.checkedLabel || LAST_CHECKED_LABEL}.</span>${b.note ? ` ${b.note}` : ''}</dd>
         <dt>What&#8217;s inside</dt><dd>${b.inside}</dd>
         <dt>Shipping</dt><dd>${b.shipping}</dd>
         <dt>Best for</dt><dd>${b.bestFor}</dd>
       </dl>
-      ${b.id === 'paku' ? '<!-- TODO-PAKU-AFFILIATE: swap https://gopaku.com/products/ten-ichi-mart-x-paku-mystery-box for https://gopaku.com/WORLD20 when the affiliate link is issued. Every Paku product link on this page uses that URL. -->\n      ' : ''}<p class="sb-cta">${brandLink(b, `Visit ${esc(b.name.split(' / ')[0])} &#8599;`)}${b.boxUrl ? ` ${brandLink(b, 'Japan Candy Box subscription &#8599;', b.boxUrl)}` : ''}</p>
+      <p class="sb-cta">${brandLink(b, `Visit ${esc(b.name.split(' / ')[0])} &#8599;`)}${b.boxUrl ? ` ${brandLink(b, 'Japan Candy Box subscription &#8599;', b.boxUrl)}` : ''}</p>
       <p class="sb-sources">Sources: ${b.sources.map(srcLink).join(', ')}</p>
     </article>`;
 
@@ -363,7 +364,7 @@ ${photoFigure('japanese-snacks', { eager: true })}    <section class="cp-section
         <li><strong>Best Korean box (and for chip lovers)</strong>${brandLink(byId.daebak, 'Daebak SnackFever')}: 8+ or 12+ snacks, $40/$55 per seasonal box</li>
         <li><strong>Cheapest Japanese monthly box</strong>${brandLink(byId.japancandybox, 'Japan Candy Box', byId.japancandybox.boxUrl)}: 10+ snacks, $25&#8211;$31</li>
         <li><strong>Best for variety (US/Canada)</strong>${brandLink(byId.universalyums, 'Universal Yums')}: a new country each month, from $18</li>
-        <li><strong>Best one-time box (no subscription)</strong>${brandLink(byId.paku, 'Paku Mystery Box')}: full-size Japanese and Taiwanese snacks, $29.99, US only</li>
+        <li><strong>Best one-time box (no subscription)</strong>${brandLink(byId.paku, 'Paku Mystery Box')}: full-size Japanese and Taiwanese snacks, $29.99, US only. Code WORLD20 takes 20% off orders of $29.99 or more, once per customer.</li>
       </ul>
     </section>
 
@@ -426,7 +427,7 @@ ${bolBox([{ n: 'Japanese snacks', q: 'japanse snacks' }, { n: 'Korean snacks', q
 
     <section class="cp-section" id="method">
       <h2>How We Checked</h2>
-      <p>Every price, plan, item count and shipping rule on this page was read from the company&#8217;s own website or help center in ${LAST_CHECKED_LABEL}, except the Paku Mystery Box, which was read from gopaku.com on ${PAGE_UPDATED_LABEL}. The sources are listed under each box. Prices, shipping fees and customs rules change often, and promotions come and go, so always confirm the total at checkout. Universal Yums and Daebak links on this page are affiliate links: World of Chips may earn a commission if you subscribe, at no extra cost to you. The Paku Mystery Box link is a direct product link. The other snack-box links are plain links to each company&#8217;s own site. That doesn&#8217;t change which boxes we include.</p>
+      <p>Every price, plan, item count and shipping rule on this page was read from the company&#8217;s own website or help center in ${LAST_CHECKED_LABEL}, except the Paku Mystery Box, which was read from gopaku.com on ${PAGE_UPDATED_LABEL}. The sources are listed under each box. Prices, shipping fees and customs rules change often, and promotions come and go, so always confirm the total at checkout. Universal Yums and Daebak links on this page are affiliate links: World of Chips may earn a commission if you subscribe, at no extra cost to you. The Paku Mystery Box link is an affiliate link too, and may earn a commission if you order, at no extra cost to you. The other snack-box links are plain links to each company&#8217;s own site. That doesn&#8217;t change which boxes we include.</p>
     </section>
 
     ${newsletterBlock('    ')}
