@@ -1,5 +1,64 @@
 [
   {
+    "id": "walkers-do-us-a-flavour-2026-salt-pepper-chicken-winner",
+    "date": "2026-12-10",
+    "title": "Walkers Makes Do Us A Flavour Winner Salt & Pepper Chicken a Permanent Crisp",
+    "summary": "Metro reports that Salt & Pepper Chicken has won Walkers’ 2026 Do Us A Flavour contest and will join the brand’s permanent UK crisp line-up, beating fellow finalist Grilled Cheese & Chilli Jam. The flavour was created by Lydia Houghton, a 54-year-old supply teacher from Malmesbury, Wiltshire, who gets a share of sales of her packets worth up to £500,000. It is sold in 6-packs in supermarkets nationwide.",
+    "category": "New Flavor",
+    "country": "united-kingdom",
+    "source_name": "Metro",
+    "source_url": "https://metro.co.uk/2026/12/10/walkers-just-added-best-new-flavour-years-permanent-crisp-range-29843206/"
+  },
+  {
+    "id": "pepsico-us-leadership-shakeup-supply-chain-halt-2026",
+    "date": "2026-12-09",
+    "title": "PepsiCo Reshuffles U.S. Leadership and Drops Plan to Merge Food and Drink Supply Chains",
+    "summary": "CNBC reports that PepsiCo, owner of Lay’s and the rest of Frito-Lay, is changing its U.S. leadership and reversing a pilot to combine the North American supply chains of its food and beverage units. Michael Del Pozzo moves from U.S. beverages to lead U.S. foods, Bryan Santee takes over U.S. beverages, and U.S. foods chief Rachel Ferdinando will retire. The memo said the integration added complexity and resources would go to faster growth.",
+    "category": "Industry",
+    "country": "united-states",
+    "source_name": "CNBC",
+    "source_url": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html"
+  },
+  {
+    "id": "calbee-consomme-punch-shiawase-butter-365-percent-2026",
+    "date": "2026-12-04",
+    "title": "Calbee Turns Consomme Punch and Shiawase Butter Up to 365% for Year-End",
+    "summary": "Calbee is releasing two limited potato chips at convenience stores across Japan from December 14. Consomme Punch 365% boosts the consommé flavour of the long-running Consomme Punch, which first appeared in 1978, while Shiawase Butter 365% uses 365% more butter powder than the regular Shiawase Butter. Both come in 82 g bags with an expected price of around ¥290 including tax.",
+    "category": "New Flavor",
+    "country": "japan",
+    "source_name": "Calbee (PR Times)",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000002012.000030525.html"
+  },
+  {
+    "id": "koikeya-vivant-yuzu-kosho-consomme-chips-2026",
+    "date": "2026-12-04",
+    "title": "Koikeya Launches VIVANT Tie-In Chips in Yuzu Kosho and Consommé",
+    "summary": "Koikeya has released the third round of its collaboration with the TBS drama VIVANT, timed to the film that opened on December 4. The two 55 g chips are “Shock: Fragrant Yuzu Kosho”, mixing yuzu, chicken umami and the sharp heat of yuzu kosho, and “Ark of Umami: Gathering Consommé”, a rich consommé built on beef, pork and chicken. They reached convenience stores on December 7, with supermarkets following on December 14.",
+    "category": "New Flavor",
+    "country": "japan",
+    "source_name": "Nissin Foods Group",
+    "source_url": "https://www.nissin.com/jp/company/news/14010/"
+  },
+  {
+    "id": "haitai-honey-butter-chip-cheongyang-truffle-2026",
+    "date": "2026-11-25",
+    "title": "Haitai’s Honey Butter Chip Gets Its First Spicy Flavour in 12 Years",
+    "summary": "Haitai Confectionery has launched Honey Butter Chip Cheongyang Truffle, the first spicy take on its sweet-and-salty Honey Butter Chip since 2014. It combines acacia honey and butter with Cheongyang chilli heat and a truffle note, and the “Seoul Night” pack shows the Han River at night, aimed at the growing number of visitors to Korea. Haitai also plans to introduce it in overseas markets including China and the United States.",
+    "category": "New Flavor",
+    "country": "south-korea",
+    "source_name": "NOCUTNEWS",
+    "source_url": "https://en.nocutnews.co.kr/news/6612337"
+  },
+  {
+    "id": "lays-philippines-christmas-carbonara-creme-brulee-draft-beer-2026",
+    "date": "2026-12-09",
+    "title": "Lay’s Philippines Launches Christmas Carbonara, Crème Brûlée and Draft Beer Chips",
+    "summary": "Lay’s is selling three limited-edition holiday flavours in the Philippines this Christmas: Creamy Carbonara, Crème Brûlée and Draft Beer. The Manila Times says they are inspired by foods on Filipino holiday tables, from creamy pasta to the caramelised dessert and malty draft beer. The chips are available at leading supermarkets nationwide for a suggested retail price of 94 pesos.",
+    "category": "New Flavor",
+    "source_name": "The Manila Times",
+    "source_url": "https://www.manilatimes.net/2026/12/09/the-sunday-times/places-and-palates/a-taste-of-christmas-in-every-crunch/2486519"
+  },
+  {
     "id": "gardschips-parmesan-name-ban-2026",
     "date": "2026-11-21",
     "title": "Gårdschips to Rename Parmesan Chips After EU Name Objection",
