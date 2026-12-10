@@ -260,8 +260,8 @@ export default function morePages({ amazonSearch, esc, ROOT }) {
   }).join('\n        ');
   const spice = { slug: 'spiciest-chips', flag: '🌶️', crumb: 'Spice Ladder', snackLead: true, ...CK,
     h1: 'Spiciest Chips Ranked by Heat: The Chip Spice Ladder',
-    title: 'Spiciest Chips Ranked by Heat | World of Chips',
-    desc: 'A heat ranking, not a shopping list: eleven spicy chips ranked by evidence: the pepper each uses, its Scoville range and the maker\u2019s own heat claims, from jalapeño kettle chips through Paqui ghost pepper and Carolina Reaper chips to the discontinued One Chip Challenge.',
+    title: 'Spiciest Chips in the World, Ranked by Heat | World of Chips',
+    desc: 'The spiciest chips in the world, ranked by heat: eleven chips from jalape\u00f1o kettle chips to Paqui ghost pepper and Carolina Reaper, with the Scoville range of each pepper and where to buy them.',
     introDark: 'A heat ranking in eleven rungs, from a gentle jalapeño kettle chip to the Carolina Reaper chip that was pulled from sale.',
     intro: 'Chip makers don&#8217;t publish Scoville ratings for their chips, so we rank by evidence, in this order: (1) the hottest pepper the maker names on the pack or listing, using its published Scoville range; (2) the maker&#8217;s own heat claim; (3) only where those run out, our <strong>editorial estimate</strong>, marked [E]. Each rung shows its basis: [M] maker, [P] pepper SHU, [E] estimate. Pepper heat isn&#8217;t chip heat: dose matters, so treat neighbouring rungs as close calls. Where we quote Scoville heat units (SHU), they describe the <em>pepper</em>, not the finished chip, and come from the cited source. Disagree with the order? Good: tell us via the newsletter. Just want to order something hot? Our buying guide, <a href="/spiciest-chips-you-can-buy/">spicy chips to buy online</a>, lists seven picks with in-stock Amazon pages.',
     sections: [],
@@ -292,7 +292,9 @@ ${nextSteps([
 
   // ---------- flavour pages ----------
   const F = [
-    { s: 'prawn-cocktail', n: 'Prawn Cocktail', flag: '🦐', countries: [['united-kingdom', '🇬🇧 United Kingdom']],
+    { s: 'prawn-cocktail', n: 'Prawn Cocktail', flag: '🦐',
+      t: 'Prawn Cocktail Crisps: 1970s Origins | World of Chips',
+      d: 'Walkers introduced prawn cocktail crisps in the 1970s, inspired by the fashionable prawn cocktail starter. The history, who makes them and where to buy prawn cocktail crisps.', countries: [['united-kingdom', '🇬🇧 United Kingdom']],
       lead: 'Prawn cocktail crisps are a sweet, tangy, tomato-and-seafood-sauce flavour and a fixture of British crisp aisles.',
       hist: 'Walkers introduced Prawn Cocktail in the 1970s, inspired by the prawn cocktail starter that was fashionable at the time. As of 2010 it ranked fourth among Walkers&#8217; flavours, after Cheese &amp; Onion, Ready Salted and Salt &amp; Vinegar. Ireland&#8217;s Tayto also sells a Prawn Cocktail crisp.',
       buy: 'Walkers Prawn Cocktail', src: [WP('Walkers_(snack_foods)'), WP('Tayto_(Republic_of_Ireland)')] },
@@ -300,7 +302,9 @@ ${nextSteps([
       lead: 'Ketchup chips are Canada&#8217;s signature flavour: tangy-sweet tomato, sugar and vinegar, closer to &#8220;inspired by ketchup&#8221; than the real thing.',
       hist: 'Ketchup chips appeared by the 1970s. Their Canadian introduction is usually credited to Hostess Potato Chips, which experimented with new flavours in the early 1970s. They are available in almost every Canadian grocery store. Supply in the United States is limited: Old Dutch stopped selling them there, and Frito-Lay doesn&#8217;t sell its ketchup chips in the US. Walkers made a Heinz-partnered ketchup crisp in the UK from 2001.',
       buy: 'ketchup potato chips Canada', src: [WP('Ketchup_chips')] },
-    { s: 'salt-and-vinegar', n: 'Salt &amp; Vinegar', flag: '🧂', countries: [['united-kingdom', '🇬🇧 United Kingdom'], ['canada', '🇨🇦 Canada'], ['united-states', '🇺🇸 United States']],
+    { s: 'salt-and-vinegar', n: 'Salt &amp; Vinegar', flag: '🧂',
+      t: 'Salt & Vinegar Crisps: Launched in 1967 | World of Chips',
+      d: 'Salt & vinegar crisps went national in Britain in 1967: Smith’s launched them after a test by its subsidiary Tudor, and Walkers followed the same year. The history and where to buy them.', countries: [['united-kingdom', '🇬🇧 United Kingdom'], ['canada', '🇨🇦 Canada'], ['united-states', '🇺🇸 United States']],
       lead: 'Salt &amp; vinegar is the sharp, mouth-puckering classic, and in Britain it&#8217;s inseparable from fish and chips.',
       hist: 'In the UK, Smith&#8217;s answered Golden Wonder&#8217;s cheese &amp; onion with salt &amp; vinegar. It was tested first by its north-east England subsidiary Tudor and launched nationally in 1967, starting a two-decade flavour war. Walkers launched its own Salt and Vinegar in 1967, inspired by fish and chips. In a 2024 Perspectus Global survey of British crisp eaters, Walkers Salt &amp; Vinegar came third.',
       buy: 'salt and vinegar chips', src: [WP('Potato_chip'), WP('Walkers_(snack_foods)')] },
@@ -328,7 +332,9 @@ ${nextSteps([
       lead: 'Flamin&#8217; Hot is Frito-Lay&#8217;s red-dusted chilli seasoning, used on Cheetos, Lay&#8217;s, Ruffles, Doritos and more.',
       hist: 'Frito-Lay filed a trademark for Flamin&#8217; Hot in June 1990. From August 1990 it test-marketed spicy Lay&#8217;s, Cheetos, Fritos and Bakenets in Chicago, Detroit and Houston. Former Frito-Lay employee Richard Monta&#241;ez says he invented Flamin&#8217; Hot Cheetos, a story told in the 2023 film <em>Flamin&#8217; Hot</em>. Frito-Lay told the LA Times it does not credit the creation to him, and credits a team managed by Lynne Greenfeld.',
       buy: 'Flamin Hot chips', src: [WP('Flamin%27_Hot')] },
-    { s: 'cheese-and-onion', n: 'Cheese &amp; Onion', flag: '🧀', countries: [['united-kingdom', '🇬🇧 United Kingdom']],
+    { s: 'cheese-and-onion', n: 'Cheese &amp; Onion', flag: '🧀',
+      t: 'Cheese & Onion Crisps: First Made in 1954 | World of Chips',
+      d: 'Cheese & onion crisps were first made in 1954, when Joe “Spud” Murphy of Ireland’s Tayto found a way to season crisps during production. The sourced history and where to buy them.', countries: [['united-kingdom', '🇬🇧 United Kingdom']],
       lead: 'Cheese &amp; onion is where flavoured crisps began, and it&#8217;s still Britain&#8217;s favourite.',
       hist: 'In 1954, Joe &#8220;Spud&#8221; Murphy, owner of Ireland&#8217;s Tayto, developed a way to add cheese and onion seasoning during production, creating the first flavoured crisps. Walkers followed with its own Cheese and Onion, inspired by the ploughman&#8217;s lunch, and as of 2010 it was the brand&#8217;s most popular flavour. A 2024 Perspectus Global survey also put Walkers Cheese &amp; Onion first among British crisp eaters.',
       buy: 'cheese and onion crisps', src: [WP('Walkers_(snack_foods)'), WP('Tayto_(Republic_of_Ireland)')] },
@@ -336,8 +342,8 @@ ${nextSteps([
   const plain = (s) => s.replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n)).replace(/&amp;/g, '&');
   const flavorPages = F.map((f) => ({ slug: `flavors/${f.s}`, flag: f.flag, crumb: plain(f.n), parent: ['flavors', 'Flavours'], ...CK,
     h1: `${plain(f.n)} Chips: Origin, History & Where to Buy`,
-    title: [`${plain(f.n)} Chips: Origins & Where to Buy | World of Chips`, `${plain(f.n)} Chips: Where to Buy | World of Chips`].find((t) => t.length <= 62) || `${plain(f.n)} Chips | World of Chips`,
-    desc: `${plain(f.lead.replace(/<[^>]+>/g, ''))} Sourced history, the countries that love it, and where to buy ${plain(f.n).toLowerCase()} chips online.`,
+    title: f.t || [`${plain(f.n)} Chips: Origins & Where to Buy | World of Chips`, `${plain(f.n)} Chips: Where to Buy | World of Chips`].find((t) => t.length <= 62) || `${plain(f.n)} Chips | World of Chips`,
+    desc: f.d || `${plain(f.lead.replace(/<[^>]+>/g, ''))} Sourced history, the countries that love it, and where to buy ${plain(f.n).toLowerCase()} chips online.`,
     introDark: f.lead, intro: f.lead, sections: [],
     shopTop: { href: S(f.buy), title: `Shop ${f.n} Chips on Amazon`, text: `Imported bags go in and out of stock, so this opens an Amazon search for ${f.n.toLowerCase()} chips. Check the pack size and seller.`, label: 'Shop on Amazon' },
     body: `
