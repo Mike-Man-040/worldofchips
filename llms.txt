@@ -79,6 +79,12 @@ World of Chips is an independent guide to potato chip culture around the world: 
 - [Chips in Deutschland: Marken, Sorten, Geschichte](https://worldofchips.com/de/chips-deutschland/): Kartoffelchips in Deutschland: die Geschichte seit 1951, die größten Marken (Lorenz, funny-frisch, Chio), warum Paprika so beliebt ist und Sorten wie Currywurst.
 - [Chips aus aller Welt: Marken und Sorten](https://worldofchips.com/de/): Chipsmarken, Sorten und Geschichten aus 28 Ländern, jetzt auch auf Deutsch: Chips in Deutschland, die schärfsten Chips der Welt und besondere Sorten von Ketchup bis Honigbutter.
 - [Die schärfsten Chips der Welt: die Schärfeleiter](https://worldofchips.com/de/schaerfste-chips/): Elf scharfe Chips von mild bis extrem sortiert: von Jalapeño-Chips bis Carolina Reaper, mit dem Scoville-Wert der verwendeten Chili und wo du sie kaufen kannst.
+- [Chips i Sverige: märken, smaker och historia](https://worldofchips.com/sv/chips-sverige/): Chips i Sverige: hur Estrella och OLW började, Sveriges favoritsmaker från Sourcream & Onion till dill och gräslök, och varför chips hör till fredagsmyset.
+- [Chips från hela världen: märken och smaker](https://worldofchips.com/sv/): Chipsmärken, smaker och historier från 28 länder, nu även på svenska: chips i Sverige, världens starkaste chips och udda smaker från ketchup till honungssmör.
+- [Världens starkaste chips: hettastegen](https://worldofchips.com/sv/starkaste-chips/): Elva starka chips rangordnade från milda till extremt heta: från jalapeñochips till Carolina Reaper, med chilins Scoville-värde och var du kan köpa dem.
+- [Les chips en France : marques, saveurs, histoire](https://worldofchips.com/fr/chips-france/): Les chips en France : Vico depuis 1955, Bret's et ses saveurs régionales, les parts de marché de Lay's, Bret's et Intersnack, et l'essor des chips à l'apéro.
+- [Les chips les plus piquantes du monde](https://worldofchips.com/fr/chips-les-plus-piquantes/): Onze chips piquantes classées de douces à extrêmes : des chips au jalapeño au Carolina Reaper, avec l'indice de Scoville du piment utilisé et où les acheter.
+- [Chips du monde entier : marques et saveurs](https://worldofchips.com/fr/): Marques, saveurs et histoires de chips de 28 pays, désormais en français : les chips en France, les chips les plus piquantes du monde et des saveurs insolites, du ketchup au beurre au miel.
 
 ## Flavour pages
 
