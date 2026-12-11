@@ -730,6 +730,63 @@ var m=location.search.match(/[?&]r=([a-z-]+)/);if(m)show(m[1],false);})();`;
     sources: [HP, REG, PARMCASE, FETACASE, FETAEC, CHAMP],
     related: [['sweden', '🇸🇪 Chips in Sweden'], ['italy', '🇮🇹 Chips in Italy'], ['flavors/cheese-and-onion', '🧀 Cheese &amp; onion'], ['flavors/dill-pickle', '🥒 Dill pickle'], ['flavors', '🌍 All chip flavours']] };
 
+  // ---------- are smoky bacon crisps being banned? (11 Dec 2026) ----------
+  const SM = {
+    ec: 'https://ec.europa.eu/newsroom/sante/items/827828/en',
+    reg: 'https://eur-lex.europa.eu/eli/2024/2067/oj',
+    fw: 'https://foodwatch.org/en/european-ban-on-smoke-flavourings-step-in-the-right-direction',
+    it: 'https://irishtimes.com/ireland/2026/11/12/kerry-group-fails-in-challenge-to-eus-phasing-out-of-smoke-flavourings/',
+    gbn: 'https://www.gbnews.com/politics/brexit-fury-nigel-farage-keir-starmer-british-product',
+    nf: 'https://www.newfoodmagazine.com/uk-eu-brexit-reset-agreement-signed-to-target-food-trade-and-sustainability/2137052.article',
+    sps: 'https://www.gov.uk/government/publications/ukeu-summit-2026-key-documents/uk-eu-summit-2026-explainer-sps-html',
+    scope: 'https://www.gov.uk/government/news/uk-eu-sps-agreement-legislation-in-scope',
+    fish: 'https://www.gov.uk/government/publications/sps-agreement-preparing-your-business/fish-and-shellfish-preparing-your-business',
+    grocer: 'https://www.thegrocer.co.uk/analysis-and-features/is-food-and-drink-ready-for-the-eu-reset/716992.article',
+  };
+  const smoky = { slug: 'smoky-bacon-crisps-ban', flag: '🥓', crumb: 'Are smoky bacon crisps being banned?', checked: '2026-12-11', checkedLabel: '11 December 2026', disc: false,
+    h1: 'Are Smoky Bacon Crisps Being Banned in the UK?',
+    title: 'Are Smoky Bacon Crisps Being Banned? | World of Chips',
+    desc: 'Nigel Farage says the UK–EU food deal means smoky bacon crisps can’t be made in the UK. What the rules say: 8 smoke flavourings, the EU dates, and 1 March 2028 for the UK.',
+    introDark: 'A viral claim, an EU rule on eight smoke flavourings, and a UK deal that starts in 2028.',
+    intro: `Nigel Farage has said that the UK&#8217;s new food agreement with the EU means smoky bacon crisps can no longer be made in Britain. This page sets out what the rules actually cover and when they apply. In short: the rules remove eight specific smoke flavourings, not the smoky bacon flavour itself, and in Great Britain they are not due to apply until 1 March 2028.`,
+    sections: [],
+    body: `
+    <section class="cp-section" id="claim">
+      <h2>The claim</h2>
+      <p>Speaking on GB News, Nigel Farage, leader of Reform UK, said the government&#8217;s EU reset &#8220;has harmonised us with EU food rules&#8221; and that, as a result, &#8220;your traditional smoky bacon crisps can no longer be manufactured in this country&#8221; (${extA(SM.gbn, 'GB News')}). He has repeated the point in a video on TikTok.</p>
+      <p>The UK government describes the same agreement differently: it says the deal will make it easier and cheaper to move many products between the UK and the EU and help ease pressure on food prices (${extA(SM.sps, 'GOV.UK explainer')}).</p>
+    </section>
+    <section class="cp-section" id="eu-rule">
+      <h2>What the EU rule does</h2>
+      <p>In April 2024, EU member states backed a European Commission proposal not to renew the authorisation of eight smoke flavourings (${extA(SM.ec, 'European Commission')}). The rule was adopted as ${extA(SM.reg, 'Implementing Regulation (EU) 2024/2067')}. According to the food-safety group foodwatch, the European Food Safety Authority found that six of the eight contain substances that can damage DNA, and could not rule out such effects for the other two (${extA(SM.fw, 'foodwatch')}).</p>
+      <p>The phase-out depends on how the flavouring is used:</p>
+      <ul class="sb-list">
+        <li><strong>Added for extra flavour</strong> (crisps, soups, sauces): two years, which ran until July 2026.</li>
+        <li><strong>Used instead of traditional smoking</strong> (ham, fish, cheese): five years, until July 2029.</li>
+      </ul>
+      <p>The flavour is not banned. EU producers have mostly moved to alternative ingredients that give a similar taste, according to ${extA(SM.it, 'The Irish Times')}, which also reported in November 2026 that the ingredients company Kerry Group lost its court challenge to the rule.</p>
+    </section>
+    <section class="cp-section" id="uk">
+      <h2>What changes in the UK, and when</h2>
+      <p>The eight flavourings remain authorised in Great Britain for now (${extA(SM.fish, 'GOV.UK')}). Northern Ireland already follows the EU rule under the Windsor Framework (${extA(SM.grocer, 'The Grocer')}).</p>
+      <p>The UK and the EU formally confirmed their food and farming agreement (the SPS agreement) at a summit in Brussels on 20 November 2026 (${extA(SM.nf, 'New Food Magazine')}). The government says it will apply from 1 March 2028, subject to UK and EU procedures, and that the whole UK and the EU will then have the same rules in the areas it covers (${extA(SM.sps, 'GOV.UK')}). The EU smoke-flavourings regulation is on the government&#8217;s list of legislation in scope (${extA(SM.scope, 'GOV.UK')}).</p>
+      <p>So, unless the terms change, crisps made in Great Britain would have to stop using the eight flavourings from 2028. Makers that use them would need to reformulate, as EU makers have already done. Public information does not say which British brands use the affected flavourings, so we are not naming any.</p>
+    </section>
+    <section class="cp-section" id="shoppers">
+      <h2>What it means for shoppers</h2>
+      <p>Smoky bacon crisps are still on sale in the EU, made with other ingredients. In Great Britain nothing changes before 2028. Whether a reformulated bag tastes different is the open question, and the one we would like to hear your view on.</p>
+      <p>Looking for British crisps abroad? See our guide to <a href="/best-british-crisps-to-buy-online/">British crisps you can buy online</a>, or the <a href="/flavors/bbq/">barbecue flavour page</a> for the wider smoky family.</p>
+    </section>`,
+    faqs: [
+      ['Are smoky bacon crisps being banned in the UK?', 'Not the flavour. The UK–EU SPS agreement, which the government says will apply from 1 March 2028, brings the EU rule on eight smoke flavourings into force in Great Britain. Crisps that use those flavourings would need new recipes; smoky bacon crisps made with other ingredients can still be sold, as they are in the EU.'],
+      ['Why did the EU stop allowing the smoke flavourings?', 'The European Food Safety Authority found that six of the eight contain substances that can damage DNA and could not rule out such effects for the other two, according to foodwatch. The EU did not renew their authorisation in 2024.'],
+      ['When did the EU rule apply to crisps?', 'For foods where the smoke flavouring is added for extra flavour, such as crisps, soups and sauces, the phase-out period was two years, until July 2026. For foods where it replaces traditional smoking, such as ham, fish and cheese, it is five years, until July 2029.'],
+      ['What did Nigel Farage say?', 'On GB News he said the EU reset has harmonised the UK with EU food rules, so traditional smoky bacon crisps can no longer be manufactured in the UK. The agreement is due to apply from 1 March 2028.'],
+      ['Which brands are affected?', 'Public information does not say which British brands use the eight affected flavourings, so we do not name any.'],
+    ],
+    sources: [SM.gbn, SM.sps, SM.ec, SM.reg, SM.fw, SM.it, SM.fish, SM.grocer, SM.nf, SM.scope],
+    related: [['united-kingdom', '🇬🇧 Crisps in the UK'], ['best-british-crisps-to-buy-online', '🛒 British crisps to buy online'], ['flavors/bbq', '🔥 Barbecue flavour'], ['why-chips-cant-be-called-parmesan', '🧀 Why chips can’t be called parmesan'], ['flavors', '🌍 All chip flavours']] };
+
   // ---------- classroom page (6 Dec 2026): for teachers, no affiliate links ----------
   const PI = (() => {
     const lines = fs.readFileSync(path.join(ROOT, 'data', 'pringles_index_2026-10.csv'), 'utf8').trim().split('\n');
@@ -826,5 +883,5 @@ var m=location.search.match(/[?&]r=([a-z-]+)/);if(m)show(m[1],false);})();`;
     sources: [],
     related: [['which-chip-are-you', '❓ Chip quiz'], ['pringles-index', '📊 Pringles Index'], ['flavors', '🌍 Chip flavours'], ['whats-in-a-bag-of-chips', '🧪 What’s in a bag?']],
   };
-  return [...hubAndRecipe, ...cluster.map((g) => ({ ...CK, ...g })), spice, flavorIndex, ...flavorPages, calendar, halloween, quiz, submit, pringlesPage({ esc, ROOT, CK }), shrink, study, parmesan, classroom].map((g) => ({ ...CK, ...g }));
+  return [...hubAndRecipe, ...cluster.map((g) => ({ ...CK, ...g })), spice, flavorIndex, ...flavorPages, calendar, halloween, quiz, submit, pringlesPage({ esc, ROOT, CK }), shrink, study, parmesan, smoky, classroom].map((g) => ({ ...CK, ...g }));
 }
