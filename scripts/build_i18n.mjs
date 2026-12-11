@@ -17,7 +17,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { bolLink, bolSearchUrl, BOL_REL, DEFAULT_AMAZON_TAG } from './affiliate_tags.mjs';
+import { bolLink, bolSearchUrl, BOL_REL, DEFAULT_AMAZON_TAG, DAEBAK_LINK, DAEBAK_REL, YUMS_BOX_CSS } from './affiliate_tags.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://worldofchips.com';
@@ -77,6 +77,55 @@ function shopButtons(body) {
       `<a href="${bolLink(bolSearchUrl(q), label).replace(/&/g, '&amp;')}" target="_blank" rel="${BOL_REL}" class="buy-btn" data-affiliate="bol">${label} &#8594;</a>`);
 }
 
+
+// ---------- Daebak snack box (above the first shop links) ----------
+// Facts from daebak.co (SnackFever product page and FAQ shipping table), checked 2026-12-11:
+// SnackFever Original: 8+ items, about 1 kg; $40 one-time, $36 per box on the seasonal plan
+// (one box every 3 months). First box usually arrives within 15–20 days. Box shipping rates include
+// VAT and customs duties: Netherlands $8.99, Sweden $8.99, France $6.99, Mexico $12.99 (Original).
+// Germany is not in Daebak's published shipping table, so the German pages get no block.
+const DAEBAK_URL = DAEBAK_LINK.replace('https://daebak.co?', 'https://daebak.co/products/snackfever?');
+const DAEBAK = {
+  nl: { h: '🇰🇷 Koreaanse snacks per post: Daebak',
+    p1: 'SnackFever van Daebak is een verrassingsdoos met snacks uit Koreaanse buurtsupers, ingepakt in Seoul. Eerdere dozen bevatten onder meer Honey Butter Chips, Choco Pie en Pepero. De Original-doos (8+ producten, ongeveer 1 kg) kost $40 als losse doos, of $36 per doos met een abonnement van één doos per seizoen.',
+    p2: 'Verzending naar Nederland: $8,99, inclusief btw en invoerrechten, dus niets extra te betalen bij de deur. De eerste doos komt meestal binnen 15 tot 20 dagen.',
+    btn: 'Bekijk de Daebak-doos', disc: 'Prijzen en verzending volgens daebak.co, gecontroleerd op 11 december 2026. Affiliatelink: World of Chips kan een commissie ontvangen, zonder extra kosten voor jou.' },
+  sv: { h: '🇰🇷 Koreanska snacks på posten: Daebak',
+    p1: 'Daebaks SnackFever är en överraskningslåda med snacks från koreanska närbutiker, packad i Seoul. Tidigare lådor har bland annat innehållit Honey Butter Chips, Choco Pie och Pepero. Original-lådan (8+ produkter, cirka 1 kg) kostar 40 USD som engångsköp, eller 36 USD per låda med en låda per säsong.',
+    p2: 'Frakt till Sverige: 8,99 USD, med moms och tull inräknade, så inget extra att betala vid leverans. Första lådan kommer oftast inom 15–20 dagar.',
+    btn: 'Se Daebak-lådan', disc: 'Priser och frakt enligt daebak.co, kontrollerade 11 december 2026. Affiliatelänk: World of Chips kan få provision, utan extra kostnad för dig.' },
+  fr: { h: '🇰🇷 Des snacks coréens par la poste : Daebak',
+    p1: 'SnackFever de Daebak est une box surprise de snacks des supérettes coréennes, préparée à Séoul. Les box précédentes contenaient par exemple des Honey Butter Chips, des Choco Pie et des Pepero. La box Original (8 produits ou plus, environ 1 kg) coûte 40 $ à l’unité, ou 36 $ par box avec l’abonnement saisonnier (une box par saison).',
+    p2: 'Livraison en France : 6,99 $, TVA et droits de douane compris, donc rien à payer à la livraison. La première box arrive généralement sous 15 à 20 jours.',
+    btn: 'Voir la box Daebak', disc: 'Prix et livraison selon daebak.co, vérifiés le 11 décembre 2026. Lien affilié : World of Chips peut toucher une commission, sans surcoût pour vous.' },
+  es: { h: '🇰🇷 Botanas coreanas a domicilio: Daebak',
+    p1: 'SnackFever de Daebak es una caja sorpresa con botanas de las tiendas de conveniencia de Corea, armada en Seúl. Cajas anteriores trajeron, por ejemplo, Honey Butter Chips, Choco Pie y Pepero. La caja Original (8 productos o más, cerca de 1 kg) cuesta 40 USD como compra única, o 36 USD por caja con la suscripción de temporada (una caja por temporada).',
+    p2: 'Envío a México: 12.99 USD, con impuestos y aranceles incluidos, así que no pagas nada extra al recibirla. La primera caja suele llegar en 15 a 20 días.',
+    btn: 'Ver la caja Daebak', disc: 'Precios y envío según daebak.co, revisados el 11 de diciembre de 2026. Enlace de afiliado: World of Chips puede recibir una comisión, sin costo extra para ti.' },
+};
+function daebakBlock(lang) {
+  const t = DAEBAK[lang];
+  if (!t) return '';
+  return `    <aside class="cp-section shop-top yums-top" id="daebak" aria-labelledby="daebak-title">
+      <h2 id="daebak-title">${t.h}</h2>
+      <p>${t.p1}</p>
+      <p>${t.p2}</p>
+      <a href="${DAEBAK_URL}" target="_blank" rel="${DAEBAK_REL}" class="buy-btn buy-btn-lg" data-affiliate="daebak">🇰🇷 ${t.btn} &#8594;</a>
+      <p class="aff-disc" style="border:none;padding-top:.35rem;margin:.45rem auto 0">${t.disc}</p>
+    </aside>
+`;
+}
+// Insert before the section holding the first shop link, so the snack box sits above Amazon/bol.
+function withDaebak(body, lang) {
+  const box = daebakBlock(lang);
+  if (!box) return body;
+  const i = body.search(/\{\{(amz|bol):/);
+  const at = i > -1 ? body.lastIndexOf('<section', i) : -1;
+  if (at < 0) return body + '\n' + box;
+  const ls = body.lastIndexOf('\n', at) + 1;
+  return body.slice(0, ls) + box + body.slice(ls);
+}
+
 // ---------- page shell from a stable guide page ----------
 const TEMPLATE = fs.readFileSync(path.join(ROOT, 'chips-around-the-world-classroom', 'index.html'), 'utf8');
 // The site-wide newsletter signup (one MailerLite embed per page, checked by validate_site.py).
@@ -112,7 +161,7 @@ ${hreflangBlock(g)}
 <meta name="twitter:description" content="${esc(p.desc)}">
 <script type="application/ld+json">
 ${JSON.stringify(ld)}
-</script>`;
+</script>${DAEBAK[p.lang] ? `\n<style>${YUMS_BOX_CSS}</style>` : ''}`;
   const switcher = others.length ? `<p class="lang-switch">🌐 ${ui.read} ${others.map(([l, u]) => `<a href="${u}" hreflang="${l}" lang="${l}">${ui.langs[l]}</a>`).join(' · ')}</p>` : '';
   const main = `<main>
 <article class="country-page active" id="${p.lang}-${p.slug || 'home'}" lang="${p.lang}">
@@ -126,7 +175,7 @@ ${JSON.stringify(ld)}
     ${switcher}
   </div>
   <div class="cp-body">
-${shopButtons(p.body.trim())}
+${shopButtons(withDaebak(p.body.trim(), p.lang))}
 ${NEWSLETTER}
   </div>
 </article>
