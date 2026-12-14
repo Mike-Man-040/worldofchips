@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DNNP35ZL09"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-DNNP35ZL09');
+  /* Affiliate clicks -> GA4 event 'affiliate_click' (shop, link_text, page) */
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a || !a.hostname || a.hostname === location.hostname) return;
+    var h = a.hostname.replace(/^www\./, '');
+    var sponsored = a.relList && a.relList.contains('sponsored');
+    if (!sponsored && !/amazon\.|amzn\.to|awin1|daebak|universalyums|bol\.com|mexicrate|bokksu|snackcrate|tokyotreat|sakuraco|japancandystore/.test(h)) return;
+    if (h === 'awin1.com') { var m = a.href.match(/awinmid=(\d+)/); h = 'awin-' + (m ? m[1] : 'unknown'); }
+    gtag('event', 'affiliate_click', { shop: h, link_text: (a.textContent || '').trim().slice(0, 80), page: location.pathname, transport_type: 'beacon' });
+  }, true);
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Links from our videos | World of Chips</title>
+<meta name="description" content="The snack boxes and chip guides from World of Chips videos on TikTok, Instagram and YouTube, in one place.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://worldofchips.com/go/">
+<meta property="og:title" content="Links from our videos | World of Chips">
+<meta property="og:image" content="https://worldofchips.com/assets/og/snack-boxes.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+body{background:var(--cream,#FBF6EC)}
+.go{max-width:560px;margin:0 auto;padding:1.2rem 1rem 3rem}
+.go-head{display:flex;align-items:center;gap:.6rem;justify-content:center;margin:.4rem 0 1rem;text-decoration:none;color:inherit}
+.go-head img{border-radius:50%}
+.go-head span{font-family:'Playfair Display',Georgia,serif;font-weight:900;font-size:1.35rem;color:var(--brown,#3D2B0F)}
+.go h1{font-family:'Playfair Display',Georgia,serif;font-size:1.6rem;text-align:center;margin:.2rem 0 .3rem;color:var(--brown,#3D2B0F)}
+.go-intro{text-align:center;color:var(--muted,#7A6A52);margin:0 0 1.2rem;font-size:.95rem}
+.go-box{background:#fff;border:2px solid var(--gold,#E8A838);border-radius:16px;padding:1rem 1.1rem 1.1rem;margin:0 0 1rem;box-shadow:0 6px 18px rgba(232,168,56,.16)}
+.go-box h2{font-size:1.15rem;margin:0 0 .15rem;font-family:'Playfair Display',Georgia,serif;color:var(--brown,#3D2B0F)}
+.go-box p{margin:.35rem 0;font-size:.95rem;line-height:1.45}
+.go-where{color:var(--gold-dark,#B07A1A);font-weight:600;font-size:.85rem !important}
+.go-btn{display:flex;justify-content:center;align-items:center;min-height:54px;margin:.7rem 0 .3rem;border-radius:999px;background:var(--gold,#E8A838);color:#2A1C08;font-weight:700;font-size:1.05rem;text-decoration:none;box-shadow:0 4px 12px rgba(196,138,32,.35)}
+.go-src{font-size:.75rem !important;color:var(--muted,#7A6A52);text-align:center}
+.go-h2{font-family:'Playfair Display',Georgia,serif;font-size:1.2rem;margin:1.6rem 0 .6rem;text-align:center;color:var(--brown,#3D2B0F)}
+.go-links{list-style:none;padding:0;margin:0;display:grid;gap:.55rem}
+.go-links a{display:block;background:#fff;border:1px solid #E9DCC2;border-radius:12px;padding:.75rem .9rem;text-decoration:none;color:inherit}
+.go-links strong{display:block;color:var(--brown,#3D2B0F)}
+.go-links span{font-size:.85rem;color:var(--muted,#7A6A52)}
+.go-langs{text-align:center;font-size:.9rem;margin-top:1.2rem}
+.go-langs a{margin:0 .35rem;color:var(--gold-dark,#B07A1A)}
+.go-disc{font-size:.75rem;color:var(--muted,#7A6A52);text-align:center;margin-top:1.4rem}
+</style>
+</head>
+<body>
+<main class="go">
+  <a class="go-head" href="/"><img src="/assets/logo-mark-96.png" alt="" width="40" height="40"><span>World of Chips</span></a>
+  <h1>Links from our videos</h1>
+  <p class="go-intro">Snack boxes and chip guides from our TikTok, Instagram and YouTube videos. Prices in US dollars.</p>
+  <div id="go-boxes">
+      <section class="go-box" data-region="us" id="paku">
+        <h2>🇯🇵 Paku: Japanese & Taiwanese snack box</h2>
+        <p class="go-where">Ships to US addresses only</p>
+        <p><strong>$29.99</strong>, one-time, no subscription. Let Paku pick (Mystery Box) or pick every snack yourself.</p>
+        <p>Code <strong>WORLD20</strong>: 20% off orders of $29.99 or more, once per customer.</p>
+        <p>From our videos: Koikeya Suppa-Mucho <em>Plum</em> chips ($3.99) and Doritos <em>Garlic Shrimp</em> from Taiwan ($2.35) are in Paku’s shop.</p>
+        <a class="go-btn" href="https://gopaku.com/WORLD20" target="_blank" rel="sponsored nofollow noopener" data-affiliate="paku">Shop Paku with WORLD20 &#8594;</a>
+        <p class="go-src">gopaku.com, checked 14 Dec 2026</p>
+      </section>
+      <section class="go-box" data-region="us" id="universal-yums">
+        <h2>🌍 Universal Yums: a new country every month</h2>
+        <p class="go-where">US and Canada</p>
+        <p>Yum Box: 5–7 snacks from <strong>$19</strong> a box. Bigger boxes: 10–12 snacks from $27, 15–18 from $41.</p>
+        <p>Free shipping on every box in the contiguous US.</p>
+        <a class="go-btn" href="https://www.awin1.com/cread.php?awinmid=90729&awinaffid=3136222&ued=https%3A%2F%2Fwww.universalyums.com%2F" target="_blank" rel="sponsored nofollow noopener" data-affiliate="universal-yums">See Universal Yums &#8594;</a>
+        <p class="go-src">universalyums.com, checked 14 Dec 2026</p>
+      </section>
+      <section class="go-box" data-region="world" id="daebak">
+        <h2>🇰🇷 Daebak SnackFever: Korean snacks from Seoul</h2>
+        <p class="go-where">Ships to 100+ countries</p>
+        <p>8+ Korean convenience-store snacks for <strong>$40</strong> (one box), or 10% off each box on the seasonal plan.</p>
+        <p>Past boxes had Honey Butter Chips and Pepero. VAT and customs duties are included in the shipping price.</p>
+        <a class="go-btn" href="https://daebak.co/products/snackfever?sca_ref=12575992.ZFUvl8WKOqs2QeWy" target="_blank" rel="sponsored nofollow noopener" data-affiliate="daebak">Get the Daebak box &#8594;</a>
+        <p class="go-src">daebak.co, checked 11 Dec 2026</p>
+      </section>
+  </div>
+  <h2 class="go-h2">Chip guides</h2>
+  <ul class="go-links">
+    <li><a href="/pringles-index/"><strong>💰 Pringles Index</strong><span>What a can costs in 30 countries</span></a></li>
+    <li><a href="/which-chip-are-you/"><strong>🧭 Quiz: Which country’s chip are you?</strong><span>Five questions, ten countries</span></a></li>
+    <li><a href="/spiciest-chips/"><strong>🌶️ Spice Ladder</strong><span>The hottest chips you can buy, ranked</span></a></li>
+    <li><a href="/snack-boxes/"><strong>📦 Snack boxes compared</strong><span>Bokksu, TokyoTreat, Daebak, Universal Yums and more</span></a></li>
+    <li><a href="/smoky-bacon-crisps-ban/"><strong>🥓 Smoky bacon crisps</strong><span>Are they being banned in the UK?</span></a></li>
+    <li><a href="/chips/"><strong>🔎 Chip database</strong><span>Look up a chip by brand or country</span></a></li>
+  </ul>
+  <p class="go-langs">Also in: <a href="/nl/">Nederlands</a> · <a href="/de/">Deutsch</a> · <a href="/sv/">Svenska</a> · <a href="/fr/">Français</a> · <a href="/es/">Español</a></p>
+  <p class="go-disc">Snack-box buttons are affiliate links: World of Chips may earn a commission if you buy, at no extra cost to you. Page updated 14 December 2026.</p>
+</main>
+<script>
+/* Outside American time zones, show the box that ships worldwide first. */
+try {
+  var tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+  if (!/^America\//.test(tz)) {
+    var wrap = document.getElementById('go-boxes');
+    [].slice.call(wrap.querySelectorAll('[data-region="world"]')).reverse().forEach(function (el) { wrap.insertBefore(el, wrap.firstChild); });
+  }
+} catch (e) {}
+</script>
+</body>
+</html>
