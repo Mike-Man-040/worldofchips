@@ -654,6 +654,12 @@ def main():
     for path in [os.path.join(ROOT, "index.html")] + [q for q in sorted(glob.glob(os.path.join(ROOT, "**", "index.html"), recursive=True)) if os.path.dirname(q) != ROOT]:
         if is_chip_page(path):
             continue
+        if os.path.relpath(path, ROOT).replace(os.sep, "/") == "go/index.html":
+            # /go/: link page for social bios and Shorts. noindex, not in sitemap (scripts/build_go.mjs).
+            h = open(path, encoding="utf-8").read()
+            if 'content="noindex' not in h or 'affiliate_click' not in h or '<link rel="canonical" href="https://worldofchips.com/go/">' not in h:
+                problems.append("go/index.html: needs noindex, the Google tag with affiliate_click, and its canonical")
+            continue
         if share_stub(path):
             # Quiz-result share pages: meta tags for social previews, then a redirect to the quiz. noindex, not in sitemap.
             h = open(path, encoding="utf-8").read(); k = os.path.basename(os.path.dirname(path))
