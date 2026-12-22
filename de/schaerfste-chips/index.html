@@ -7,6 +7,8 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  /* Skip the 1280x1200 crawler (Singapore/US bot traffic, Dec 2026) */
+  if (screen.width === 1280 && screen.height === 1200) window['ga-disable-G-DNNP35ZL09'] = true;
   gtag('config', 'G-DNNP35ZL09');
   /* Affiliate clicks -> GA4 event 'affiliate_click' (shop, link_text, page) */
   document.addEventListener('click', function (e) {
@@ -48,7 +50,7 @@
 <meta name="twitter:title" content="Die schärfsten Chips der Welt: die Schärfeleiter | World of Chips">
 <meta name="twitter:description" content="Elf scharfe Chips von mild bis extrem sortiert: von Jalapeño-Chips bis Carolina Reaper, mit dem Scoville-Wert der verwendeten Chili und wo du sie kaufen kannst.">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://worldofchips.com/de/schaerfste-chips/#article","headline":"Die schärfsten Chips der Welt","description":"Elf scharfe Chips von mild bis extrem sortiert: von Jalapeño-Chips bis Carolina Reaper, mit dem Scoville-Wert der verwendeten Chili und wo du sie kaufen kannst.","inLanguage":"de","datePublished":"2026-12-10","dateModified":"2026-12-10","mainEntityOfPage":"https://worldofchips.com/de/schaerfste-chips/","image":"https://worldofchips.com/assets/og/spiciest-chips.png","author":{"@type":"Organization","name":"World of Chips","url":"https://worldofchips.com/"},"publisher":{"@type":"Organization","name":"World of Chips","logo":{"@type":"ImageObject","url":"https://worldofchips.com/icon-512.png"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://worldofchips.com/de/"},{"@type":"ListItem","position":2,"name":"Schärfste Chips","item":"https://worldofchips.com/de/schaerfste-chips/"}]}]}
+{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://worldofchips.com/de/schaerfste-chips/#article","headline":"Die schärfsten Chips der Welt","description":"Elf scharfe Chips von mild bis extrem sortiert: von Jalapeño-Chips bis Carolina Reaper, mit dem Scoville-Wert der verwendeten Chili und wo du sie kaufen kannst.","inLanguage":"de","datePublished":"2026-12-22","dateModified":"2026-12-22","mainEntityOfPage":"https://worldofchips.com/de/schaerfste-chips/","image":"https://worldofchips.com/assets/og/spiciest-chips.png","author":{"@type":"Organization","name":"World of Chips","url":"https://worldofchips.com/"},"publisher":{"@type":"Organization","name":"World of Chips","logo":{"@type":"ImageObject","url":"https://worldofchips.com/icon-512.png"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://worldofchips.com/de/"},{"@type":"ListItem","position":2,"name":"Schärfste Chips","item":"https://worldofchips.com/de/schaerfste-chips/"}]}]}
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600;700&family=Zilla+Slab:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -152,7 +154,7 @@
     <nav class="cp-crumbs" aria-label="Breadcrumb"><a href="/de/">Start</a> › <span>Schärfste Chips</span></nav>
     <span class="cp-flag">🌶️</span>
     <h1 class="cp-title">Die schärfsten Chips der Welt</h1>
-    <span class="cp-region">Aktualisiert 10. Dezember 2026</span>
+    <span class="cp-region">Aktualisiert 22. Dezember 2026</span>
     <p class="cp-intro-dark">Elf Chips von leicht scharf bis extrem, mit der Chili, die drinsteckt.</p>
     <p class="lang-switch">🌐 Diese Seite auf <a href="/spiciest-chips/" hreflang="en" lang="en">Englisch</a> · <a href="/nl/pittigste-chips/" hreflang="nl" lang="nl">Niederländisch</a> · <a href="/sv/starkaste-chips/" hreflang="sv" lang="sv">Schwedisch</a> · <a href="/fr/chips-les-plus-piquantes/" hreflang="fr" lang="fr">Französisch</a> · <a href="/es/chips-mas-picantes/" hreflang="es" lang="es">Spanisch</a></p>
   </div>
@@ -199,6 +201,18 @@
     <section class="cp-section" id="mehr">
       <h2>Mehr Schärfe</h2>
       <p>Die vollständige Schärfeleiter mit Quellen steht auf unserer <a href="/spiciest-chips/" hreflang="en">englischsprachigen Seite</a>. Woher Flamin’ Hot kommt, liest du in der <a href="/flavors/flamin-hot/" hreflang="en">Geschichte von Flamin’ Hot</a> (Englisch).</p>
+    </section>
+    <section class="cp-section" id="faq">
+      <h2>Häufige Fragen</h2>
+      <h3>Was ist der schärfste Chip der Welt?</h3>
+      <p>Paqui vermarktete die One Chip Challenge mit Carolina Reaper als schärfsten Chip der Welt. Sie wurde im September 2023 vom Markt genommen. Von den Chips auf dieser Seite, die es noch gibt, liegt nach der verwendeten Chili die Red Hot Reaper Chip Challenge vorn, bei normalen Tüten Paqui Haunted Ghost Pepper.</p>
+      <h3>Wie viel Scoville haben die schärfsten Chips?</h3>
+      <p>Die Hersteller veröffentlichen für ihre Chips keine Scoville-Werte. Bekannt sind nur die Werte der Chilis: Carolina Reaper durchschnittlich 1.641.183 SHU (Guinness, 2013), Ghost Pepper etwa 855.000 bis 1.041.427 SHU, Habanero 100.000 bis 350.000 SHU und Jalapeño 4.000 bis 8.500 SHU. Der fertige Chip ist nicht automatisch so scharf wie die Chili.</p>
+      <h3>Welche Takis sind die schärfsten?</h3>
+      <p>Takis stuft Fuego und Blue Heat auf dem eigenen Schärfemesser beide als „Extreme“ ein. Blue Heat steht bei uns knapp darüber, weil die Produktbeschreibung sie als Anwärter auf den schärfsten Takis-Snack nennt. Das ist eine Einschätzung, keine Messung.</p>
+      <h3>Welche scharfen Chips eignen sich zum Einstieg?</h3>
+      <p>Die unteren Stufen der Leiter: Cape Cod Sweet &amp; Spicy Jalapeño oder Chip’s Jalapeño. Einzelne Challenge-Chips sind etwas anderes: Sie tragen Warnhinweise und gehören nicht in Kinderhände.</p>
+      <p>Neugierig auf mildere Sorten? Hier geht es zu den <a href="/de/chips-sorten/">Chips-Sorten aus aller Welt</a>.</p>
     </section>
     <aside class="nl nl-compact" id="newsletter" aria-labelledby="nl-title">
       <h2 id="nl-title">Get the monthly Chip Report</h2>

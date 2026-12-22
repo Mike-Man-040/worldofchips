@@ -22,7 +22,7 @@ import { bolLink, bolSearchUrl, BOL_REL, DEFAULT_AMAZON_TAG, DAEBAK_LINK, DAEBAK
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://worldofchips.com';
 const LANGS = ['nl', 'de', 'sv', 'fr', 'es'];
-export const KEYS = { hub: '/', spice: '/spiciest-chips/', 'nl-country': '/netherlands/', 'de-country': '/germany/', 'sv-country': '/sweden/', 'fr-country': '/france/', 'mx-country': '/mexico/' };
+export const KEYS = { hub: '/', spice: '/spiciest-chips/', flavors: '/flavors/', 'nl-country': '/netherlands/', 'de-country': '/germany/', 'sv-country': '/sweden/', 'fr-country': '/france/', 'mx-country': '/mexico/' };
 const UI = {
   nl: { home: 'Home', back: '← Terug naar World of Chips', read: 'Deze pagina in het', langs: { en: 'Engels', de: 'Duits', nl: 'Nederlands', sv: 'Zweeds', fr: 'Frans', es: 'Spaans' }, upd: 'Bijgewerkt' },
   de: { home: 'Start', back: '← Zurück zu World of Chips', read: 'Diese Seite auf', langs: { en: 'Englisch', de: 'Deutsch', nl: 'Niederländisch', sv: 'Schwedisch', fr: 'Französisch', es: 'Spanisch' }, upd: 'Aktualisiert' },

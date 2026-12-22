@@ -7,6 +7,8 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  /* Skip the 1280x1200 crawler (Singapore/US bot traffic, Dec 2026) */
+  if (screen.width === 1280 && screen.height === 1200) window['ga-disable-G-DNNP35ZL09'] = true;
   gtag('config', 'G-DNNP35ZL09');
   /* Affiliate clicks -> GA4 event 'affiliate_click' (shop, link_text, page) */
   document.addEventListener('click', function (e) {
@@ -24,6 +26,11 @@
 <title>Chip Flavours of the World &amp; Where to Buy | World of Chips</title>
 <meta name="description" content="One page per classic chip flavour, from prawn cocktail and ketchup to nori, paprika and Flamin' Hot, with sourced origin stories and where to buy them.">
 <link rel="canonical" href="https://worldofchips.com/flavors/">
+<!-- HREFLANG:START -->
+<link rel="alternate" hreflang="en" href="https://worldofchips.com/flavors/">
+<link rel="alternate" hreflang="de" href="https://worldofchips.com/de/chips-sorten/">
+<link rel="alternate" hreflang="x-default" href="https://worldofchips.com/flavors/">
+<!-- HREFLANG:END -->
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://worldofchips.com/flavors/">
 <meta property="og:title" content="Chip Flavours of the World &amp; Where to Buy | World of Chips">

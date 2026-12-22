@@ -7,6 +7,8 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  /* Skip the 1280x1200 crawler (Singapore/US bot traffic, Dec 2026) */
+  if (screen.width === 1280 && screen.height === 1200) window['ga-disable-G-DNNP35ZL09'] = true;
   gtag('config', 'G-DNNP35ZL09');
   /* Affiliate clicks -> GA4 event 'affiliate_click' (shop, link_text, page) */
   document.addEventListener('click', function (e) {
@@ -194,6 +196,7 @@
       <p>Lorenz führt den Markt an, gefolgt von funny-frisch und Chio, Pringles und Lay’s. In der Umfrage von Splendid Research war funny-frisch die meistgenannte Lieblingsmarke.</p>
       <h3>Seit wann gibt es Chips in Deutschland?</h3>
       <p>Seit 1951 laut Lorenz; die erste deutsche Verbrauchermarke, Chio, kam 1962.</p>
+      <p>Was knabbert der Rest der Welt? Hier sind die <a href="/de/chips-sorten/">Chips-Sorten aus aller Welt</a>.</p>
       <p>Mehr Details und Quellen findest du auf unserer <a href="/germany/" hreflang="en">englischsprachigen Seite über Deutschland</a>.</p>
     </section>
     <aside class="nl nl-compact" id="newsletter" aria-labelledby="nl-title">

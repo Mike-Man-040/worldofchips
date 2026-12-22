@@ -263,10 +263,18 @@ export default function morePages({ amazonSearch, esc, ROOT }) {
     title: 'Spiciest Chips in the World, Ranked by Heat | World of Chips',
     desc: 'The spiciest chips in the world, ranked by heat: eleven chips from jalape\u00f1o kettle chips to Paqui ghost pepper and Carolina Reaper, with the Scoville range of each pepper and where to buy them.',
     introDark: 'A heat ranking in eleven rungs, from a gentle jalapeño kettle chip to the Carolina Reaper chip that was pulled from sale.',
-    intro: 'Chip makers don&#8217;t publish Scoville ratings for their chips, so we rank by evidence, in this order: (1) the hottest pepper the maker names on the pack or listing, using its published Scoville range; (2) the maker&#8217;s own heat claim; (3) only where those run out, our <strong>editorial estimate</strong>, marked [E]. Each rung shows its basis: [M] maker, [P] pepper SHU, [E] estimate. Pepper heat isn&#8217;t chip heat: dose matters, so treat neighbouring rungs as close calls. Where we quote Scoville heat units (SHU), they describe the <em>pepper</em>, not the finished chip, and come from the cited source. Disagree with the order? Good: tell us via the newsletter. Just want to order something hot? Our buying guide, <a href="/spiciest-chips-you-can-buy/">spicy chips to buy online</a>, lists seven picks with in-stock Amazon pages.',
+    intro: 'Eleven spicy chips, mildest first, ranked by the hottest pepper the maker names. Heat figures are for the pepper, not the chip; <a href="#method">how we rank</a>.',
     sections: [],
     body: `
-${xmasStrip()}    <section class="cp-section" id="ladder">
+    <section class="cp-section" id="hottest">
+      <h2>The hottest regular bags here</h2>
+      <ul class="sb-list">
+        <li><strong>Paqui Haunted Ghost Pepper</strong> (rung 9, ghost pepper): ${buy(S('Paqui Haunted Ghost Pepper tortilla chips'), 'Find it on Amazon &#8594;')}</li>
+        <li><strong>Lowcountry Kettle Carolina Reaper</strong> (rung 8, Carolina Reaper): <a href="https://www.amazon.com/dp/B08NXF8DX9?tag=${DEFAULT_AMAZON_TAG}" target="_blank" rel="sponsored nofollow noopener">See it on Amazon &#8594;</a></li>
+        <li><strong>Route 11 Mama Zuma&#8217;s Revenge</strong> (rung 7, habanero): <a href="https://www.amazon.com/dp/B07C1ZRPG6?tag=${DEFAULT_AMAZON_TAG}" target="_blank" rel="sponsored nofollow noopener">See it on Amazon &#8594;</a></li>
+      </ul>
+    </section>
+    <section class="cp-section" id="ladder">
       <h2>The Ladder</h2>
       <p><label for="heat">Show rungs up to heat level <output id="heat-out" for="heat">11</output> of 11</label><br>
       <input type="range" id="heat" min="1" max="11" value="11" step="1" style="width:100%;max-width:360px;accent-color:var(--gold)"></p>
@@ -274,6 +282,10 @@ ${xmasStrip()}    <section class="cp-section" id="ladder">
         ${ladderItems}
       </ol>
       <p class="sb-muted">Ranking: World of Chips editorial, ${'${LAST_CHECKED_LABEL}'}. Pepper Scoville figures: Wikipedia (Jalape&#241;o, Habanero, Bhut jolokia, Carolina Reaper, Trinidad Moruga Scorpion). Ingredients and heat claims: makers&#8217; sites (rt11.com, Paqui) and each product&#8217;s Amazon listing.</p>
+    </section>
+    <section class="cp-section" id="method">
+      <h2>How we rank</h2>
+      <p>Chip makers don&#8217;t publish Scoville ratings for their chips, so we rank by evidence, in this order: (1) the hottest pepper the maker names on the pack or listing, using its published Scoville range; (2) the maker&#8217;s own heat claim; (3) only where those run out, our <strong>editorial estimate</strong>, marked [E]. Each rung shows its basis: [M] maker, [P] pepper SHU, [E] estimate. Pepper heat isn&#8217;t chip heat: dose matters, so treat neighbouring rungs as close calls. Where we quote Scoville heat units (SHU), they describe the <em>pepper</em>, not the finished chip, and come from the cited source. Disagree with the order? Good: tell us via the newsletter. Just want to order something hot? Our buying guide, <a href="/spiciest-chips-you-can-buy/">spicy chips to buy online</a>, lists seven picks.</p>
     </section>${flavourChipsSection('flamin-hot', 'Flamin\u2019 Hot')}
 ${nextSteps([
   ['/flavors/flamin-hot/', '&#128293;', 'Flamin\u2019 Hot history', 'Where the flavour came from'],

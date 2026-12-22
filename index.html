@@ -14,6 +14,8 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  /* Skip the 1280x1200 crawler (Singapore/US bot traffic, Dec 2026) */
+  if (screen.width === 1280 && screen.height === 1200) window['ga-disable-G-DNNP35ZL09'] = true;
   gtag('config', 'G-DNNP35ZL09');
   /* Affiliate clicks -> GA4 event 'affiliate_click' (shop, link_text, page) */
   document.addEventListener('click', function (e) {
