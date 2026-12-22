@@ -280,8 +280,8 @@ def check_photos(problems, pages):
             if m and not os.path.isfile(os.path.join(ROOT, m.group(1).lstrip("/"))):
                 problems.append(f"{rel}: missing photo file {m.group(1)}")
         for fig in re.findall(r'<figure class="woc-photo">.*?</figure>', h, re.S):
-            if "commons.wikimedia.org" not in fig or "<figcaption>" not in fig:
-                problems.append(f"{rel}: photo without a Wikimedia Commons credit caption")
+            if not ("commons.wikimedia.org" in fig or "unsplash.com/photos/" in fig) or "<figcaption>" not in fig:
+                problems.append(f"{rel}: photo without a Wikimedia Commons or Unsplash credit caption")
         title = html.unescape(p.title.strip())
         if len(title) > 65:
             problems.append(f"{rel}: <title> is {len(title)} characters (keep to about 60)")
