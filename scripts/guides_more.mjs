@@ -4,6 +4,7 @@
 // (Amazon served captchas, so single ASIN pages were not re-verified); no prices or specs are quoted.
 import { flavourChipsSection } from './chip_links.mjs';
 import { xmasStrip, nextSteps } from './seasonal.mjs';
+import superBowlPage from './super_bowl.mjs';
 import { ingredientStudy, MEASURES as STUDY_MEASURES } from './ingredient_study.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -895,5 +896,5 @@ var m=location.search.match(/[?&]r=([a-z-]+)/);if(m)show(m[1],false);})();`;
     sources: [],
     related: [['which-chip-are-you', '❓ Chip quiz'], ['pringles-index', '📊 Pringles Index'], ['flavors', '🌍 Chip flavours'], ['whats-in-a-bag-of-chips', '🧪 What’s in a bag?']],
   };
-  return [...hubAndRecipe, ...cluster.map((g) => ({ ...CK, ...g })), spice, flavorIndex, ...flavorPages, calendar, halloween, quiz, submit, pringlesPage({ esc, ROOT, CK }), shrink, study, parmesan, smoky, classroom].map((g) => ({ ...CK, ...g }));
+  return [...hubAndRecipe, ...cluster.map((g) => ({ ...CK, ...g })), spice, superBowlPage({ S, D, buy, esc }), flavorIndex, ...flavorPages, calendar, halloween, quiz, submit, pringlesPage({ esc, ROOT, CK }), shrink, study, parmesan, smoky, classroom].map((g) => ({ ...CK, ...g }));
 }

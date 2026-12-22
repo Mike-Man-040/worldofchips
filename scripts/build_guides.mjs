@@ -1088,7 +1088,7 @@ ${PHOTO_CSS_LINK}
 .cp-intro-dark{color:var(--muted);max-width:640px;margin:1rem auto 0;font-size:.95rem}
 .cp-cta h2{font-family:'Playfair Display',serif;font-size:1.3rem;color:var(--brown);margin-bottom:.6rem}
 .sb-top-disc{margin:0 auto 2rem;padding-top:0;border-top:none}
-${g.shopTop || g.picksFirst || g.yumsTop || g.daebakTop || g.snackLead || g.bol ? SHOP_TOP_CSS : ''}${g.snackLead ? `.snack-more{margin:.7rem auto 0;max-width:34rem;text-align:left}
+${g.shopTop || g.picksFirst || g.yumsTop || g.daebakTop || g.snackLead || g.snackCss || g.bol ? SHOP_TOP_CSS : ''}${g.snackLead || g.snackCss ? `.snack-more{margin:.7rem auto 0;max-width:34rem;text-align:left}
 .snack-more summary{cursor:pointer;font-weight:700;color:var(--brown)}
 .snack-more .buy-btn{margin-top:.35rem}
 ` : ''}.gd-picks{margin:1rem 0 0 1.3rem}

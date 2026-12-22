@@ -33,6 +33,7 @@ export const PAGE_PHOTO = {
   '': 'potato-chips-pile',
   'christmas-chip-gifts-2026': 'christmas-party-snacks',
   'best-chip-gift-boxes': 'bowl-of-snacks',
+  'super-bowl-chips': 'bowl-of-snacks',
   'christmas-snack-box-comparison-2026': 'chips-bowl-party',
   'snack-boxes': 'japanese-snacks',
   'where-to-buy-takis-europe': 'takis',
