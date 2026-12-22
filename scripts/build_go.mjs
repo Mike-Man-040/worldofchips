@@ -35,6 +35,7 @@ const BOXES = [
 
 const LINKS = [
   ['/super-bowl-chips/', '🏈 Super Bowl chip calculator', 'How many to buy, plus a chip bracket to play'],
+  ['/pringles-flavors-around-the-world/', '🗺️ Pringles flavours map', 'Takoyaki, masala tadka, meat pie: tap a country'],
   ['/pringles-index/', '💰 Pringles Index', 'What a can costs in 30 countries'],
   ['/which-chip-are-you/', '🧭 Quiz: Which country’s chip are you?', 'Five questions, ten countries'],
   ['/spiciest-chips/', '🌶️ Spice Ladder', 'The hottest chips you can buy, ranked'],
