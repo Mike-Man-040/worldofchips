@@ -19,6 +19,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://worldofchips.com/brands/asda/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://worldofchips.com/brands/calbee/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
@@ -31,25 +37,19 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://worldofchips.com/brands/cheetos/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://worldofchips.com/brands/clancys/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://worldofchips.com/brands/coop/</loc>
+    <loc>https://worldofchips.com/brands/cofresh/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://worldofchips.com/brands/croky/</loc>
+    <loc>https://worldofchips.com/brands/coop/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -73,12 +73,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://worldofchips.com/brands/herrs/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://worldofchips.com/brands/hula-hoops/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
@@ -86,6 +80,12 @@
   </url>
   <url>
     <loc>https://worldofchips.com/brands/kettle/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/brands/kettle-chips/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -121,12 +121,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://worldofchips.com/brands/marks-and-spencers/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://worldofchips.com/brands/mccoys/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
@@ -139,7 +133,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://worldofchips.com/brands/popchips/</loc>
+    <loc>https://worldofchips.com/brands/morrisons/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -187,7 +181,19 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://worldofchips.com/brands/taylors/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://worldofchips.com/brands/tesco/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/brands/tesco-finest/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -241,12 +247,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://worldofchips.com/chips/walkers/walkers-cheese-and-onion-crisps/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://worldofchips.com/chips/walkers/grilled-cheese-toastie-crisps/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
@@ -266,12 +266,6 @@
   </url>
   <url>
     <loc>https://worldofchips.com/chips/walkers/supreme-prawn-cocktail/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://worldofchips.com/chips/walkers/ready-salted-crisps-000100/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -319,19 +313,7 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://worldofchips.com/chips/cape-cod/kettle-cooked-potato-chips-sea-salt-and-vinegar-003165/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://worldofchips.com/chips/cape-cod/original-made-with-sea-salt/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://worldofchips.com/chips/ruffles/cheddar-and-sour-cream-flavored-002912/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -350,12 +332,6 @@
   </url>
   <url>
     <loc>https://worldofchips.com/chips/ruffles/ruffles/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://worldofchips.com/chips/ruffles/original-potato-chips/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -385,24 +361,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://worldofchips.com/chips/ruffles/cheddar-and-sour-cream-090179/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://worldofchips.com/chips/lays/classic-potato-chips-090858/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://worldofchips.com/chips/lays/sour-cream-and-onion-flavored-potato-chips-090889/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://worldofchips.com/chips/ruffles/sour-cream-onion-flavored-potato-chips/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
@@ -410,24 +368,6 @@
   </url>
   <url>
     <loc>https://worldofchips.com/chips/lays/lays-classic-potato-chips-10-ounce-plastic-bag/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://worldofchips.com/chips/lays/classic-199148/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://worldofchips.com/chips/lays/classic-lightly-salted-potato-chips/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://worldofchips.com/chips/lays/flamin-hot-201315/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -451,12 +391,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://worldofchips.com/chips/lays/dill-pickle-377027/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://worldofchips.com/chips/ruffles/ruffles-chips-cheddar-and-sour-cream/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
@@ -470,12 +404,6 @@
   </url>
   <url>
     <loc>https://worldofchips.com/chips/ruffles/simply-ruffles-sea-salted/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://worldofchips.com/chips/simply/simply-ruffles-sea-salted/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -500,18 +428,6 @@
   </url>
   <url>
     <loc>https://worldofchips.com/chips/cheetos/cheetos-crunchy/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://worldofchips.com/chips/ruffles/cheddar-and-sour-cream-769075/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://worldofchips.com/chips/cheetos/flamin-hot-crunchy-769228/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -571,19 +487,7 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://worldofchips.com/chips/pringles/sour-cream-and-onion-846748/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://worldofchips.com/chips/sainsburys/british-grown-potatoes-classic-variety-assorted/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://worldofchips.com/chips/wise/golden-potato-honey-bbq-286672/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -631,19 +535,7 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://worldofchips.com/chips/lays/potato-chips-050910/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://worldofchips.com/chips/lays/oven-baked-original-potato-chips/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://worldofchips.com/chips/lays/sour-cream-and-onion-079492/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -698,12 +590,6 @@
   </url>
   <url>
     <loc>https://worldofchips.com/chips/herrs/potato-chips/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://worldofchips.com/chips/herrs/potato-chips-031562/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -823,12 +709,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://worldofchips.com/chips/trader-joes/potato-chips-954174/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://worldofchips.com/chips/sainsburys/ready-salted-crisps/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
@@ -860,12 +740,6 @@
   </url>
   <url>
     <loc>https://worldofchips.com/chips/siete/serrano-sea-salt-vinegar-potato-chips/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://worldofchips.com/chips/boulder-canyon/avocado-oil-spicy-green-chili-kettle-style-potat-261046/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -908,12 +782,6 @@
   </url>
   <url>
     <loc>https://worldofchips.com/chips/deep-river-snacks/zesty-jalape-o-flavored-kettle-cooked-potato-chi/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://worldofchips.com/chips/walkers/walkers-cheese-and-onion-crisps-917821/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -1195,12 +1063,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://worldofchips.com/chips/clancys/original-potato-crisps/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://worldofchips.com/chips/clancys/garlic-mashed-wavy-potato-chips/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
@@ -1279,18 +1141,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://worldofchips.com/chips/kp-snacks/skips-prawn-cocktail-flavour-088296/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://worldofchips.com/chips/hula-hoops/original-salted-potato-rings-117446/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://worldofchips.com/chips/hula-hoops/bbq-beef-flavour-hula-hoops/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
@@ -1328,12 +1178,6 @@
   </url>
   <url>
     <loc>https://worldofchips.com/chips/hula-hoops/original-salted-potato-rings/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://worldofchips.com/chips/mccoys/salt-and-malt-vinegar-flavour-potato-crisps-129906/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -1405,19 +1249,7 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://worldofchips.com/chips/mccoys/thai-sweet-chicken-flavour-potato-crisps/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://worldofchips.com/chips/mccoys/salted-flavour-potato-crisps/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://worldofchips.com/chips/mccoys/cheddar-and-onion-flavour-potato-crisps-138601/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -1460,12 +1292,6 @@
   </url>
   <url>
     <loc>https://worldofchips.com/chips/walkers/walkers-cheese-and-onion/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://worldofchips.com/chips/walkers/seriously-salt-and-vinegar-crisps-013626/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -1561,12 +1387,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://worldofchips.com/chips/walkers/cheese-and-onion-flavour-potato-crisps/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://worldofchips.com/chips/walkers/k-e-walkers-masala-chicken-flavour-potato-crisps/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
@@ -1615,12 +1435,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://worldofchips.com/chips/walkers/sensations-thai-sweet-chilli-crisps/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://worldofchips.com/chips/walkers/max-double-crunch/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
@@ -1639,19 +1453,31 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://worldofchips.com/chips/walkers/seriously-salt-and-vinegar-crisps/</loc>
+    <loc>https://worldofchips.com/chips/walkers/walkers-sensations-5pk/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://worldofchips.com/chips/walkers/cheese-and-onion-potato-crisps/</loc>
+    <loc>https://worldofchips.com/chips/walkers/sensations-thai-sweet-chilli/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://worldofchips.com/chips/walkers/supreme-prawn-cocktail-270890/</loc>
+    <loc>https://worldofchips.com/chips/walkers/ready-salted-grab-bag-crisps/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/walkers/sizzling-smokey-bacon/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/walkers/wotsits-crunchy/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -1663,7 +1489,25 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://worldofchips.com/chips/walkers/wotsits-giants-baked/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/smiths/frazzles/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://worldofchips.com/chips/walkers/walkers-salt-and-vinegar-crisps-6-pack-outer-pac/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/walkers/walkers-classic-pack-6pk/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -1675,31 +1519,31 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://worldofchips.com/chips/walkers/walkers-ready-salted-crisps-6pk/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://worldofchips.com/chips/walkers/max-flamin-hot-crisps/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://worldofchips.com/chips/walkers/salt-and-vinegar-crisps/</loc>
+    <loc>https://worldofchips.com/chips/walkers/walkers-wotsits/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://worldofchips.com/chips/walkers/squares-salt-and-vinegar-475905/</loc>
+    <loc>https://worldofchips.com/chips/walkers/max-deep-ridged-crisps/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://worldofchips.com/chips/walkers/cheese-and-onion-crisps/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://worldofchips.com/chips/walkers/cheese-and-onion-crisps-698823/</loc>
+    <loc>https://worldofchips.com/chips/walkers/salt-and-shake-potato-crisps/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -1717,13 +1561,109 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://worldofchips.com/chips/walkers/sensations-caribbean-jerk-chicken/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/walkers/thai-sweet-chilli-flavour-potato-crisps/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/walkers/walkers-cheese-onion-12pk/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/tesco-finest/mature-cheddar-and-red-onion-flavour-hand-cooked/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/tesco/sea-salt-and-cider-vinegar/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/mccain/quick-chips-crinkle/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/morrisons/ready-salted-crisps/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/morrisons/salt-vinegar-twirls-morrisons/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/morrisons/salted-potato-sticks/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/morrisons/sweet-chilli-ridged-crisps/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/morrisons/hand-cooked-cheddar-and-onion-crisps/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/morrisons/skin-on-steak-ale-and-caramelised-onion-ridged-c/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/morrisons/the-best-sea-salted-crisps/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/morrisons/zesty-pesto-flavour-ridge-cut-crisps/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/morrisons/sweet-chilli-crisps-the-best/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/seabrook/sea-salted-potato-crisps/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://worldofchips.com/chips/seabrook/sea-salt-and-vinegar/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://worldofchips.com/chips/seabrook/prawn-cocktail-crisps-062578/</loc>
+    <loc>https://worldofchips.com/chips/seabrook/loaded-spicy-mexican-taco-flavour/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -1747,7 +1687,97 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://worldofchips.com/chips/kettle/lightly-salted-potato-chips/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/kettle/mature-cheddar-and-red-onion-potato-chips/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://worldofchips.com/chips/kettle/chips-honey-barbecue/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/kettle-chips/sweet-chili-and-sour-cream/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/kettle-chips/kettle-chips-sweet-chilli-and-sour-cream/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/kettle/sea-salt-and-balsamic-vinegar/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/kettle/sheese-and-red-onion/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/kettle-chips/kettle-chips-salt-and-balsamic-vinegar-of-modern/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/cofresh/chilli-and-lemon-grills-flavoured-potato-snack/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/cofresh/hot-chilli-flavour-potato-hoops/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/cofresh/jalapeno-grills/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/burts/devon-roast-beef-crisps/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/burts/british-handcooked-potato-chips/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/real/ham-and-mustard-flavour-hand-cooked-potato-crisp/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/real/real-hand-cooked-sweet-chili-crisps/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/mackies/potato-crisps-curry/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -1759,13 +1789,49 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://worldofchips.com/chips/taylors/taylors-potato-crisps-pickled-onion-flavour/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://worldofchips.com/chips/taylors/potato-crisps-sea-salt-and-vinegar/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://worldofchips.com/chips/taylors/taylors-thai-sweet-chilli/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://worldofchips.com/chips/tesco/salt-and-vinegar-twirls/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/asda/crisps/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/tesco/six-meaty-variety-pack/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/asda/ready-salted/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/tesco/sweet-potato-chips/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -1783,6 +1849,36 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://worldofchips.com/chips/asda/ready-salted-potato-sticks/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/tesco-finest/finest-sea-salt-and-black-pepper-crisps/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/asda/sweet-chilli-hand-cooked-crisps/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/tesco-finest/prawn-marie-rose-hand-cooked-crisps/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://worldofchips.com/chips/tesco/crinkle-cut-hand-cooked-crisps/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://worldofchips.com/chips/tyrrells/hand-cooked-english-crisps-smoked-paprika-imp/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
@@ -1795,61 +1891,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://worldofchips.com/chips/popchips/sea-salt-and-vinegar-potato-chips/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://worldofchips.com/chips/swaha/salt-and-vinegar-crinkle-cut-potato-crisps/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://worldofchips.com/chips/walkers/walkers-cheese-and-onion-crisps-000005/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://worldofchips.com/chips/walkers/salt-and-vinegar-flavour-potato-crisps/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://worldofchips.com/chips/walkers/walkers-supreme-prawn-cocktail/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://worldofchips.com/chips/walkers/french-fries-cheese-and-onion-000638/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://worldofchips.com/chips/walkers/squares-salt-and-vinegar-000646/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://worldofchips.com/chips/croky/paprika/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://worldofchips.com/chips/croky/croky-paprika/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://worldofchips.com/chips/croky/croky-paprika-flavour/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -1909,37 +1957,7 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://worldofchips.com/chips/lays/paprika-chips/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://worldofchips.com/chips/lays/lays-paprika-500434/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://worldofchips.com/chips/lays/paprika-flavour-507006/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://worldofchips.com/chips/lays/max-paprika-flavour/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://worldofchips.com/chips/lays/paprika-chips-525918/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://worldofchips.com/chips/lays/paprika-flavour-528889/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -1952,12 +1970,6 @@
   </url>
   <url>
     <loc>https://worldofchips.com/chips/1de-beste/paprika-ribbelchips/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://worldofchips.com/chips/kettle/honey-barbecue/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -1976,12 +1988,6 @@
   </url>
   <url>
     <loc>https://worldofchips.com/chips/epixs/paprika-flavoured-chips/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://worldofchips.com/chips/albert-heijn/ribbel-chips-paprika/</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>

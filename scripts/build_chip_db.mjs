@@ -38,7 +38,7 @@ const BRAND_MIN = 3;
 let WAVE = new Set();
 function isCurated(p) { return !String(p.id).startsWith('off-') && !isMfds(p); }
 function computeWave(records) {
-  const eligible = records.filter((p) => !isMfds(p) && publicIndexable(p, scoreOf(p).total));
+  const eligible = records.filter((p) => !isMfds(p) && publicIndexable(p, scoreOf(p).total) && !isAliasProduct(p));
   const perBrand = new Map();
   for (const p of eligible) perBrand.set(p.brand_slug, (perBrand.get(p.brand_slug) || 0) + 1);
   const candidates = eligible.filter((p) => isCurated(p) || (perBrand.get(p.brand_slug) >= BRAND_MIN && p.pack_sizes_g.length > 0));
@@ -50,10 +50,177 @@ function computeWave(records) {
 }
 function inWave(p) { return WAVE.has(p.id); }
 function pageNoindex(p, score) {
-  return isMfds(p) || !publicIndexable(p, score) || !inWave(p);
+  return isMfds(p) || !publicIndexable(p, score) || !inWave(p) || isAliasProduct(p);
 }
 function brandIndexable(mine) {
+  if (mine[0] && isBrandAlias(mine[0].brand_slug)) return false;
   return mine.filter((p) => !pageNoindex(p, scoreOf(p).total)).length >= BRAND_MIN;
+}
+// Near-duplicate product URLs stay live. One canonical stays indexable; the rest
+// are noindex and point their canonical at it. Brand alias: Marks & Spencers.
+const BRAND_ALIAS = { 'marks-and-spencers': 'marks-and-spencer' };
+const GENERIC_SLUG = new Set(['potato', 'chips', 'chip', 'crisps', 'crisp', 'flavored', 'flavoured', 'flavour', 'flavor', 'the', 'and', 'with', 'of']);
+let CANON_OF = new Map(); // id -> canonical record
+let DISPLAY = new Map(); // id -> { title, description, name }
+function canonicalBrand(slug) { return BRAND_ALIAS[slug] || slug; }
+function isBrandAlias(slug) { return Object.prototype.hasOwnProperty.call(BRAND_ALIAS, slug); }
+function slugTokens(p) {
+  const slug = String(p.slug || '').replace(/-\d{4,}$/, '');
+  let parts = slug.split('-').filter((t) => t && !GENERIC_SLUG.has(t));
+  const brand = String(p.brand_slug || '').split('-').filter(Boolean);
+  while (parts.length && brand.length && parts.slice(0, brand.length).join('-') === brand.join('-')) {
+    parts = parts.slice(brand.length);
+  }
+  if (parts[0] === 'chips') parts = parts.slice(1);
+  return parts.join('-');
+}
+function collapsedSlug(slug) {
+  let s = String(slug || '').replace(/-\d{4,}$/, '').replace(/-/g, '');
+  if (s.startsWith('chips') && s.length > 5) s = s.slice(5);
+  return s;
+}
+function pickCanonical(group) {
+  return group.slice().sort((a, b) => (Number(isCurated(b)) - Number(isCurated(a)))
+    || (Number(!/-\d{4,}$/.test(b.slug)) - Number(!/-\d{4,}$/.test(a.slug)))
+    || (scoreOf(b).total - scoreOf(a).total)
+    || (b.countries_sold.length - a.countries_sold.length)
+    || a.slug.length - b.slug.length
+    || a.id.localeCompare(b.id))[0];
+}
+function computeCanonicals(records) {
+  const parent = new Map();
+  const find = (id) => {
+    if (!parent.has(id)) parent.set(id, id);
+    let x = id;
+    while (parent.get(x) !== x) {
+      parent.set(x, parent.get(parent.get(x)));
+      x = parent.get(x);
+    }
+    return x;
+  };
+  const union = (a, b) => {
+    const ra = find(a); const rb = find(b);
+    if (ra !== rb) parent.set(rb, ra);
+  };
+  const byBrand = new Map();
+  for (const p of records) {
+    find(p.id);
+    const brand = canonicalBrand(p.brand_slug);
+    if (!byBrand.has(brand)) byBrand.set(brand, []);
+    byBrand.get(brand).push(p);
+  }
+  for (const items of byBrand.values()) {
+    for (let i = 0; i < items.length; i += 1) {
+      for (let j = i + 1; j < items.length; j += 1) {
+        const a = items[i]; const b = items[j];
+        const ta = slugTokens(a); const tb = slugTokens(b);
+        if ((ta && ta === tb) || collapsedSlug(a.slug) === collapsedSlug(b.slug)) union(a.id, b.id);
+      }
+    }
+  }
+  const groups = new Map();
+  for (const p of records) {
+    const root = find(p.id);
+    if (!groups.has(root)) groups.set(root, []);
+    groups.get(root).push(p);
+  }
+  const map = new Map();
+  for (const group of groups.values()) {
+    const canon = pickCanonical(group);
+    for (const p of group) map.set(p.id, canon);
+  }
+  return map;
+}
+function isAliasProduct(p) {
+  const canon = CANON_OF.get(p.id);
+  return !!(canon && canon.id !== p.id);
+}
+function cleanHead(p) {
+  const brand = p.brand && !DIETARY.test(p.brand) ? String(p.brand).trim() : '';
+  let name = String(p.name_en || p.name_local || '').replace(/\b\d{8,14}\b/g, ' ').replace(/\s+\d{4}$/, '').replace(/\s+/g, ' ').trim();
+  name = name.replace(DIETARY, ' ').replace(/\s+/g, ' ').trim();
+  let head = name;
+  if (brand && name.toLowerCase().startsWith(`${brand.toLowerCase()} `)) head = name;
+  else if (brand && name.toLowerCase() === brand.toLowerCase()) head = brand;
+  else head = `${brand} ${name}`.trim();
+  head = head.replace(/\b(\S+)(\s+\1\b)+/gi, '$1').replace(/\s+/g, ' ').trim();
+  if (!head || /^potato crisps?$/i.test(head) || /^\d+$/.test(head)) {
+    const flavour = p.flavour_family ? FLAVOUR_LABEL[p.flavour_family] : (TYPE_LABEL[p.type] || 'potato chip');
+    head = `${brand} ${flavour}`.trim() || 'Potato crisp';
+  }
+  return head;
+}
+function clipTitle(head) {
+  const suffix = ' | World of Chips';
+  const room = 65 - suffix.length;
+  const h = String(head).replace(/\s+/g, ' ').trim();
+  if (h.length + suffix.length <= 65) return h + suffix;
+  return `${h.slice(0, room).trim()}${suffix}`;
+}
+function displayDescription(p, name) {
+  const countries = [...new Set((p.countries_sold || []).map((c) => countryName(c.country)))];
+  const places = countries.length ? countries.slice(0, 3).join(', ') + (countries.length > 3 ? ` and ${countries.length - 3} more` : '') : 'a listed country';
+  const kind = TYPE_LABEL[p.type] || 'potato chip';
+  let text = `${name} is a ${kind} recorded as sold in ${places}. Ingredients, pack size and sources are listed on this page.`;
+  text = text.replace(/\s+/g, ' ').trim();
+  if (text.length > 200 || DIETARY.test(text)) {
+    text = `${name} is a ${kind} with sourced ingredients and pack details. Check the pack; recipes change.`;
+  }
+  if (text.length < 40) text += ' Check the pack; recipes change.';
+  return text.slice(0, 200);
+}
+function computeDisplay(records) {
+  const used = new Set();
+  const out = new Map();
+  const ordered = records.slice().sort((a, b) => (Number(isAliasProduct(a)) - Number(isAliasProduct(b)))
+    || a.id.localeCompare(b.id));
+  for (const p of ordered) {
+    const name = cleanHead(p);
+    let title = clipTitle(name);
+    let n = 2;
+    while (used.has(title)) {
+      const country = p.countries_sold[0] ? countryName(p.countries_sold[0].country) : '';
+      const tag = country ? `${country} ${n}` : String(n);
+      const suffix = ' | World of Chips';
+      const room = 65 - suffix.length - tag.length - 3;
+      title = `${name.slice(0, Math.max(room, 8)).trim()} (${tag})${suffix}`;
+      n += 1;
+      if (n > 40) break;
+    }
+    used.add(title);
+    out.set(p.id, { name, title, description: displayDescription(p, name) });
+  }
+  return out;
+}
+function displayOf(p) {
+  return DISPLAY.get(p.id) || { name: productLabel(p), title: p.title, description: p.description };
+}
+function mergedFacts(p, all) {
+  const canon = CANON_OF.get(p.id) || p;
+  if (canon.id !== p.id) return p;
+  const members = all.filter((r) => (CANON_OF.get(r.id) || r).id === p.id);
+  if (members.length < 2) return p;
+  const barcodes = [...new Set(members.flatMap((m) => m.barcodes || []))];
+  const countries = [];
+  const seenC = new Set();
+  for (const m of members) {
+    for (const c of m.countries_sold || []) {
+      if (seenC.has(c.country)) continue;
+      seenC.add(c.country);
+      countries.push(c);
+    }
+  }
+  const packs = [];
+  const seenP = new Set();
+  for (const m of members) {
+    for (const s of m.pack_sizes_g || []) {
+      const key = `${s.country}:${s.grams}`;
+      if (seenP.has(key)) continue;
+      seenP.add(key);
+      packs.push(s);
+    }
+  }
+  return { ...p, barcodes, countries_sold: countries, pack_sizes_g: packs };
 }
 const RECORDS_PATH = path.join(ROOT, 'data', 'chips', 'records.json');
 const OFF_PATH = path.join(ROOT, 'data', 'chips', 'off.json');
@@ -543,11 +710,32 @@ function buySection(p) {
   }).join('\n');
 }
 
+function moreFromBrand(p, all) {
+  const brand = canonicalBrand(p.brand_slug);
+  const canon = CANON_OF.get(p.id) || p;
+  const siblings = all
+    .filter((r) => canonicalBrand(r.brand_slug) === brand && r.id !== p.id && r.id !== canon.id && !pageNoindex(r, scoreOf(r).total))
+    .sort((a, b) => displayOf(a).name.localeCompare(displayOf(b).name))
+    .slice(0, 12);
+  const links = [];
+  if (canon.id !== p.id) links.push(`<a class="cp-explore-link" href="${productPath(canon)}">${quoted(displayOf(canon).name)}</a>`);
+  for (const s of siblings) links.push(`<a class="cp-explore-link" href="${productPath(s)}">${quoted(displayOf(s).name)}</a>`);
+  if (!links.length) return '';
+  return `
+    <section class="cp-section" id="more-from-brand">
+      <h2>More from this brand</h2>
+      <div class="cp-explore-grid">${links.join('')}</div>
+    </section>`;
+}
+
 function productPage(p, all) {
   const score = scoreOf(p);
   const urlPath = productPath(p);
-  const canonical = `${SITE}${urlPath}`;
-  const brandHref = brandPath(p.brand_slug);
+  const canon = CANON_OF.get(p.id) || p;
+  const canonical = `${SITE}${productPath(canon)}`;
+  const shown = displayOf(p);
+  const facts = mergedFacts(p, all);
+  const brandHref = brandPath(canonicalBrand(p.brand_slug));
   const partyCrumb = {
     name: quoted(p.brand || partyPlain(p)),
     href: brandHref,
@@ -558,7 +746,7 @@ function productPage(p, all) {
     { name: 'Home', href: '/' },
     { name: 'Chip database', href: '/chips/' },
     partyCrumb,
-    { name: quoted(productLabel(p)), href: urlPath, html: true, plain: productLabel(p) },
+    { name: quoted(shown.name), href: urlPath, html: true, plain: shown.name },
   ];
   const flavour = p.flavour_family
     ? `<a href="/flavors/${p.flavour_family}/">${esc(FLAVOUR_LABEL[p.flavour_family])}</a>`
@@ -566,10 +754,10 @@ function productPage(p, all) {
   const heat = p.heat_level == null
     ? 'Not on the spice ladder'
     : `<a href="/spiciest-chips/">Rung ${p.heat_level} of 11</a>`;
-  const packs = p.pack_sizes_g.length
-    ? p.pack_sizes_g.map((s) => `${esc(countryName(s.country))}: ${s.grams} g`).join('<br>')
+  const packs = facts.pack_sizes_g.length
+    ? facts.pack_sizes_g.map((s) => `${esc(countryName(s.country))}: ${s.grams} g`).join('<br>')
     : 'Not recorded';
-  const bars = p.barcodes.length ? p.barcodes.map(esc).join(', ') : 'Not recorded';
+  const bars = facts.barcodes.length ? facts.barcodes.map(esc).join(', ') : 'Not recorded';
   const parent = p.parent_company ? esc(p.parent_company) : 'Not recorded';
   const rows = [
     ['Brand', p.brand ? quoted(p.brand) : 'Not recorded'],
@@ -592,8 +780,8 @@ function productPage(p, all) {
     }).join('')}</ul>`
     : '<p>No brand-name equivalent is recorded. A blank here means the sources we checked did not name one.</p>';
   const equivHtml = `<p class="chip-pack">These are brand names as stated by the sources. Recipes may differ.</p>\n      ${equivList}`;
-  const soldRows = p.countries_sold.map((c) => `<tr><td>${countryLink(c.country)}</td><td><a href="${esc(c.source)}" target="_blank" rel="nofollow noopener">${esc(c.source.replace(/^https?:\/\//, ''))}</a></td><td>${esc(longDate(c.checked))}</td></tr>`).join('');
-  const soldInner = p.countries_sold.length
+  const soldRows = facts.countries_sold.map((c) => `<tr><td>${countryLink(c.country)}</td><td><a href="${esc(c.source)}" target="_blank" rel="nofollow noopener">${esc(c.source.replace(/^https?:\/\//, ''))}</a></td><td>${esc(longDate(c.checked))}</td></tr>`).join('');
+  const soldInner = facts.countries_sold.length
     ? `<div class="sb-table-wrap"><table class="sb-table"><thead><tr><th>Country</th><th>Source</th><th>Checked</th></tr></thead><tbody>
         ${soldRows}
       </tbody></table></div>`
@@ -617,12 +805,12 @@ function productPage(p, all) {
   // Catalog page about one chip. Article matches the <article> body and the
   // country/guide pages. Product is wrong here: there is no offer, review, or
   // aggregateRating, and Product rich results require one of those.
-  const headline = p.brand ? `${p.brand} ${productLabel(p)}` : productLabel(p);
+  const headline = shown.name;
   const articleLd = {
     '@type': 'Article',
     '@id': `${canonical}#article`,
     headline,
-    description: p.description,
+    description: shown.description,
     image: `${SITE}${p.image.photo_host === 'openfoodfacts' ? `/assets/photos/${p.image.file}-480.webp` : `/assets/photos/${p.image.file}-960.webp`}`,
     url: canonical,
     mainEntityOfPage: { '@type': 'WebPage', '@id': canonical },
@@ -638,9 +826,10 @@ function productPage(p, all) {
   <div class="cp-hero">
     <a href="/chips/" class="cp-back">&#8592; Chip database</a>
     ${crumbs(crumbItems)}
-    <h1 class="cp-title">${p.brand ? `${quoted(p.brand)} ${quoted(productLabel(p))}` : quoted(productLabel(p))}</h1>
+    <h1 class="cp-title">${quoted(shown.name)}</h1>
     <span class="cp-region">Sources checked ${esc(longDate('2026-11-16'))}</span>
-    <p class="cp-intro-dark">${esc(p.description)}</p>
+    <p class="cp-intro-dark">${esc(shown.description)}</p>
+    ${canon.id !== p.id ? `<p class="sb-muted">This record is kept at this URL. The canonical page is <a href="${productPath(canon)}">${esc(displayOf(canon).name)}</a>.</p>` : ''}
   </div>
   <div class="cp-body">
 ${isMfds(p) ? `    ${creditParagraph()}\n` : ''}    <p class="aff-disc sb-top-disc">${DISCLOSURE}</p>
@@ -671,6 +860,7 @@ ${isMfds(p) ? `    ${creditParagraph()}\n` : ''}    <p class="aff-disc sb-top-di
       <h2>Similar flavours</h2>
       <div class="cp-explore-grid">${similar.join('')}</div>
     </section>
+    ${moreFromBrand(p, all)}
     <section class="cp-section" id="sources">
       <h2>Sources</h2>
       <ul class="sb-sources">${sourceItems}</ul>
@@ -681,8 +871,8 @@ ${isMfds(p) ? `    ${creditParagraph()}\n` : ''}    <p class="aff-disc sb-top-di
 </article>`;
   const og = photoSrc(p.image);
   return shell({
-    title: p.title,
-    description: p.description,
+    title: shown.title,
+    description: shown.description,
     canonical,
     image: og.src,
     imageAlt: p.image.alt,
@@ -704,7 +894,7 @@ ${nlForm}
 
 function searchIndex(records) {
   return JSON.stringify(records.map((p) => ({
-    name: itemName(p),
+    name: displayOf(p).name,
     brand: p.brand || '',
     maker: p.manufacturer || p.importer || '',
     type: TYPE_LABEL[p.type],
@@ -750,6 +940,16 @@ function indexPage(records) {
     <p id="chip-empty" class="sb-muted" hidden>No records match.</p>
     <p id="chip-more" class="sb-muted" hidden></p>
     <noscript><p class="sb-muted">Search runs in the browser. The brand list below works without JavaScript.</p></noscript>
+    <section class="cp-section" id="indexed-chips"><h2>Indexed chip pages</h2>
+    <p>These product pages are linked here in HTML so crawlers can reach them without the search box. Check the pack; recipes change.</p>
+    ${[...new Set(records.filter((p) => !pageNoindex(p, scoreOf(p).total)).map((p) => canonicalBrand(p.brand_slug)))].sort().map((brand) => {
+      const mine = records.filter((p) => canonicalBrand(p.brand_slug) === brand && !pageNoindex(p, scoreOf(p).total))
+        .sort((a, b) => displayOf(a).name.localeCompare(displayOf(b).name));
+      const label = hubLabel(records.filter((p) => p.brand_slug === brand));
+      const text = DIETARY.test(label) ? `<span class="chip-source-text">${esc(label)}</span>` : esc(label);
+      return `<h3><a href="${brandPath(brand)}">${text}</a></h3><div class="cp-explore-grid">${mine.map((p) => `<a class="cp-explore-link" href="${productPath(p)}">${quoted(displayOf(p).name)}</a>`).join('')}</div>`;
+    }).join('\n    ')}
+    </section>
     <section class="cp-section"><h2>Brands</h2><div class="cp-explore-grid">${[...new Set(records.map((p) => p.brand_slug))].sort().map((s) => {
       const label = hubLabel(records.filter((p) => p.brand_slug === s));
       const text = DIETARY.test(label) ? `<span class="chip-source-text">${esc(label)}</span>` : esc(label);
@@ -804,13 +1004,18 @@ function indexPage(records) {
 }
 
 function brandPage(slug, records) {
-  const mine = records.filter((p) => p.brand_slug === slug);
-  const label = hubLabel(mine);
-  const title = hubTitle(label);
+  const alias = isBrandAlias(slug);
+  const primary = canonicalBrand(slug);
+  const mine = alias
+    ? records.filter((p) => p.brand_slug === slug)
+    : records.filter((p) => canonicalBrand(p.brand_slug) === slug);
+  const label = hubLabel(records.filter((p) => p.brand_slug === primary));
+  const title = hubTitle(alias ? 'Marks and Spencers' : label);
   if (title.length > 65) die(`brand title too long: ${title}`);
-  const indexable = brandIndexable(mine);
+  const indexable = !alias && brandIndexable(records.filter((p) => p.brand_slug === slug));
   const description = hubDescription(label, indexable);
   const urlPath = brandPath(slug);
+  const canonicalPath = brandPath(primary);
   const crumbItems = [
     { name: 'Home', href: '/' },
     { name: 'Chip database', href: '/chips/' },
@@ -837,16 +1042,17 @@ function brandPage(slug, records) {
     ${crumbs(crumbItems)}
     <h1 class="cp-title">${heading}</h1>
     <p class="cp-intro-dark">${esc(description)}</p>
+    ${alias ? `<p class="sb-muted">This brand URL stays live. The canonical brand page is <a href="${canonicalPath}">${esc(label)}</a>.</p>` : ''}
   </div>
   <div class="cp-body">${credit}
-    <section class="cp-section"><h2>Records</h2><div class="cp-explore-grid">${mine.map((p) => `<a class="cp-explore-link" href="${productPath(p)}">${quoted(productLabel(p))}</a>`).join('')}</div></section>
+    <section class="cp-section"><h2>Records</h2><div class="cp-explore-grid">${mine.map((p) => `<a class="cp-explore-link" href="${productPath(p)}">${quoted(displayOf(p).name)}</a>`).join('')}</div></section>
     <p class="chip-pack">Check the pack; recipes change.</p>
     ${newsletter()}
   </div>
 </article>`;
   const og = photoSrc(mine[0].image);
   return shell({
-    title, description, canonical: `${SITE}${urlPath}`, image: og.src, imageAlt: mine[0].image.alt, imageWidth: og.width, imageHeight: og.height, jsonLd, body, noindex: !indexable,
+    title, description, canonical: `${SITE}${canonicalPath}`, image: og.src, imageAlt: mine[0].image.alt, imageWidth: og.width, imageHeight: og.height, jsonLd, body, noindex: !indexable,
   });
 }
 
@@ -868,11 +1074,12 @@ function exportsFor(records) {
       ingredients_present: hasIngredients(p),
       public_indexable: indexable,
       wave_1: wave,
-      noindex: !(indexable && wave),
-      noindex_reason: indexable && wave ? '' : [
+      noindex: !(indexable && wave && !isAliasProduct(p)),
+      noindex_reason: indexable && wave && !isAliasProduct(p) ? '' : [
         score.total < INDEX_MIN ? `completeness below ${INDEX_MIN}` : '',
         hasIngredients(p) ? '' : 'ingredients_text missing',
         indexable && !wave ? 'not in release wave 1' : '',
+        isAliasProduct(p) ? 'duplicate of another product page' : '',
       ].filter(Boolean).join('; '),
     };
   });
@@ -948,7 +1155,7 @@ function indexedLinks(records) {
     .filter((p) => !pageNoindex(p, scoreOf(p).total))
     .map((p) => ({
       id: p.id,
-      name: plainPublic(linkName(p.brand ? linkBrand(p.brand) : '', productLabel(p))),
+      name: plainPublic(displayOf(p).name),
       url: productPath(p),
       brand_slug: p.brand_slug,
       countries: [...new Set(p.countries_sold.map((c) => c.country))],
@@ -988,6 +1195,8 @@ function chipsSitemap(records) {
 
 function build() {
   const records = loadRecords().slice().sort((a, b) => a.id.localeCompare(b.id));
+  CANON_OF = computeCanonicals(records);
+  DISPLAY = computeDisplay(records);
   WAVE = computeWave(records);
   const files = new Map();
   files.set('chips/index.html', indexPage(records));

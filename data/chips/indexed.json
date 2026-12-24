@@ -51,18 +51,6 @@
    "photo_host": "other"
   },
   {
-   "id": "off-0000200000282",
-   "name": "Walkers Cheese Onion Crisps",
-   "url": "/chips/walkers/walkers-cheese-and-onion-crisps/",
-   "brand_slug": "walkers",
-   "countries": [
-    "united-kingdom"
-   ],
-   "flavour_family": "cheese-and-onion",
-   "photo": "off-0000200000282",
-   "photo_host": "openfoodfacts"
-  },
-  {
    "id": "off-0000200004390",
    "name": "Walkers Grilled Cheese Toastie Crisps",
    "url": "/chips/walkers/grilled-cheese-toastie-crisps/",
@@ -108,18 +96,6 @@
    ],
    "flavour_family": "prawn-cocktail",
    "photo": "off-0000200010400",
-   "photo_host": "openfoodfacts"
-  },
-  {
-   "id": "off-0005100000100",
-   "name": "Walkers Ready Salted Crisps",
-   "url": "/chips/walkers/ready-salted-crisps-000100/",
-   "brand_slug": "walkers",
-   "countries": [
-    "united-kingdom"
-   ],
-   "flavour_family": null,
-   "photo": "off-0005100000100",
    "photo_host": "openfoodfacts"
   },
   {
@@ -207,19 +183,6 @@
    "photo_host": "openfoodfacts"
   },
   {
-   "id": "off-0020685003165",
-   "name": "Cape Cod Kettle Cooked Potato Chips Sea Salt Vinegar",
-   "url": "/chips/cape-cod/kettle-cooked-potato-chips-sea-salt-and-vinegar-003165/",
-   "brand_slug": "cape-cod",
-   "countries": [
-    "bolivia",
-    "united-states"
-   ],
-   "flavour_family": "salt-and-vinegar",
-   "photo": "off-0020685003165",
-   "photo_host": "openfoodfacts"
-  },
-  {
    "id": "off-0020685084713",
    "name": "CAPE COD Original made with Sea Salt",
    "url": "/chips/cape-cod/original-made-with-sea-salt/",
@@ -229,18 +192,6 @@
    ],
    "flavour_family": null,
    "photo": "off-0020685084713",
-   "photo_host": "openfoodfacts"
-  },
-  {
-   "id": "off-0028400002912",
-   "name": "Ruffles CHEDDAR SOUR CREAM FLAVORED",
-   "url": "/chips/ruffles/cheddar-and-sour-cream-flavored-002912/",
-   "brand_slug": "ruffles",
-   "countries": [
-    "united-states"
-   ],
-   "flavour_family": null,
-   "photo": "off-0028400002912",
    "photo_host": "openfoodfacts"
   },
   {
@@ -277,18 +228,6 @@
    ],
    "flavour_family": null,
    "photo": "off-0028400012089",
-   "photo_host": "openfoodfacts"
-  },
-  {
-   "id": "off-0028400019934",
-   "name": "Ruffles Original Potato Chips",
-   "url": "/chips/ruffles/original-potato-chips/",
-   "brand_slug": "ruffles",
-   "countries": [
-    "united-states"
-   ],
-   "flavour_family": null,
-   "photo": "off-0028400019934",
    "photo_host": "openfoodfacts"
   },
   {
@@ -340,42 +279,6 @@
    "photo_host": "openfoodfacts"
   },
   {
-   "id": "off-0028400090179",
-   "name": "Ruffles Cheddar Sour Cream",
-   "url": "/chips/ruffles/cheddar-and-sour-cream-090179/",
-   "brand_slug": "ruffles",
-   "countries": [
-    "united-states"
-   ],
-   "flavour_family": null,
-   "photo": "off-0028400090179",
-   "photo_host": "openfoodfacts"
-  },
-  {
-   "id": "off-0028400090858",
-   "name": "Lay's Classic Potato Chips",
-   "url": "/chips/lays/classic-potato-chips-090858/",
-   "brand_slug": "lays",
-   "countries": [
-    "united-states"
-   ],
-   "flavour_family": null,
-   "photo": "off-0028400090858",
-   "photo_host": "openfoodfacts"
-  },
-  {
-   "id": "off-0028400090889",
-   "name": "Lay's Sour Cream Onion Flavored Potato Chips",
-   "url": "/chips/lays/sour-cream-and-onion-flavored-potato-chips-090889/",
-   "brand_slug": "lays",
-   "countries": [
-    "united-states"
-   ],
-   "flavour_family": "sour-cream-and-onion",
-   "photo": "off-0028400090889",
-   "photo_host": "openfoodfacts"
-  },
-  {
    "id": "off-0028400159630",
    "name": "Ruffles Sour cream onion flavored potato chips",
    "url": "/chips/ruffles/sour-cream-onion-flavored-potato-chips/",
@@ -397,42 +300,6 @@
    ],
    "flavour_family": null,
    "photo": "off-0028400160148",
-   "photo_host": "openfoodfacts"
-  },
-  {
-   "id": "off-0028400199148",
-   "name": "Lay's Classic",
-   "url": "/chips/lays/classic-199148/",
-   "brand_slug": "lays",
-   "countries": [
-    "united-states"
-   ],
-   "flavour_family": null,
-   "photo": "off-0028400199148",
-   "photo_host": "openfoodfacts"
-  },
-  {
-   "id": "off-0028400200592",
-   "name": "Lay's Classic Lightly Salted Potato Chips",
-   "url": "/chips/lays/classic-lightly-salted-potato-chips/",
-   "brand_slug": "lays",
-   "countries": [
-    "united-states"
-   ],
-   "flavour_family": null,
-   "photo": "off-0028400200592",
-   "photo_host": "openfoodfacts"
-  },
-  {
-   "id": "off-0028400201315",
-   "name": "Lay's Flamin' Hot",
-   "url": "/chips/lays/flamin-hot-201315/",
-   "brand_slug": "lays",
-   "countries": [
-    "united-states"
-   ],
-   "flavour_family": "flamin-hot",
-   "photo": "off-0028400201315",
    "photo_host": "openfoodfacts"
   },
   {
@@ -472,18 +339,6 @@
    "photo_host": "openfoodfacts"
   },
   {
-   "id": "off-0028400377027",
-   "name": "Lay's Dill Pickle",
-   "url": "/chips/lays/dill-pickle-377027/",
-   "brand_slug": "lays",
-   "countries": [
-    "united-states"
-   ],
-   "flavour_family": "dill-pickle",
-   "photo": "off-0028400377027",
-   "photo_host": "openfoodfacts"
-  },
-  {
    "id": "off-0028400431439",
    "name": "Ruffles Chips, Cheddar Sour Cream",
    "url": "/chips/ruffles/ruffles-chips-cheddar-and-sour-cream/",
@@ -520,18 +375,6 @@
    "photo_host": "openfoodfacts"
   },
   {
-   "id": "off-0028400679589",
-   "name": "Simply Ruffles Sea Salted",
-   "url": "/chips/simply/simply-ruffles-sea-salted/",
-   "brand_slug": "simply",
-   "countries": [
-    "united-states"
-   ],
-   "flavour_family": null,
-   "photo": "off-0028400679589",
-   "photo_host": "openfoodfacts"
-  },
-  {
    "id": "off-0028400686723",
    "name": "Miss Vickie's Spicy Dill Pickle Flavored Kettle Cooked Potato Chips",
    "url": "/chips/miss-vickies/spicy-dill-pickle-flavored-kettle-cooked-potato/",
@@ -545,7 +388,7 @@
   },
   {
    "id": "off-0028400689670",
-   "name": "Sun Chips Sun Chips Fiber Spicy Jalapeño",
+   "name": "Sun Chips Fiber Spicy Jalapeño",
    "url": "/chips/sun-chips/sun-chips-fiber-spicy-jalape-o/",
    "brand_slug": "sun-chips",
    "countries": [
@@ -577,30 +420,6 @@
    ],
    "flavour_family": null,
    "photo": "off-0028400768917",
-   "photo_host": "openfoodfacts"
-  },
-  {
-   "id": "off-0028400769075",
-   "name": "Ruffles CHEDDAR SOUR CREAM",
-   "url": "/chips/ruffles/cheddar-and-sour-cream-769075/",
-   "brand_slug": "ruffles",
-   "countries": [
-    "united-states"
-   ],
-   "flavour_family": null,
-   "photo": "off-0028400769075",
-   "photo_host": "openfoodfacts"
-  },
-  {
-   "id": "off-0028400769228",
-   "name": "Cheetos Flamin' Hot Crunchy",
-   "url": "/chips/cheetos/flamin-hot-crunchy-769228/",
-   "brand_slug": "cheetos",
-   "countries": [
-    "united-states"
-   ],
-   "flavour_family": "flamin-hot",
-   "photo": "off-0028400769228",
    "photo_host": "openfoodfacts"
   },
   {
@@ -712,31 +531,6 @@
    "photo_host": "openfoodfacts"
   },
   {
-   "id": "off-0038000846748",
-   "name": "Pringles Sour Cream Onion",
-   "url": "/chips/pringles/sour-cream-and-onion-846748/",
-   "brand_slug": "pringles",
-   "countries": [
-    "bolivia",
-    "colombia",
-    "costa-rica",
-    "dominican-republic",
-    "el-salvador",
-    "honduras",
-    "jamaica",
-    "mexico",
-    "nicaragua",
-    "panama",
-    "peru",
-    "puerto-rico",
-    "trinidad-and-tobago",
-    "united-states"
-   ],
-   "flavour_family": "sour-cream-and-onion",
-   "photo": "off-0038000846748",
-   "photo_host": "openfoodfacts"
-  },
-  {
    "id": "off-00388290",
    "name": "Sainsbury's BRITISH GROWN POTATOES CLASSIC VARIETY ASSORTED CR",
    "url": "/chips/sainsburys/british-grown-potatoes-classic-variety-assorted/",
@@ -746,18 +540,6 @@
    ],
    "flavour_family": null,
    "photo": "off-00388290",
-   "photo_host": "openfoodfacts"
-  },
-  {
-   "id": "off-0041262286672",
-   "name": "Wise Golden Potato Honey BBQ",
-   "url": "/chips/wise/golden-potato-honey-bbq-286672/",
-   "brand_slug": "wise",
-   "countries": [
-    "united-states"
-   ],
-   "flavour_family": "bbq",
-   "photo": "off-0041262286672",
    "photo_host": "openfoodfacts"
   },
   {
@@ -846,19 +628,6 @@
    "photo_host": "openfoodfacts"
   },
   {
-   "id": "off-0060410050910",
-   "name": "Lay's Potato Chips",
-   "url": "/chips/lays/potato-chips-050910/",
-   "brand_slug": "lays",
-   "countries": [
-    "canada",
-    "united-states"
-   ],
-   "flavour_family": null,
-   "photo": "off-0060410050910",
-   "photo_host": "openfoodfacts"
-  },
-  {
    "id": "off-0060410061039",
    "name": "Lay's Oven Baked Original Potato Chips",
    "url": "/chips/lays/oven-baked-original-potato-chips/",
@@ -869,18 +638,6 @@
    ],
    "flavour_family": null,
    "photo": "off-0060410061039",
-   "photo_host": "openfoodfacts"
-  },
-  {
-   "id": "off-0060410079492",
-   "name": "Lay's Sour Cream Onion",
-   "url": "/chips/lays/sour-cream-and-onion-079492/",
-   "brand_slug": "lays",
-   "countries": [
-    "united-states"
-   ],
-   "flavour_family": "sour-cream-and-onion",
-   "photo": "off-0060410079492",
    "photo_host": "openfoodfacts"
   },
   {
@@ -922,7 +679,7 @@
   },
   {
    "id": "off-0071146005884",
-   "name": "Calbee Pizza Potato Chips Melty Cheese",
+   "name": "Calbee Pizza Potato Chips Melty Cheese CALBEE",
    "url": "/chips/calbee/pizza-potato-chips-melty-cheese-calbee/",
    "brand_slug": "calbee",
    "countries": [
@@ -990,18 +747,6 @@
    ],
    "flavour_family": null,
    "photo": "off-0072600008861",
-   "photo_host": "openfoodfacts"
-  },
-  {
-   "id": "off-0072600031562",
-   "name": "Herr's Potato Chips",
-   "url": "/chips/herrs/potato-chips-031562/",
-   "brand_slug": "herrs",
-   "countries": [
-    "united-states"
-   ],
-   "flavour_family": null,
-   "photo": "off-0072600031562",
    "photo_host": "openfoodfacts"
   },
   {
@@ -1238,18 +983,6 @@
    "photo_host": "openfoodfacts"
   },
   {
-   "id": "off-00954174",
-   "name": "Trader Joe's Potato Chips",
-   "url": "/chips/trader-joes/potato-chips-954174/",
-   "brand_slug": "trader-joes",
-   "countries": [
-    "united-states"
-   ],
-   "flavour_family": null,
-   "photo": "off-00954174",
-   "photo_host": "openfoodfacts"
-  },
-  {
    "id": "off-01061345",
    "name": "Sainsbury's Ready Salted Crisps",
    "url": "/chips/sainsburys/ready-salted-crisps/",
@@ -1319,18 +1052,6 @@
    ],
    "flavour_family": null,
    "photo": "off-0539866008085",
-   "photo_host": "openfoodfacts"
-  },
-  {
-   "id": "off-0708163261046",
-   "name": "Boulder Canyon Avocado Oil Spicy Green Chili Kettle Style Potato Chips",
-   "url": "/chips/boulder-canyon/avocado-oil-spicy-green-chili-kettle-style-potat-261046/",
-   "brand_slug": "boulder-canyon",
-   "countries": [
-    "united-states"
-   ],
-   "flavour_family": null,
-   "photo": "off-0708163261046",
    "photo_host": "openfoodfacts"
   },
   {
@@ -1415,18 +1136,6 @@
    ],
    "flavour_family": null,
    "photo": "off-11583271",
-   "photo_host": "openfoodfacts"
-  },
-  {
-   "id": "off-13917821",
-   "name": "Walkers Cheese Onion Crisps",
-   "url": "/chips/walkers/walkers-cheese-and-onion-crisps-917821/",
-   "brand_slug": "walkers",
-   "countries": [
-    "united-kingdom"
-   ],
-   "flavour_family": "cheese-and-onion",
-   "photo": "off-13917821",
    "photo_host": "openfoodfacts"
   },
   {
@@ -1983,18 +1692,6 @@
    "photo_host": "openfoodfacts"
   },
   {
-   "id": "off-4099100069136",
-   "name": "Clancy's Original Potato Crisps",
-   "url": "/chips/clancys/original-potato-crisps/",
-   "brand_slug": "clancys",
-   "countries": [
-    "united-states"
-   ],
-   "flavour_family": null,
-   "photo": "off-4099100069136",
-   "photo_host": "openfoodfacts"
-  },
-  {
    "id": "off-4099100337174",
    "name": "Clancy's Garlic Mashed Wavy Potato Chips",
    "url": "/chips/clancys/garlic-mashed-wavy-potato-chips/",
@@ -2020,7 +1717,7 @@
   },
   {
    "id": "off-4800194115063",
-   "name": "Oishi potato chips plain salted",
+   "name": "oishi potato chips plain salted",
    "url": "/chips/oishi/oishi-potato-chips-plain-salted/",
    "brand_slug": "oishi",
    "countries": [
@@ -2152,32 +1849,8 @@
    "photo_host": "openfoodfacts"
   },
   {
-   "id": "off-5000237088296",
-   "name": "KP Snacks Skips Prawn Cocktail Flavour",
-   "url": "/chips/kp-snacks/skips-prawn-cocktail-flavour-088296/",
-   "brand_slug": "kp-snacks",
-   "countries": [
-    "united-kingdom"
-   ],
-   "flavour_family": "prawn-cocktail",
-   "photo": "off-5000237088296",
-   "photo_host": "openfoodfacts"
-  },
-  {
-   "id": "off-5000237117446",
-   "name": "HULA HOOPS ORIGINAL SALTED POTATO RINGS",
-   "url": "/chips/hula-hoops/original-salted-potato-rings-117446/",
-   "brand_slug": "hula-hoops",
-   "countries": [
-    "united-kingdom"
-   ],
-   "flavour_family": null,
-   "photo": "off-5000237117446",
-   "photo_host": "openfoodfacts"
-  },
-  {
    "id": "off-5000237117460",
-   "name": "Hula Hoops BBQ Beef Flavour",
+   "name": "Hula Hoops BBQ Beef Flavour Hula Hoops",
    "url": "/chips/hula-hoops/bbq-beef-flavour-hula-hoops/",
    "brand_slug": "hula-hoops",
    "countries": [
@@ -2190,7 +1863,7 @@
   },
   {
    "id": "off-5000237127773",
-   "name": "Hula Hoops Hula Hoops Flavarings Salt And Vinegar",
+   "name": "Hula Hoops Flavarings Salt And Vinegar",
    "url": "/chips/hula-hoops/hula-hoops-flavarings-salt-and-vinegar/",
    "brand_slug": "hula-hoops",
    "countries": [
@@ -2226,7 +1899,7 @@
   },
   {
    "id": "off-5000237128268",
-   "name": "Frisps cheese and onion",
+   "name": "frisps cheese and onion",
    "url": "/chips/frisps/frisps-cheese-and-onion/",
    "brand_slug": "frisps",
    "countries": [
@@ -2258,18 +1931,6 @@
    ],
    "flavour_family": null,
    "photo": "off-5000237128978",
-   "photo_host": "openfoodfacts"
-  },
-  {
-   "id": "off-5000237129906",
-   "name": "McCoy's Salt Malt Vinegar Flavour Potato Crisps",
-   "url": "/chips/mccoys/salt-and-malt-vinegar-flavour-potato-crisps-129906/",
-   "brand_slug": "mccoys",
-   "countries": [
-    "united-kingdom"
-   ],
-   "flavour_family": null,
-   "photo": "off-5000237129906",
    "photo_host": "openfoodfacts"
   },
   {
@@ -2406,18 +2067,6 @@
    "photo_host": "openfoodfacts"
   },
   {
-   "id": "off-5000237138540",
-   "name": "McCoy's Thai Sweet Chicken Flavour Potato Crisps",
-   "url": "/chips/mccoys/thai-sweet-chicken-flavour-potato-crisps/",
-   "brand_slug": "mccoys",
-   "countries": [
-    "united-kingdom"
-   ],
-   "flavour_family": null,
-   "photo": "off-5000237138540",
-   "photo_host": "openfoodfacts"
-  },
-  {
    "id": "off-5000237138564",
    "name": "MCCOY's Salted Flavour Potato Crisps",
    "url": "/chips/mccoys/salted-flavour-potato-crisps/",
@@ -2427,18 +2076,6 @@
    ],
    "flavour_family": null,
    "photo": "off-5000237138564",
-   "photo_host": "openfoodfacts"
-  },
-  {
-   "id": "off-5000237138601",
-   "name": "McCoy's Cheddar Onion Flavour Potato Crisps",
-   "url": "/chips/mccoys/cheddar-and-onion-flavour-potato-crisps-138601/",
-   "brand_slug": "mccoys",
-   "countries": [
-    "united-kingdom"
-   ],
-   "flavour_family": null,
-   "photo": "off-5000237138601",
    "photo_host": "openfoodfacts"
   },
   {
@@ -2480,7 +2117,7 @@
   },
   {
    "id": "off-5000237139394",
-   "name": "Popchips sour cream onion flavour potato snacks",
+   "name": "popchips sour cream onion flavour potato snacks",
    "url": "/chips/popchips/sour-cream-and-onion-flavour-potato-snacks/",
    "brand_slug": "popchips",
    "countries": [
@@ -2517,7 +2154,7 @@
   },
   {
    "id": "off-5000328013602",
-   "name": "Walkers cheese and onion",
+   "name": "walkers cheese and onion",
    "url": "/chips/walkers/walkers-cheese-and-onion/",
    "brand_slug": "walkers",
    "countries": [
@@ -2525,18 +2162,6 @@
    ],
    "flavour_family": "cheese-and-onion",
    "photo": "off-5000328013602",
-   "photo_host": "openfoodfacts"
-  },
-  {
-   "id": "off-5000328013626",
-   "name": "Walkers Seriously Salt and Vinegar crisps",
-   "url": "/chips/walkers/seriously-salt-and-vinegar-crisps-013626/",
-   "brand_slug": "walkers",
-   "countries": [
-    "united-kingdom"
-   ],
-   "flavour_family": "salt-and-vinegar",
-   "photo": "off-5000328013626",
    "photo_host": "openfoodfacts"
   },
   {
@@ -2721,18 +2346,6 @@
    "photo_host": "openfoodfacts"
   },
   {
-   "id": "off-5000328036526",
-   "name": "Walkers Cheese Onion Flavour Potato Crisps",
-   "url": "/chips/walkers/cheese-and-onion-flavour-potato-crisps/",
-   "brand_slug": "walkers",
-   "countries": [
-    "united-kingdom"
-   ],
-   "flavour_family": "cheese-and-onion",
-   "photo": "off-5000328036526",
-   "photo_host": "openfoodfacts"
-  },
-  {
    "id": "off-5000328037837",
    "name": "Walkers K e WALKERS Masala Chicken FLAVOUR POTATO CRISPS",
    "url": "/chips/walkers/k-e-walkers-masala-chicken-flavour-potato-crisps/",
@@ -2830,18 +2443,6 @@
    "photo_host": "openfoodfacts"
   },
   {
-   "id": "off-5000328192871",
-   "name": "Walkers Sensations Thai Sweet Chilli Crisps",
-   "url": "/chips/walkers/sensations-thai-sweet-chilli-crisps/",
-   "brand_slug": "walkers",
-   "countries": [
-    "united-kingdom"
-   ],
-   "flavour_family": null,
-   "photo": "off-5000328192871",
-   "photo_host": "openfoodfacts"
-  },
-  {
    "id": "off-5000328197364",
    "name": "Walkers Max double crunch",
    "url": "/chips/walkers/max-double-crunch/",
@@ -2878,41 +2479,63 @@
    "photo_host": "openfoodfacts"
   },
   {
-   "id": "off-5000328270630",
-   "name": "Walkers Seriously Salt and Vinegar Crisps",
-   "url": "/chips/walkers/seriously-salt-and-vinegar-crisps/",
+   "id": "off-5000328204048",
+   "name": "Walkers Sensations 5pk",
+   "url": "/chips/walkers/walkers-sensations-5pk/",
    "brand_slug": "walkers",
    "countries": [
-    "italy",
     "united-kingdom"
    ],
-   "flavour_family": "salt-and-vinegar",
-   "photo": "off-5000328270630",
+   "flavour_family": null,
+   "photo": "off-5000328204048",
    "photo_host": "openfoodfacts"
   },
   {
-   "id": "off-5000328270715",
-   "name": "Walkers Cheese Onion Potato Crisps",
-   "url": "/chips/walkers/cheese-and-onion-potato-crisps/",
+   "id": "off-5000328207018",
+   "name": "Walkers Sensations thai sweet chilli",
+   "url": "/chips/walkers/sensations-thai-sweet-chilli/",
    "brand_slug": "walkers",
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "cheese-and-onion",
-   "photo": "off-5000328270715",
+   "flavour_family": null,
+   "photo": "off-5000328207018",
    "photo_host": "openfoodfacts"
   },
   {
-   "id": "off-5000328270890",
-   "name": "Walkers Supreme prawn cocktail",
-   "url": "/chips/walkers/supreme-prawn-cocktail-270890/",
+   "id": "off-5000328270548",
+   "name": "Walkers Ready Salted Grab Bag Crisps",
+   "url": "/chips/walkers/ready-salted-grab-bag-crisps/",
    "brand_slug": "walkers",
    "countries": [
-    "ireland",
     "united-kingdom"
    ],
-   "flavour_family": "prawn-cocktail",
-   "photo": "off-5000328270890",
+   "flavour_family": null,
+   "photo": "off-5000328270548",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5000328271095",
+   "name": "Walkers Sizzling smokey bacon",
+   "url": "/chips/walkers/sizzling-smokey-bacon/",
+   "brand_slug": "walkers",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5000328271095",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5000328328645",
+   "name": "Walkers Wotsits Crunchy",
+   "url": "/chips/walkers/wotsits-crunchy/",
+   "brand_slug": "walkers",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5000328328645",
    "photo_host": "openfoodfacts"
   },
   {
@@ -2925,6 +2548,30 @@
    ],
    "flavour_family": "flamin-hot",
    "photo": "off-5000328328812",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5000328329789",
+   "name": "Walkers Wotsits GIANTS Baked",
+   "url": "/chips/walkers/wotsits-giants-baked/",
+   "brand_slug": "walkers",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5000328329789",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5000328334196",
+   "name": "Smiths Frazzles",
+   "url": "/chips/smiths/frazzles/",
+   "brand_slug": "smiths",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5000328334196",
    "photo_host": "openfoodfacts"
   },
   {
@@ -2941,8 +2588,20 @@
    "photo_host": "openfoodfacts"
   },
   {
+   "id": "off-5000328376165",
+   "name": "Walkers classic pack 6pk",
+   "url": "/chips/walkers/walkers-classic-pack-6pk/",
+   "brand_slug": "walkers",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5000328376165",
+   "photo_host": "openfoodfacts"
+  },
+  {
    "id": "off-5000328376240",
-   "name": "Walkers Prawn cocktail",
+   "name": "Walkers Prawn cocktail walkers",
    "url": "/chips/walkers/prawn-cocktail-walkers/",
    "brand_slug": "walkers",
    "countries": [
@@ -2950,6 +2609,18 @@
    ],
    "flavour_family": "prawn-cocktail",
    "photo": "off-5000328376240",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5000328376677",
+   "name": "Walkers Ready Salted Crisps 6pk",
+   "url": "/chips/walkers/walkers-ready-salted-crisps-6pk/",
+   "brand_slug": "walkers",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5000328376677",
    "photo_host": "openfoodfacts"
   },
   {
@@ -2965,53 +2636,39 @@
    "photo_host": "openfoodfacts"
   },
   {
-   "id": "off-5000328461755",
-   "name": "Walkers Salt Vinegar Crisps",
-   "url": "/chips/walkers/salt-and-vinegar-crisps/",
+   "id": "off-5000328530055",
+   "name": "Walkers Wotsits",
+   "url": "/chips/walkers/walkers-wotsits/",
    "brand_slug": "walkers",
    "countries": [
-    "ireland",
     "united-kingdom"
    ],
-   "flavour_family": "salt-and-vinegar",
-   "photo": "off-5000328461755",
+   "flavour_family": null,
+   "photo": "off-5000328530055",
    "photo_host": "openfoodfacts"
   },
   {
-   "id": "off-5000328475905",
-   "name": "Walkers Squares Salt Vinegar",
-   "url": "/chips/walkers/squares-salt-and-vinegar-475905/",
+   "id": "off-5000328533018",
+   "name": "Walkers Max deep ridged crisps",
+   "url": "/chips/walkers/max-deep-ridged-crisps/",
    "brand_slug": "walkers",
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "salt-and-vinegar",
-   "photo": "off-5000328475905",
+   "flavour_family": null,
+   "photo": "off-5000328533018",
    "photo_host": "openfoodfacts"
   },
   {
-   "id": "off-5000328529233",
-   "name": "Walkers Cheese And Onion Crisps",
-   "url": "/chips/walkers/cheese-and-onion-crisps/",
-   "brand_slug": "walkers",
-   "countries": [
-    "france",
-    "united-kingdom"
-   ],
-   "flavour_family": "cheese-and-onion",
-   "photo": "off-5000328529233",
-   "photo_host": "openfoodfacts"
-  },
-  {
-   "id": "off-5000328698823",
-   "name": "Walkers Cheese Onion Crisps",
-   "url": "/chips/walkers/cheese-and-onion-crisps-698823/",
+   "id": "off-5000328613956",
+   "name": "Walkers Salt Shake Potato Crisps",
+   "url": "/chips/walkers/salt-and-shake-potato-crisps/",
    "brand_slug": "walkers",
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "cheese-and-onion",
-   "photo": "off-5000328698823",
+   "flavour_family": null,
+   "photo": "off-5000328613956",
    "photo_host": "openfoodfacts"
   },
   {
@@ -3039,6 +2696,198 @@
    "photo_host": "openfoodfacts"
   },
   {
+   "id": "off-5000328988627",
+   "name": "Walkers Sensations Caribbean Jerk Chicken",
+   "url": "/chips/walkers/sensations-caribbean-jerk-chicken/",
+   "brand_slug": "walkers",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5000328988627",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5000328990231",
+   "name": "Walkers Thai sweet chilli flavour potato crisps",
+   "url": "/chips/walkers/thai-sweet-chilli-flavour-potato-crisps/",
+   "brand_slug": "walkers",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5000328990231",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5000328992082",
+   "name": "Walkers Cheese onion 12pk",
+   "url": "/chips/walkers/walkers-cheese-onion-12pk/",
+   "brand_slug": "walkers",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5000328992082",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5000358776508",
+   "name": "Tesco Finest Mature Cheddar Red Onion Flavour Hand Cooked Crisps",
+   "url": "/chips/tesco-finest/mature-cheddar-and-red-onion-flavour-hand-cooked/",
+   "brand_slug": "tesco-finest",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5000358776508",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5000358939484",
+   "name": "Tesco Sea Salt Cider Vinegar",
+   "url": "/chips/tesco/sea-salt-and-cider-vinegar/",
+   "brand_slug": "tesco",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5000358939484",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5010228012506",
+   "name": "McCain Quick Chips Crinkle",
+   "url": "/chips/mccain/quick-chips-crinkle/",
+   "brand_slug": "mccain",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5010228012506",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5010251433644",
+   "name": "Morrisons Ready Salted Crisps",
+   "url": "/chips/morrisons/ready-salted-crisps/",
+   "brand_slug": "morrisons",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5010251433644",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5010251597322",
+   "name": "Morrisons salt vinegar twirls morrisons",
+   "url": "/chips/morrisons/salt-vinegar-twirls-morrisons/",
+   "brand_slug": "morrisons",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5010251597322",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5010251772835",
+   "name": "Morrisons salted potato sticks",
+   "url": "/chips/morrisons/salted-potato-sticks/",
+   "brand_slug": "morrisons",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5010251772835",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5010525013145",
+   "name": "Morrisons Sweet chilli ridged crisps",
+   "url": "/chips/morrisons/sweet-chilli-ridged-crisps/",
+   "brand_slug": "morrisons",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5010525013145",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5010525167640",
+   "name": "Morrisons Hand cooked cheddar and onion crisps",
+   "url": "/chips/morrisons/hand-cooked-cheddar-and-onion-crisps/",
+   "brand_slug": "morrisons",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5010525167640",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5010525167664",
+   "name": "Morrisons Skin On Steak, Ale Caramelised Onion Ridged Cridpd",
+   "url": "/chips/morrisons/skin-on-steak-ale-and-caramelised-onion-ridged-c/",
+   "brand_slug": "morrisons",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5010525167664",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5010525167671",
+   "name": "Morrisons The Best Sea Salted Crisps",
+   "url": "/chips/morrisons/the-best-sea-salted-crisps/",
+   "brand_slug": "morrisons",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5010525167671",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5010525317182",
+   "name": "Morrisons Zesty Pesto Flavour Ridge Cut Crisps",
+   "url": "/chips/morrisons/zesty-pesto-flavour-ridge-cut-crisps/",
+   "brand_slug": "morrisons",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5010525317182",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5010525353418",
+   "name": "Morrisons Sweet Chilli Crisps - The Best",
+   "url": "/chips/morrisons/sweet-chilli-crisps-the-best/",
+   "brand_slug": "morrisons",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5010525353418",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5016451062110",
+   "name": "Seabrook SEA SALTED POTATO CRISPS",
+   "url": "/chips/seabrook/sea-salted-potato-crisps/",
+   "brand_slug": "seabrook",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5016451062110",
+   "photo_host": "openfoodfacts"
+  },
+  {
    "id": "off-5016451062134",
    "name": "Seabrook Sea Salt and vinegar",
    "url": "/chips/seabrook/sea-salt-and-vinegar/",
@@ -3051,15 +2900,15 @@
    "photo_host": "openfoodfacts"
   },
   {
-   "id": "off-5016451062578",
-   "name": "Seabrook Prawn Cocktail Crisps",
-   "url": "/chips/seabrook/prawn-cocktail-crisps-062578/",
+   "id": "off-5016451413035",
+   "name": "Seabrook Loaded Spicy Mexican Taco Flavour",
+   "url": "/chips/seabrook/loaded-spicy-mexican-taco-flavour/",
    "brand_slug": "seabrook",
    "countries": [
     "united-kingdom"
    ],
-   "flavour_family": "prawn-cocktail",
-   "photo": "off-5016451062578",
+   "flavour_family": null,
+   "photo": "off-5016451413035",
    "photo_host": "openfoodfacts"
   },
   {
@@ -3099,6 +2948,30 @@
    "photo_host": "openfoodfacts"
   },
   {
+   "id": "off-5017764003142",
+   "name": "Kettle Lightly Salted Potato chips",
+   "url": "/chips/kettle/lightly-salted-potato-chips/",
+   "brand_slug": "kettle",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5017764003142",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5017764004750",
+   "name": "Kettle Mature Cheddar Red Onion Potato Chips",
+   "url": "/chips/kettle/mature-cheddar-and-red-onion-potato-chips/",
+   "brand_slug": "kettle",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5017764004750",
+   "photo_host": "openfoodfacts"
+  },
+  {
    "id": "off-5017764112059",
    "name": "Kettle Chips Honey Barbecue",
    "url": "/chips/kettle/chips-honey-barbecue/",
@@ -3114,6 +2987,162 @@
    "photo_host": "openfoodfacts"
   },
   {
+   "id": "off-5017764112677",
+   "name": "Kettle chips Sweet chili sour cream",
+   "url": "/chips/kettle-chips/sweet-chili-and-sour-cream/",
+   "brand_slug": "kettle-chips",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5017764112677",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5017764114480",
+   "name": "Kettle Chips Sweet Chilli Sour Cream",
+   "url": "/chips/kettle-chips/kettle-chips-sweet-chilli-and-sour-cream/",
+   "brand_slug": "kettle-chips",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5017764114480",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5017764125691",
+   "name": "Kettle Sea Salt And Balsamic Vinegar",
+   "url": "/chips/kettle/sea-salt-and-balsamic-vinegar/",
+   "brand_slug": "kettle",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5017764125691",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5017764130565",
+   "name": "Kettle Sheese and red onion",
+   "url": "/chips/kettle/sheese-and-red-onion/",
+   "brand_slug": "kettle",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5017764130565",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5017764901219",
+   "name": "Kettle Chips Salt and Balsamic Vinegar of Moderna",
+   "url": "/chips/kettle-chips/kettle-chips-salt-and-balsamic-vinegar-of-modern/",
+   "brand_slug": "kettle-chips",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5017764901219",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5026489478678",
+   "name": "Cofresh CHILLI LEMON GRILLS FLAVOURED POTATO SNACK",
+   "url": "/chips/cofresh/chilli-and-lemon-grills-flavoured-potato-snack/",
+   "brand_slug": "cofresh",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5026489478678",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5026489479668",
+   "name": "Cofresh Hot chilli flavour potato hoops",
+   "url": "/chips/cofresh/hot-chilli-flavour-potato-hoops/",
+   "brand_slug": "cofresh",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5026489479668",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5026489480527",
+   "name": "cofresh Jalapeno Grills",
+   "url": "/chips/cofresh/jalapeno-grills/",
+   "brand_slug": "cofresh",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5026489480527",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5034709004842",
+   "name": "Burts Devon Roast Beef Crisps",
+   "url": "/chips/burts/devon-roast-beef-crisps/",
+   "brand_slug": "burts",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5034709004842",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5034709005726",
+   "name": "Burts British handcooked potato chips",
+   "url": "/chips/burts/british-handcooked-potato-chips/",
+   "brand_slug": "burts",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5034709005726",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5035336000764",
+   "name": "REAL HAM AND MUSTARD FLAVOUR HAND COOKED POTATO CRISPS",
+   "url": "/chips/real/ham-and-mustard-flavour-hand-cooked-potato-crisp/",
+   "brand_slug": "real",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5035336000764",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5035336004021",
+   "name": "Real Hand cooked sweet chili Crisps",
+   "url": "/chips/real/real-hand-cooked-sweet-chili-crisps/",
+   "brand_slug": "real",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5035336004021",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5039378004063",
+   "name": "Mackies Potato crisps curry",
+   "url": "/chips/mackies/potato-crisps-curry/",
+   "brand_slug": "mackies",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5039378004063",
+   "photo_host": "openfoodfacts"
+  },
+  {
    "id": "off-5039378004384",
    "name": "Mackie's Sea Salt Vinegar Crisps",
    "url": "/chips/mackies/sea-salt-and-vinegar-crisps/",
@@ -3123,6 +3152,18 @@
    ],
    "flavour_family": "salt-and-vinegar",
    "photo": "off-5039378004384",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5039378004834",
+   "name": "Taylors Potato Crisps - Pickled Onion Flavour",
+   "url": "/chips/taylors/taylors-potato-crisps-pickled-onion-flavour/",
+   "brand_slug": "taylors",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5039378004834",
    "photo_host": "openfoodfacts"
   },
   {
@@ -3138,6 +3179,18 @@
    "photo_host": "openfoodfacts"
   },
   {
+   "id": "off-5039378005077",
+   "name": "taylors thai sweet chilli",
+   "url": "/chips/taylors/taylors-thai-sweet-chilli/",
+   "brand_slug": "taylors",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5039378005077",
+   "photo_host": "openfoodfacts"
+  },
+  {
    "id": "off-5051008181975",
    "name": "TESCO Salt Vinegar Twirls",
    "url": "/chips/tesco/salt-and-vinegar-twirls/",
@@ -3148,6 +3201,54 @@
    ],
    "flavour_family": "salt-and-vinegar",
    "photo": "off-5051008181975",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5051413888131",
+   "name": "Asda Crisps",
+   "url": "/chips/asda/crisps/",
+   "brand_slug": "asda",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5051413888131",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5052320543052",
+   "name": "Tesco Six Meaty Variety Pack￼",
+   "url": "/chips/tesco/six-meaty-variety-pack/",
+   "brand_slug": "tesco",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5052320543052",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5052449638066",
+   "name": "Asda Ready Salted",
+   "url": "/chips/asda/ready-salted/",
+   "brand_slug": "asda",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5052449638066",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5053947703836",
+   "name": "TESCO SWEET POTATO CHIPS",
+   "url": "/chips/tesco/sweet-potato-chips/",
+   "brand_slug": "tesco",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5053947703836",
    "photo_host": "openfoodfacts"
   },
   {
@@ -3182,6 +3283,66 @@
    "photo_host": "openfoodfacts"
   },
   {
+   "id": "off-5054070853900",
+   "name": "Asda Ready salted potato sticks",
+   "url": "/chips/asda/ready-salted-potato-sticks/",
+   "brand_slug": "asda",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5054070853900",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5057008234574",
+   "name": "Tesco finest Sea Salt And Black Pepper Crisps",
+   "url": "/chips/tesco-finest/finest-sea-salt-and-black-pepper-crisps/",
+   "brand_slug": "tesco-finest",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5057008234574",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5057172199945",
+   "name": "Asda Sweet chilli hand cooked crisps",
+   "url": "/chips/asda/sweet-chilli-hand-cooked-crisps/",
+   "brand_slug": "asda",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5057172199945",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5057545929629",
+   "name": "Tesco Finest Prawn Marie Rose Hand Cooked Crisps",
+   "url": "/chips/tesco-finest/prawn-marie-rose-hand-cooked-crisps/",
+   "brand_slug": "tesco-finest",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5057545929629",
+   "photo_host": "openfoodfacts"
+  },
+  {
+   "id": "off-5057753225452",
+   "name": "Tesco Crinkle cut hand cooked crisps",
+   "url": "/chips/tesco/crinkle-cut-hand-cooked-crisps/",
+   "brand_slug": "tesco",
+   "countries": [
+    "united-kingdom"
+   ],
+   "flavour_family": null,
+   "photo": "off-5057753225452",
+   "photo_host": "openfoodfacts"
+  },
+  {
    "id": "off-5060042642052",
    "name": "Tyrrell’s Hand Cooked English Crisps smoked paprika imp",
    "url": "/chips/tyrrells/hand-cooked-english-crisps-smoked-paprika-imp/",
@@ -3211,19 +3372,6 @@
    "photo_host": "openfoodfacts"
   },
   {
-   "id": "off-5060292308500",
-   "name": "Popchips Sea Salt Vinegar Potato Chips",
-   "url": "/chips/popchips/sea-salt-and-vinegar-potato-chips/",
-   "brand_slug": "popchips",
-   "countries": [
-    "france",
-    "united-kingdom"
-   ],
-   "flavour_family": "salt-and-vinegar",
-   "photo": "off-5060292308500",
-   "photo_host": "openfoodfacts"
-  },
-  {
    "id": "off-5061009831298",
    "name": "Swaha Salt and vinegar crinkle cut potato crisps",
    "url": "/chips/swaha/salt-and-vinegar-crinkle-cut-potato-crisps/",
@@ -3233,79 +3381,6 @@
    ],
    "flavour_family": "salt-and-vinegar",
    "photo": "off-5061009831298",
-   "photo_host": "openfoodfacts"
-  },
-  {
-   "id": "off-51000005",
-   "name": "Walkers Cheese Onion crisps",
-   "url": "/chips/walkers/walkers-cheese-and-onion-crisps-000005/",
-   "brand_slug": "walkers",
-   "countries": [
-    "united-kingdom"
-   ],
-   "flavour_family": "cheese-and-onion",
-   "photo": "off-51000005",
-   "photo_host": "openfoodfacts"
-  },
-  {
-   "id": "off-51000009",
-   "name": "Walkers Salt and Vinegar Flavour Potato Crisps",
-   "url": "/chips/walkers/salt-and-vinegar-flavour-potato-crisps/",
-   "brand_slug": "walkers",
-   "countries": [
-    "united-kingdom"
-   ],
-   "flavour_family": "salt-and-vinegar",
-   "photo": "off-51000009",
-   "photo_host": "openfoodfacts"
-  },
-  {
-   "id": "off-51000012",
-   "name": "Walkers Supreme Prawn Cocktail",
-   "url": "/chips/walkers/walkers-supreme-prawn-cocktail/",
-   "brand_slug": "walkers",
-   "countries": [
-    "united-kingdom"
-   ],
-   "flavour_family": "prawn-cocktail",
-   "photo": "off-51000012",
-   "photo_host": "openfoodfacts"
-  },
-  {
-   "id": "off-51000638",
-   "name": "Walkers french fries Cheese Onion",
-   "url": "/chips/walkers/french-fries-cheese-and-onion-000638/",
-   "brand_slug": "walkers",
-   "countries": [
-    "united-kingdom"
-   ],
-   "flavour_family": "cheese-and-onion",
-   "photo": "off-51000638",
-   "photo_host": "openfoodfacts"
-  },
-  {
-   "id": "off-51000646",
-   "name": "Walkers SQUARES Salt Vinegar",
-   "url": "/chips/walkers/squares-salt-and-vinegar-000646/",
-   "brand_slug": "walkers",
-   "countries": [
-    "guernsey",
-    "united-kingdom"
-   ],
-   "flavour_family": "salt-and-vinegar",
-   "photo": "off-51000646",
-   "photo_host": "openfoodfacts"
-  },
-  {
-   "id": "off-5414359911019",
-   "name": "Croky Paprika",
-   "url": "/chips/croky/paprika/",
-   "brand_slug": "croky",
-   "countries": [
-    "netherlands"
-   ],
-   "flavour_family": "paprika",
-   "photo": "off-5414359911019",
    "photo_host": "openfoodfacts"
   },
   {
@@ -3319,19 +3394,6 @@
    ],
    "flavour_family": "paprika",
    "photo": "off-5414359922015",
-   "photo_host": "openfoodfacts"
-  },
-  {
-   "id": "off-5414359931512",
-   "name": "Croky Paprika flavour",
-   "url": "/chips/croky/croky-paprika-flavour/",
-   "brand_slug": "croky",
-   "countries": [
-    "france",
-    "netherlands"
-   ],
-   "flavour_family": "paprika",
-   "photo": "off-5414359931512",
    "photo_host": "openfoodfacts"
   },
   {
@@ -3447,45 +3509,6 @@
    "photo_host": "openfoodfacts"
   },
   {
-   "id": "off-8710398307583",
-   "name": "Lay's Paprika Chips",
-   "url": "/chips/lays/paprika-chips/",
-   "brand_slug": "lays",
-   "countries": [
-    "netherlands"
-   ],
-   "flavour_family": "paprika",
-   "photo": "off-8710398307583",
-   "photo_host": "openfoodfacts"
-  },
-  {
-   "id": "off-8710398500434",
-   "name": "Lay's Lays paprika",
-   "url": "/chips/lays/lays-paprika-500434/",
-   "brand_slug": "lays",
-   "countries": [
-    "belgium",
-    "netherlands"
-   ],
-   "flavour_family": "paprika",
-   "photo": "off-8710398500434",
-   "photo_host": "openfoodfacts"
-  },
-  {
-   "id": "off-8710398507006",
-   "name": "Lay's Paprika Flavour",
-   "url": "/chips/lays/paprika-flavour-507006/",
-   "brand_slug": "lays",
-   "countries": [
-    "belgium",
-    "france",
-    "netherlands"
-   ],
-   "flavour_family": "paprika",
-   "photo": "off-8710398507006",
-   "photo_host": "openfoodfacts"
-  },
-  {
    "id": "off-8710398524195",
    "name": "Lay's MAX PAPRIKA FLAVOUR",
    "url": "/chips/lays/max-paprika-flavour/",
@@ -3495,31 +3518,6 @@
    ],
    "flavour_family": "paprika",
    "photo": "off-8710398524195",
-   "photo_host": "openfoodfacts"
-  },
-  {
-   "id": "off-8710398525918",
-   "name": "Lay's Paprika chips",
-   "url": "/chips/lays/paprika-chips-525918/",
-   "brand_slug": "lays",
-   "countries": [
-    "belgium",
-    "netherlands"
-   ],
-   "flavour_family": "paprika",
-   "photo": "off-8710398525918",
-   "photo_host": "openfoodfacts"
-  },
-  {
-   "id": "off-8710398528889",
-   "name": "Lay's Paprika Flavour",
-   "url": "/chips/lays/paprika-flavour-528889/",
-   "brand_slug": "lays",
-   "countries": [
-    "netherlands"
-   ],
-   "flavour_family": "paprika",
-   "photo": "off-8710398528889",
    "photo_host": "openfoodfacts"
   },
   {
@@ -3544,18 +3542,6 @@
    ],
    "flavour_family": "paprika",
    "photo": "off-8710871355124",
-   "photo_host": "openfoodfacts"
-  },
-  {
-   "id": "off-8718781203375",
-   "name": "Kettle Honey Barbecue",
-   "url": "/chips/kettle/honey-barbecue/",
-   "brand_slug": "kettle",
-   "countries": [
-    "netherlands"
-   ],
-   "flavour_family": "bbq",
-   "photo": "off-8718781203375",
    "photo_host": "openfoodfacts"
   },
   {
@@ -3592,18 +3578,6 @@
    ],
    "flavour_family": "paprika",
    "photo": "off-8718989031183",
-   "photo_host": "openfoodfacts"
-  },
-  {
-   "id": "off-8719587110720",
-   "name": "Albert Heijn Ribbel chips paprika",
-   "url": "/chips/albert-heijn/ribbel-chips-paprika/",
-   "brand_slug": "albert-heijn",
-   "countries": [
-    "netherlands"
-   ],
-   "flavour_family": "paprika",
-   "photo": "off-8719587110720",
    "photo_host": "openfoodfacts"
   },
   {
@@ -3680,6 +3654,11 @@
    "url": "/brands/aldi/"
   },
   {
+   "slug": "asda",
+   "name": "Asda",
+   "url": "/brands/asda/"
+  },
+  {
    "slug": "calbee",
    "name": "Calbee",
    "url": "/brands/calbee/"
@@ -3690,24 +3669,19 @@
    "url": "/brands/cape-cod/"
   },
   {
-   "slug": "cheetos",
-   "name": "Cheetos",
-   "url": "/brands/cheetos/"
-  },
-  {
    "slug": "clancys",
    "name": "Clancys",
    "url": "/brands/clancys/"
   },
   {
+   "slug": "cofresh",
+   "name": "Cofresh",
+   "url": "/brands/cofresh/"
+  },
+  {
    "slug": "coop",
    "name": "Coop",
    "url": "/brands/coop/"
-  },
-  {
-   "slug": "croky",
-   "name": "Croky",
-   "url": "/brands/croky/"
   },
   {
    "slug": "deluxe",
@@ -3725,11 +3699,6 @@
    "url": "/brands/great-value/"
   },
   {
-   "slug": "herrs",
-   "name": "Herrs",
-   "url": "/brands/herrs/"
-  },
-  {
    "slug": "hula-hoops",
    "name": "Hula Hoops",
    "url": "/brands/hula-hoops/"
@@ -3738,6 +3707,11 @@
    "slug": "kettle",
    "name": "Kettle",
    "url": "/brands/kettle/"
+  },
+  {
+   "slug": "kettle-chips",
+   "name": "Kettle Chips",
+   "url": "/brands/kettle-chips/"
   },
   {
    "slug": "kp-snacks",
@@ -3765,11 +3739,6 @@
    "url": "/brands/marks-and-spencer/"
   },
   {
-   "slug": "marks-and-spencers",
-   "name": "Marks Spencers",
-   "url": "/brands/marks-and-spencers/"
-  },
-  {
    "slug": "mccoys",
    "name": "Mccoys",
    "url": "/brands/mccoys/"
@@ -3780,9 +3749,9 @@
    "url": "/brands/miss-vickies/"
   },
   {
-   "slug": "popchips",
-   "name": "Popchips",
-   "url": "/brands/popchips/"
+   "slug": "morrisons",
+   "name": "Morrisons",
+   "url": "/brands/morrisons/"
   },
   {
    "slug": "pringles",
@@ -3820,9 +3789,19 @@
    "url": "/brands/specially-selected/"
   },
   {
+   "slug": "taylors",
+   "name": "Taylors",
+   "url": "/brands/taylors/"
+  },
+  {
    "slug": "tesco",
    "name": "Tesco",
    "url": "/brands/tesco/"
+  },
+  {
+   "slug": "tesco-finest",
+   "name": "Tesco Finest",
+   "url": "/brands/tesco-finest/"
   },
   {
    "slug": "trader-joes",

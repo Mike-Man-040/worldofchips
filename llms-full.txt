@@ -1528,6 +1528,12 @@ URL: https://worldofchips.com/brands/aldi/
 
 Records for Aldi. Sourced chip records. Check the pack; recipes change.
 
+### Asda Chip Records
+
+URL: https://worldofchips.com/brands/asda/
+
+Records for Asda. Sourced chip records. Check the pack; recipes change.
+
 ### Calbee Chip Records
 
 URL: https://worldofchips.com/brands/calbee/
@@ -1540,29 +1546,23 @@ URL: https://worldofchips.com/brands/cape-cod/
 
 Records for cape-cod. Sourced chip records. Check the pack; recipes change.
 
-### Cheetos Chip Records
-
-URL: https://worldofchips.com/brands/cheetos/
-
-Records for Cheetos. Sourced chip records. Check the pack; recipes change.
-
 ### clancys Chip Records
 
 URL: https://worldofchips.com/brands/clancys/
 
 Records for clancys. Sourced chip records. Check the pack; recipes change.
 
+### cofresh Chip Records
+
+URL: https://worldofchips.com/brands/cofresh/
+
+Records for cofresh. Sourced chip records. Check the pack; recipes change.
+
 ### Coop Chip Records
 
 URL: https://worldofchips.com/brands/coop/
 
 Records for Coop. Sourced chip records. Check the pack; recipes change.
-
-### croky Chip Records
-
-URL: https://worldofchips.com/brands/croky/
-
-Records for croky. Sourced chip records. Check the pack; recipes change.
 
 ### Deluxe Chip Records
 
@@ -1582,12 +1582,6 @@ URL: https://worldofchips.com/brands/great-value/
 
 Records for great-value. Sourced chip records. Check the pack; recipes change.
 
-### herrs Chip Records
-
-URL: https://worldofchips.com/brands/herrs/
-
-Records for herrs. Sourced chip records. Check the pack; recipes change.
-
 ### hula-hoops Chip Records
 
 URL: https://worldofchips.com/brands/hula-hoops/
@@ -1599,6 +1593,12 @@ Records for hula-hoops. Sourced chip records. Check the pack; recipes change.
 URL: https://worldofchips.com/brands/kettle/
 
 Records for kettle. Sourced chip records. Check the pack; recipes change.
+
+### kettle-chips Chip Records
+
+URL: https://worldofchips.com/brands/kettle-chips/
+
+Records for kettle-chips. Sourced chip records. Check the pack; recipes change.
 
 ### KP Snacks Chip Records
 
@@ -1630,12 +1630,6 @@ URL: https://worldofchips.com/brands/marks-and-spencer/
 
 Records for marks-and-spencer. Sourced chip records. Check the pack; recipes change.
 
-### Marks & Spencers Chip Records
-
-URL: https://worldofchips.com/brands/marks-and-spencers/
-
-Records for Marks & Spencers. Sourced chip records. Check the pack; recipes change.
-
 ### mccoys Chip Records
 
 URL: https://worldofchips.com/brands/mccoys/
@@ -1648,11 +1642,11 @@ URL: https://worldofchips.com/brands/miss-vickies/
 
 Records for miss-vickies. Sourced chip records. Check the pack; recipes change.
 
-### popchips Chip Records
+### Morrisons Chip Records
 
-URL: https://worldofchips.com/brands/popchips/
+URL: https://worldofchips.com/brands/morrisons/
 
-Records for popchips. Sourced chip records. Check the pack; recipes change.
+Records for Morrisons. Sourced chip records. Check the pack; recipes change.
 
 ### Pringles Chip Records
 
@@ -1696,11 +1690,23 @@ URL: https://worldofchips.com/brands/specially-selected/
 
 Records for Specially Selected. Sourced chip records. Check the pack; recipes change.
 
+### taylors Chip Records
+
+URL: https://worldofchips.com/brands/taylors/
+
+Records for taylors. Sourced chip records. Check the pack; recipes change.
+
 ### tesco Chip Records
 
 URL: https://worldofchips.com/brands/tesco/
 
 Records for tesco. Sourced chip records. Check the pack; recipes change.
+
+### tesco-finest Chip Records
+
+URL: https://worldofchips.com/brands/tesco-finest/
+
+Records for tesco-finest. Sourced chip records. Check the pack; recipes change.
 
 ### Trader Joe's Chip Records
 
@@ -1726,1803 +1732,1803 @@ URL: https://worldofchips.com/brands/walkers/
 
 Records for Walkers. Sourced chip records. Check the pack; recipes change.
 
-### Calbee Usushio Potato Chips
+### Calbee Potato Chips, lightly salted
 
 URL: https://worldofchips.com/chips/calbee/usushio/
 
-Calbee Potato Chips in lightly salted usushio flavour, from a Japanese barcode and a bag photographed in October 2026. The ingredient field is copied as exported, including a leading fragment.
+Calbee Potato Chips, lightly salted is a potato chip recorded as sold in Japan. Ingredients, pack size and sources are listed on this page.
 
-### Haitai Honey Butter Chip
+### Haitai Honey Butter Chips
 
 URL: https://worldofchips.com/chips/haitai/honey-butter-chip/
 
-Haitai Calbee's Honey Butter Chip, first sold in South Korea in August 2014. The ingredient line is from a Haitai barcode tagged United States in Open Food Facts.
+Haitai Honey Butter Chips is a potato chip recorded as sold in South Korea, United States. Ingredients, pack size and sources are listed on this page.
 
-### Lay's Cheese Onion Crisps, NL
+### Lay's Cheese Onion
 
 URL: https://worldofchips.com/chips/lays/cheese-onion/
 
-Lay's Cheese Onion cases were photographed in a Rotterdam Jumbo in 2022, and one Netherlands barcode in Open Food Facts is 335 g. The Dutch ingredient line is copied as stored.
+Lay's Cheese Onion is a potato chip recorded as sold in Netherlands. Ingredients, pack size and sources are listed on this page.
 
-### Lay's Classic Potato Chips
+### Lay's Classic
 
 URL: https://worldofchips.com/chips/lays/classic/
 
-Lay's Classic is the plain potato chip Frito-Lay sells under the Lay's name in the United States. Barcode, pack size and ingredients are from Open Food Facts.
-
-### Walkers Walkers Cheese & Onion Crisps
-
-URL: https://worldofchips.com/chips/walkers/walkers-cheese-and-onion-crisps/
-
-Walkers potato crisp in Open Food Facts record 0000200000282, tagged the United Kingdom. Ingredients are copied from that record.
+Lay's Classic is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Walkers Grilled Cheese Toastie Crisps
 
 URL: https://worldofchips.com/chips/walkers/grilled-cheese-toastie-crisps/
 
-Walkers potato crisp in Open Food Facts record 0000200004390, tagged the United Kingdom. Ingredients are copied from that record.
+Walkers Grilled Cheese Toastie Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Walkers Cheese Toastie with Heinz Beanz Flavour
 
 URL: https://worldofchips.com/chips/walkers/cheese-toastie-with-heinz-beanz-flavour-potato-c/
 
-Walkers potato crisp in Open Food Facts record 0000200008274, tagged the United Kingdom. Ingredients are copied from that record.
+Walkers Cheese Toastie with Heinz Beanz Flavour Potato Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Walkers Seriously Salt & Vinegar
 
 URL: https://worldofchips.com/chips/walkers/seriously-salt-and-vinegar/
 
-Walkers potato crisp in Open Food Facts record 0000200010279, tagged the United Kingdom. Ingredients are copied from that record.
+Walkers Seriously Salt & Vinegar is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Walkers Supreme Prawn Cocktail
 
 URL: https://worldofchips.com/chips/walkers/supreme-prawn-cocktail/
 
-Walkers potato crisp in Open Food Facts record 0000200010400, tagged the United Kingdom. Ingredients are copied from that record.
-
-### Walkers Ready Salted Crisps
-
-URL: https://worldofchips.com/chips/walkers/ready-salted-crisps-000100/
-
-Walkers potato crisp in Open Food Facts record 0005100000100, tagged the United Kingdom. Ingredients are copied from that record.
+Walkers Supreme Prawn Cocktail is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Marks & Spencers Sweet & Smoky BBQ
 
 URL: https://worldofchips.com/chips/marks-and-spencers/sweet-and-smoky-bbq/
 
-Marks & Spencers potato crisp in Open Food Facts record 00066549, tagged the United Kingdom. Ingredients are copied from that record.
+Marks & Spencers Sweet & Smoky BBQ is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Fairfields Farm Roast Rib of Beef Flavour Potato
 
 URL: https://worldofchips.com/chips/fairfields-farm/roast-rib-of-beef-flavour-potato-crisps/
 
-Fairfields Farm potato crisp in Open Food Facts record 0008226502339, tagged the United Kingdom. Ingredients are copied from that record.
+Fairfields Farm Roast Rib of Beef Flavour Potato Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Kroger Wavy Lightly Salted Potatoe Chips
 
 URL: https://worldofchips.com/chips/kroger/wavy-lightly-salted-potatoe-chips/
 
-Kroger potato crisp in Open Food Facts record 0011110088840, tagged the United States. Ingredients are copied from that record.
+Kroger Wavy Lightly Salted Potatoe Chips is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Tim's Potato Chips Jalapeño
 
 URL: https://worldofchips.com/chips/tims/potato-chips-jalape-o/
 
-Tim's potato crisp in Open Food Facts record 0011594022026, tagged the United States. Ingredients are copied from that record.
+Tim's Potato Chips Jalapeño is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Cape Cod Kettle Cooked Waffle Cut Potato Chips
 
 URL: https://worldofchips.com/chips/cape-cod/kettle-cooked-waffle-cut-potato-chips/
 
-Cape Cod potato crisp in Open Food Facts record 0020685000256, tagged the United States. Ingredients are copied from that record.
+Cape Cod Kettle Cooked Waffle Cut Potato Chips is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### CAPE COD Kettle Cooked Potato Chips
 
 URL: https://worldofchips.com/chips/cape-cod/kettle-cooked-potato-chips/
 
-CAPE COD potato crisp in Open Food Facts record 0020685000744, tagged the United States. Ingredients are copied from that record.
+CAPE COD Kettle Cooked Potato Chips is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Cape Cod Original Potato Chips
 
 URL: https://worldofchips.com/chips/cape-cod/original-potato-chips/
 
-Cape Cod potato crisp in Open Food Facts record 0020685001659, tagged the United States. Ingredients are copied from that record.
-
-### Potato crisp 0020685003165
-
-URL: https://worldofchips.com/chips/cape-cod/kettle-cooked-potato-chips-sea-salt-and-vinegar-003165/
-
-Cape Cod potato crisp in Open Food Facts record 0020685003165, tagged Bolivia, the United States. Ingredients are copied from that record.
+Cape Cod Original Potato Chips is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### CAPE COD Original made with Sea Salt
 
 URL: https://worldofchips.com/chips/cape-cod/original-made-with-sea-salt/
 
-CAPE COD potato crisp in Open Food Facts record 0020685084713, tagged the United States. Ingredients are copied from that record.
-
-### Ruffles CHEDDAR & SOUR CREAM FLAVORED 2912
-
-URL: https://worldofchips.com/chips/ruffles/cheddar-and-sour-cream-flavored-002912/
-
-Ruffles potato crisp in Open Food Facts record 0028400002912, tagged the United States. Ingredients are copied from that record.
+CAPE COD Original made with Sea Salt is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Miss Vickie's Sea Salt
 
 URL: https://worldofchips.com/chips/miss-vickies/sea-salt/
 
-Miss Vickie's potato crisp in Open Food Facts record 0028400009973, tagged the United States. Ingredients are copied from that record.
+Miss Vickie's Sea Salt is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Lay's Potato Chips Barbecue
 
 URL: https://worldofchips.com/chips/lays/potato-chips-barbecue/
 
-Lay's potato crisp in Open Food Facts record 0028400012065, tagged the United States. Ingredients are copied from that record.
+Lay's Potato Chips Barbecue is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
-### Ruffles ruffles
+### Ruffles
 
 URL: https://worldofchips.com/chips/ruffles/ruffles/
 
-Ruffles potato crisp in Open Food Facts record 0028400012089, tagged the United States. Ingredients are copied from that record.
-
-### Ruffles Original Potato Chips
-
-URL: https://worldofchips.com/chips/ruffles/original-potato-chips/
-
-Ruffles potato crisp in Open Food Facts record 0028400019934, tagged the United States. Ingredients are copied from that record.
+Ruffles is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Lay's Wavy Original
 
 URL: https://worldofchips.com/chips/lays/wavy-original/
 
-Lay's potato crisp in Open Food Facts record 0028400043809, tagged the United States. Ingredients are copied from that record.
+Lay's Wavy Original is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Lay's Lays cheddar imp
 
 URL: https://worldofchips.com/chips/lays/lays-cheddar-imp/
 
-Lay's potato crisp in Open Food Facts record 0028400055116, tagged the United States. Ingredients are copied from that record.
+Lay's Lays cheddar imp is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Lay's Baked Original
 
 URL: https://worldofchips.com/chips/lays/baked-original/
 
-Lay's potato crisp in Open Food Facts record 0028400071888, tagged the United States. Ingredients are copied from that record.
+Lay's Baked Original is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Frito Lay Maui style potato chips
 
 URL: https://worldofchips.com/chips/frito-lay/maui-style-potato-chips/
 
-Frito Lay potato crisp in Open Food Facts record 0028400076913, tagged the United States. Ingredients are copied from that record.
-
-### Ruffles Cheddar & Sour Cream
-
-URL: https://worldofchips.com/chips/ruffles/cheddar-and-sour-cream-090179/
-
-Ruffles potato crisp in Open Food Facts record 0028400090179, tagged the United States. Ingredients are copied from that record.
-
-### Lay's Classic Potato Chips 0858
-
-URL: https://worldofchips.com/chips/lays/classic-potato-chips-090858/
-
-Lay's potato crisp in Open Food Facts record 0028400090858, tagged the United States. Ingredients are copied from that record.
-
-### Lay's Sour Cream & Onion Flavored Potato Chips 0
-
-URL: https://worldofchips.com/chips/lays/sour-cream-and-onion-flavored-potato-chips-090889/
-
-Lay's potato crisp in Open Food Facts record 0028400090889, tagged the United States. Ingredients are copied from that record.
+Frito Lay Maui style potato chips is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Ruffles Sour cream onion flavored potato chips
 
 URL: https://worldofchips.com/chips/ruffles/sour-cream-onion-flavored-potato-chips/
 
-Ruffles potato crisp in Open Food Facts record 0028400159630, tagged the United States. Ingredients are copied from that record.
+Ruffles Sour cream onion flavored potato chips is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
-### Lay's Lay's Classic Potato Chips 10 Ounce Plasti
+### Lay's Classic Potato Chips 10 Ounce Plastic Bag
 
 URL: https://worldofchips.com/chips/lays/lays-classic-potato-chips-10-ounce-plastic-bag/
 
-Lay's potato crisp in Open Food Facts record 0028400160148, tagged the United States. Ingredients are copied from that record.
-
-### Lay's Classic
-
-URL: https://worldofchips.com/chips/lays/classic-199148/
-
-Lay's potato crisp in Open Food Facts record 0028400199148, tagged the United States. Ingredients are copied from that record.
-
-### Lay's Classic Lightly Salted Potato Chips
-
-URL: https://worldofchips.com/chips/lays/classic-lightly-salted-potato-chips/
-
-Lay's potato crisp in Open Food Facts record 0028400200592, tagged the United States. Ingredients are copied from that record.
-
-### Lay's Flamin' Hot
-
-URL: https://worldofchips.com/chips/lays/flamin-hot-201315/
-
-Lay's potato crisp in Open Food Facts record 0028400201315, tagged the United States. Ingredients are copied from that record.
+Lay's Classic Potato Chips 10 Ounce Plastic Bag is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Lay's Kettle Cooked Sea Salt & Vinegar Flavored
 
 URL: https://worldofchips.com/chips/lays/kettle-cooked-sea-salt-and-vinegar-flavored/
 
-Lay's potato crisp in Open Food Facts record 0028400243247, tagged the United States. Ingredients are copied from that record.
+Lay's Kettle Cooked Sea Salt & Vinegar Flavored is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Lay's Kettle cooked original
 
 URL: https://worldofchips.com/chips/lays/kettle-cooked-original/
 
-Lay's potato crisp in Open Food Facts record 0028400372985, tagged the United States. Ingredients are copied from that record.
+Lay's Kettle cooked original is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Lay's Chile Limon Chips
 
 URL: https://worldofchips.com/chips/lays/chile-limon-chips/
 
-Lay's potato crisp in Open Food Facts record 0028400376495, tagged the United States. Ingredients are copied from that record.
+Lay's Chile Limon Chips is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
-### Lay's Dill Pickle 7027
-
-URL: https://worldofchips.com/chips/lays/dill-pickle-377027/
-
-Lay's potato crisp in Open Food Facts record 0028400377027, tagged the United States. Ingredients are copied from that record.
-
-### Ruffles Ruffles Chips, Cheddar & Sour Cream
+### Ruffles Chips, Cheddar & Sour Cream
 
 URL: https://worldofchips.com/chips/ruffles/ruffles-chips-cheddar-and-sour-cream/
 
-Ruffles potato crisp in Open Food Facts record 0028400431439, tagged the United States. Ingredients are copied from that record.
+Ruffles Chips, Cheddar & Sour Cream is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Lay's Lays Potato Chips Lightly Salted Cheddar a
 
 URL: https://worldofchips.com/chips/lays/lays-potato-chips-lightly-salted-cheddar-and-sou/
 
-Lay's potato crisp in Open Food Facts record 0028400674775, tagged the United States. Ingredients are copied from that record.
+Lay's Lays Potato Chips Lightly Salted Cheddar and Sour Cream is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Ruffles Simply Ruffles Sea Salted
 
 URL: https://worldofchips.com/chips/ruffles/simply-ruffles-sea-salted/
 
-Ruffles potato crisp in Open Food Facts record 0028400679114, tagged the United States. Ingredients are copied from that record.
-
-### Simply Simply Ruffles Sea Salted
-
-URL: https://worldofchips.com/chips/simply/simply-ruffles-sea-salted/
-
-Simply potato crisp in Open Food Facts record 0028400679589, tagged the United States. Ingredients are copied from that record.
+Ruffles Simply Ruffles Sea Salted is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Miss Vickie's Spicy Dill Pickle Flavored Kettle
 
 URL: https://worldofchips.com/chips/miss-vickies/spicy-dill-pickle-flavored-kettle-cooked-potato/
 
-Miss Vickie's potato crisp in Open Food Facts record 0028400686723, tagged the United States. Ingredients are copied from that record.
+Miss Vickie's Spicy Dill Pickle Flavored Kettle Cooked Potato Chips is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
-### Sun Chips Sun Chips Fiber Spicy Jalapeño
+### Sun Chips Fiber Spicy Jalapeño
 
 URL: https://worldofchips.com/chips/sun-chips/sun-chips-fiber-spicy-jalape-o/
 
-Sun Chips potato crisp in Open Food Facts record 0028400689670, tagged the United States. Ingredients are copied from that record.
+Sun Chips Fiber Spicy Jalapeño is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Miss Vickie's Spicey Dill Pickle Kettle Chips
 
 URL: https://worldofchips.com/chips/miss-vickies/spicey-dill-pickle-kettle-chips/
 
-Miss Vickie's potato crisp in Open Food Facts record 0028400761772, tagged the United States. Ingredients are copied from that record.
+Miss Vickie's Spicey Dill Pickle Kettle Chips is a tortilla chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
-### Cheetos Cheetos Crunchy
+### Cheetos Crunchy
 
 URL: https://worldofchips.com/chips/cheetos/cheetos-crunchy/
 
-Cheetos potato crisp in Open Food Facts record 0028400768917, tagged the United States. Ingredients are copied from that record.
-
-### Ruffles CHEDDAR & SOUR CREAM
-
-URL: https://worldofchips.com/chips/ruffles/cheddar-and-sour-cream-769075/
-
-Ruffles potato crisp in Open Food Facts record 0028400769075, tagged the United States. Ingredients are copied from that record.
-
-### Cheetos Flamin' Hot Crunchy 9228
-
-URL: https://worldofchips.com/chips/cheetos/flamin-hot-crunchy-769228/
-
-Cheetos potato crisp in Open Food Facts record 0028400769228, tagged the United States. Ingredients are copied from that record.
+Cheetos Crunchy is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Lay's Original Potato Chips
 
 URL: https://worldofchips.com/chips/lays/original-potato-chips/
 
-Lay's potato crisp in Open Food Facts record 0028400770088, tagged the United States. Ingredients are copied from that record.
+Lay's Original Potato Chips is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Lay's Classic Lightly Salted
 
 URL: https://worldofchips.com/chips/lays/classic-lightly-salted/
 
-Lay's potato crisp in Open Food Facts record 0028400791809, tagged the United States. Ingredients are copied from that record.
+Lay's Classic Lightly Salted is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Lay's Baked Not Fried - Roasted Garlic & Herbs
 
 URL: https://worldofchips.com/chips/lays/baked-not-fried-roasted-garlic-and-herbs/
 
-Lay's potato crisp in Open Food Facts record 0028400796644, tagged the United States. Ingredients are copied from that record.
+Lay's Baked Not Fried - Roasted Garlic & Herbs is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Lay's Roasted Holiday Turkey potato chips
 
 URL: https://worldofchips.com/chips/lays/roasted-holiday-turkey-potato-chips/
 
-Lay's potato crisp in Open Food Facts record 0028400809832, tagged the United States. Ingredients are copied from that record.
+Lay's Roasted Holiday Turkey potato chips is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Sainsbury's BBQ bourbon beef flavour
 
 URL: https://worldofchips.com/chips/sainsburys/bbq-bourbon-beef-flavour/
 
-Sainsbury's potato crisp in Open Food Facts record 00355643, tagged the United Kingdom. Ingredients are copied from that record.
+Sainsbury's BBQ bourbon beef flavour is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Sainsbury's Taste the difference thai sweet chil
 
 URL: https://worldofchips.com/chips/sainsburys/taste-the-difference-thai-sweet-chilli-hand-cook/
 
-Sainsbury's potato crisp in Open Food Facts record 00355810, tagged the United Kingdom. Ingredients are copied from that record.
+Sainsbury's Taste the difference thai sweet chilli hand cooked crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Sainsbury's Sea Salt & Suffolk Cider Vinegar
 
 URL: https://worldofchips.com/chips/sainsburys/sea-salt-and-suffolk-cider-vinegar/
 
-Sainsbury's potato crisp in Open Food Facts record 00355827, tagged the United Kingdom. Ingredients are copied from that record.
+Sainsbury's Sea Salt & Suffolk Cider Vinegar is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Sainsbury's Lightly sea salted
 
 URL: https://worldofchips.com/chips/sainsburys/lightly-sea-salted/
 
-Sainsbury's potato crisp in Open Food Facts record 00355858, tagged the United Kingdom. Ingredients are copied from that record.
+Sainsbury's Lightly sea salted is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Jimmy John's Jimmy Chips BBQ Flavored Potato Chi
 
 URL: https://worldofchips.com/chips/jimmy-johns/jimmy-chips-bbq-flavored-potato-chips/
 
-Jimmy John's potato crisp in Open Food Facts record 0037578800800, tagged the United States. Ingredients are copied from that record.
-
-### Pringles Sour Cream & Onion 6748
-
-URL: https://worldofchips.com/chips/pringles/sour-cream-and-onion-846748/
-
-Pringles potato crisp in Open Food Facts record 0038000846748, tagged Bolivia, Colombia, costa rica and 11 more. Ingredients are copied from that record.
+Jimmy John's Jimmy Chips BBQ Flavored Potato Chips is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Sainsbury's BRITISH GROWN POTATOES CLASSIC VARIE
 
 URL: https://worldofchips.com/chips/sainsburys/british-grown-potatoes-classic-variety-assorted/
 
-Sainsbury's potato crisp in Open Food Facts record 00388290, tagged the United Kingdom. Ingredients are copied from that record.
-
-### Wise Golden Potato Honey BBQ 6672
-
-URL: https://worldofchips.com/chips/wise/golden-potato-honey-bbq-286672/
-
-Wise potato crisp in Open Food Facts record 0041262286672, tagged the United States. Ingredients are copied from that record.
+Sainsbury's BRITISH GROWN POTATOES CLASSIC VARIETY ASSORTED CR is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### WISE Cheez doodles
 
 URL: https://worldofchips.com/chips/wise/cheez-doodles/
 
-WISE potato crisp in Open Food Facts record 0041262288706, tagged the United States. Ingredients are copied from that record.
+WISE Cheez doodles is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Utz Potato Chips
 
 URL: https://worldofchips.com/chips/utz/potato-chips/
 
-Utz potato crisp in Open Food Facts record 0041780000118, tagged the United States. Ingredients are copied from that record.
+Utz Potato Chips is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
-### Utz Utz Ripples Sour Cream & Onion
+### Utz Ripples Sour Cream & Onion
 
 URL: https://worldofchips.com/chips/utz/utz-ripples-sour-cream-and-onion/
 
-Utz potato crisp in Open Food Facts record 0041780351012, tagged the United States. Ingredients are copied from that record.
+Utz Ripples Sour Cream & Onion is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### M&S Food Reduced Fat Ready Salted Crisps
 
 URL: https://worldofchips.com/chips/m-and-s-food/reduced-fat-ready-salted-crisps/
 
-M&S Food potato crisp in Open Food Facts record 00492676, tagged the United Kingdom. Ingredients are copied from that record.
+M&S Food Reduced Fat Ready Salted Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Marks & Spencers Salt and vinegar chips
 
 URL: https://worldofchips.com/chips/marks-and-spencers/salt-and-vinegar-chips/
 
-Marks & Spencers potato crisp in Open Food Facts record 00492720, tagged France, the United Kingdom. Ingredients are copied from that record.
+Marks & Spencers Salt and vinegar chips is a potato chip recorded as sold in France, United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Sainsbury's Sea salted ridge cut hand cooked cri
 
 URL: https://worldofchips.com/chips/sainsburys/sea-salted-ridge-cut-hand-cooked-crisps/
 
-Sainsbury's potato crisp in Open Food Facts record 00517638, tagged the United Kingdom. Ingredients are copied from that record.
+Sainsbury's Sea salted ridge cut hand cooked crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### M&S Food Hand Cooked sea salt & sherry vinegar c
 
 URL: https://worldofchips.com/chips/m-and-s-food/hand-cooked-sea-salt-and-sherry-vinegar-crisps/
 
-M&S Food potato crisp in Open Food Facts record 00558235, tagged the United Kingdom. Ingredients are copied from that record.
-
-### Lay's Potato Chips 0910
-
-URL: https://worldofchips.com/chips/lays/potato-chips-050910/
-
-Lay's potato crisp in Open Food Facts record 0060410050910, tagged Canada, the United States. Ingredients are copied from that record.
+M&S Food Hand Cooked sea salt & sherry vinegar crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Lay's Oven Baked Original Potato Chips
 
 URL: https://worldofchips.com/chips/lays/oven-baked-original-potato-chips/
 
-Lay's potato crisp in Open Food Facts record 0060410061039, tagged Canada, the United States. Ingredients are copied from that record.
-
-### Lay's Sour Cream & Onion
-
-URL: https://worldofchips.com/chips/lays/sour-cream-and-onion-079492/
-
-Lay's potato crisp in Open Food Facts record 0060410079492, tagged the United States. Ingredients are copied from that record.
+Lay's Oven Baked Original Potato Chips is a potato chip recorded as sold in Canada, United States. Ingredients, pack size and sources are listed on this page.
 
 ### Trader Joe's White Truffle Potato Chips
 
 URL: https://worldofchips.com/chips/trader-joes/white-truffle-potato-chips/
 
-Trader Joe's potato crisp in Open Food Facts record 00610162, tagged the United States. Ingredients are copied from that record.
+Trader Joe's White Truffle Potato Chips is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Trader Joe's Sea Salted Saddle Potato Crisps
 
 URL: https://worldofchips.com/chips/trader-joes/sea-salted-saddle-potato-crisps/
 
-Trader Joe's potato crisp in Open Food Facts record 00629102, tagged the United States. Ingredients are copied from that record.
+Trader Joe's Sea Salted Saddle Potato Crisps is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Old Dutch Dill Pickle Flavoured Potato Chips
 
 URL: https://worldofchips.com/chips/old-dutch/dill-pickle-flavoured-potato-chips/
 
-Old Dutch potato crisp in Open Food Facts record 0066343152158, tagged Canada, the United States. Ingredients are copied from that record.
+Old Dutch Dill Pickle Flavoured Potato Chips is a potato chip recorded as sold in Canada, United States. Ingredients, pack size and sources are listed on this page.
 
 ### Calbee Pizza Potato Chips Melty Cheese CALBEE
 
 URL: https://worldofchips.com/chips/calbee/pizza-potato-chips-melty-cheese-calbee/
 
-Calbee potato crisp in Open Food Facts record 0071146005884, tagged the United States. Ingredients are copied from that record.
+Calbee Pizza Potato Chips Melty Cheese CALBEE is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
-### Calbee Calbee jagarico hokkaido butter
+### Calbee jagarico hokkaido butter
 
 URL: https://worldofchips.com/chips/calbee/calbee-jagarico-hokkaido-butter/
 
-Calbee potato crisp in Open Food Facts record 0071146006140, tagged the United States. Ingredients are copied from that record.
+Calbee jagarico hokkaido butter is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Calbee Honey Butter Potato Chips
 
 URL: https://worldofchips.com/chips/calbee/honey-butter-potato-chips/
 
-Calbee potato crisp in Open Food Facts record 0071146007437, tagged the United States. Ingredients are copied from that record.
+Calbee Honey Butter Potato Chips is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Trader Joe's Carolina Gold Style BBQ Flavored Ri
 
 URL: https://worldofchips.com/chips/trader-joes/carolina-gold-style-bbq-flavored-ridge-cut-potat/
 
-Trader Joe's potato crisp in Open Food Facts record 00719469, tagged the United States. Ingredients are copied from that record.
+Trader Joe's Carolina Gold Style BBQ Flavored Ridge Cut Potato Chips is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Marks & Spencers Lightly Sea Salted Crisps
 
 URL: https://worldofchips.com/chips/marks-and-spencers/lightly-sea-salted-crisps/
 
-Marks & Spencers potato crisp in Open Food Facts record 00722803, tagged the United Kingdom. Ingredients are copied from that record.
+Marks & Spencers Lightly Sea Salted Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Herr's Potato Chips
 
 URL: https://worldofchips.com/chips/herrs/potato-chips/
 
-Herr's potato crisp in Open Food Facts record 0072600008861, tagged the United States. Ingredients are copied from that record.
-
-### Herr's Potato Chips 1562
-
-URL: https://worldofchips.com/chips/herrs/potato-chips-031562/
-
-Herr's potato crisp in Open Food Facts record 0072600031562, tagged the United States. Ingredients are copied from that record.
+Herr's Potato Chips is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Herr’s Mozzarella Sticks & Marinara
 
 URL: https://worldofchips.com/chips/herrs/mozzarella-sticks-and-marinara/
 
-Herr’s potato crisp in Open Food Facts record 0072600033771, tagged the United States. Ingredients are copied from that record.
+Herr’s Mozzarella Sticks & Marinara is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Marks & Spencer Salt & vinegar chiplets
 
 URL: https://worldofchips.com/chips/marks-and-spencer/salt-and-vinegar-chiplets/
 
-Marks & Spencer potato crisp in Open Food Facts record 00762724, tagged France, the United Kingdom. Ingredients are copied from that record.
+Marks & Spencer Salt & vinegar chiplets is a potato chip recorded as sold in France, United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Marks & Spencer Ready Salted Crisps
 
 URL: https://worldofchips.com/chips/marks-and-spencer/ready-salted-crisps/
 
-Marks & Spencer potato crisp in Open Food Facts record 00767736, tagged the United Kingdom. Ingredients are copied from that record.
+Marks & Spencer Ready Salted Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Marks & Spencers Reduced Fat Crinkle Cut Crisps
 
 URL: https://worldofchips.com/chips/marks-and-spencers/reduced-fat-crinkle-cut-crisps-ready-salted/
 
-Marks & Spencers potato crisp in Open Food Facts record 00767743, tagged the United Kingdom, the United States. Ingredients are copied from that record.
+Marks & Spencers Reduced Fat Crinkle Cut Crisps Ready Salted is a potato chip recorded as sold in United Kingdom, United States. Ingredients, pack size and sources are listed on this page.
 
 ### Great value Veggie straws
 
 URL: https://worldofchips.com/chips/great-value/veggie-straws/
 
-Great value potato crisp in Open Food Facts record 0078742294988, tagged the United States. Ingredients are copied from that record.
+Great value Veggie straws is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Great Value Potato Chips (Original - Salted)
 
 URL: https://worldofchips.com/chips/great-value/potato-chips-original-salted/
 
-Great Value potato crisp in Open Food Facts record 0078742354958, tagged the United States. Ingredients are copied from that record.
+Great Value Potato Chips (Original - Salted) is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Great Value Barbecue Potato Chips
 
 URL: https://worldofchips.com/chips/great-value/barbecue-potato-chips/
 
-Great Value potato crisp in Open Food Facts record 0078742355023, tagged the United States. Ingredients are copied from that record.
+Great Value Barbecue Potato Chips is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Trader Joe's Irish Potato Chips
 
 URL: https://worldofchips.com/chips/trader-joes/irish-potato-chips/
 
-Trader Joe's potato crisp in Open Food Facts record 00798174, tagged the United States. Ingredients are copied from that record.
+Trader Joe's Irish Potato Chips is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Trader Joe's Deli Sandwich Potato Chips
 
 URL: https://worldofchips.com/chips/trader-joes/deli-sandwich-potato-chips/
 
-Trader Joe's potato crisp in Open Food Facts record 00801539, tagged the United States. Ingredients are copied from that record.
+Trader Joe's Deli Sandwich Potato Chips is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Trader Joe's BBQ Flavored Potato Chips
 
 URL: https://worldofchips.com/chips/trader-joes/bbq-flavored-potato-chips/
 
-Trader Joe's potato crisp in Open Food Facts record 00833684, tagged the United States. Ingredients are copied from that record.
+Trader Joe's BBQ Flavored Potato Chips is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
-### Lay's Lay's Cheddar & Sour Cream Flavored Potato
+### Lay's Cheddar & Sour Cream Flavored Potato Chips
 
 URL: https://worldofchips.com/chips/lays/lays-cheddar-and-sour-cream-flavored-potato-chip/
 
-Lay's potato crisp in Open Food Facts record 0084000199988, tagged the United States. Ingredients are copied from that record.
+Lay's Cheddar & Sour Cream Flavored Potato Chips is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Diamond Foods Inc. Salt & Fresh Ground Pepper
 
 URL: https://worldofchips.com/chips/diamond-foods-inc/salt-and-fresh-ground-pepper/
 
-Diamond Foods Inc. potato crisp in Open Food Facts record 0084114105974, tagged the United States. Ingredients are copied from that record.
+Diamond Foods Inc. Salt & Fresh Ground Pepper is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Kettle Krinkle Cut Potato Chips Dill Pickle
 
 URL: https://worldofchips.com/chips/kettle/krinkle-cut-potato-chips-dill-pickle/
 
-Kettle potato crisp in Open Food Facts record 0084114108548, tagged the United States, world. Ingredients are copied from that record.
+Kettle Krinkle Cut Potato Chips Dill Pickle is a potato chip recorded as sold in United States, world. Ingredients, pack size and sources are listed on this page.
 
 ### Kettle Potato Chips Backyard Barbeque
 
 URL: https://worldofchips.com/chips/kettle/potato-chips-backyard-barbeque/
 
-Kettle potato crisp in Open Food Facts record 0084114113917, tagged Mexico, the United States, world. Ingredients are copied from that record.
+Kettle Potato Chips Backyard Barbeque is a potato chip recorded as sold in Mexico, United States, world. Ingredients, pack size and sources are listed on this page.
 
 ### Kettle Brand Air Fried Jalapeño
 
 URL: https://worldofchips.com/chips/kettle-brand/air-fried-jalape-o/
 
-Kettle Brand potato crisp in Open Food Facts record 0084114903167, tagged the United States. Ingredients are copied from that record.
+Kettle Brand Air Fried Jalapeño is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Trader Joe's Kettle Cooked Potato Chips
 
 URL: https://worldofchips.com/chips/trader-joes/kettle-cooked-potato-chips/
 
-Trader Joe's potato crisp in Open Food Facts record 00898942, tagged the United States. Ingredients are copied from that record.
+Trader Joe's Kettle Cooked Potato Chips is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Trader Joe's Ridge Cut Kettle Cooked Potato Chip
 
 URL: https://worldofchips.com/chips/trader-joes/ridge-cut-kettle-cooked-potato-chips-with-sea-sa/
 
-Trader Joe's potato crisp in Open Food Facts record 00917490, tagged the United States. Ingredients are copied from that record.
+Trader Joe's Ridge Cut Kettle Cooked Potato Chips with Sea Salt is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Trader Joe's Ridge Cut Potato Chips Salt & Peppe
 
 URL: https://worldofchips.com/chips/trader-joes/ridge-cut-potato-chips-salt-and-pepper/
 
-Trader Joe's potato crisp in Open Food Facts record 00917506, tagged the United States. Ingredients are copied from that record.
+Trader Joe's Ridge Cut Potato Chips Salt & Pepper is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Marks & Spencer Sour cream & chice reduced fat
 
 URL: https://worldofchips.com/chips/marks-and-spencer/sour-cream-and-chice-reduced-fat/
 
-Marks & Spencer potato crisp in Open Food Facts record 00939805, tagged the United Kingdom. Ingredients are copied from that record.
-
-### Trader Joe's Potato Chips
-
-URL: https://worldofchips.com/chips/trader-joes/potato-chips-954174/
-
-Trader Joe's potato crisp in Open Food Facts record 00954174, tagged the United States. Ingredients are copied from that record.
+Marks & Spencer Sour cream & chice reduced fat is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Sainsbury's Ready Salted Crisps
 
 URL: https://worldofchips.com/chips/sainsburys/ready-salted-crisps/
 
-Sainsbury's potato crisp in Open Food Facts record 01061345, tagged the United Kingdom. Ingredients are copied from that record.
+Sainsbury's Ready Salted Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Sainsbury's Classic Variety multi pack
 
 URL: https://worldofchips.com/chips/sainsburys/classic-variety-multi-pack/
 
-Sainsbury's potato crisp in Open Food Facts record 01062168, tagged the United Kingdom. Ingredients are copied from that record.
+Sainsbury's Classic Variety multi pack is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
-### Aldi Aldi Snackrite Salt & Vinegar Crisps
+### Aldi Snackrite Salt & Vinegar Crisps
 
 URL: https://worldofchips.com/chips/aldi/aldi-snackrite-salt-and-vinegar-crisps/
 
-Aldi potato crisp in Open Food Facts record 01141225, tagged the United Kingdom. Ingredients are copied from that record.
+Aldi Snackrite Salt & Vinegar Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Great Value Ripple Cheddar & Sour Cream
 
 URL: https://worldofchips.com/chips/great-value/ripple-cheddar-and-sour-cream/
 
-Great Value potato crisp in Open Food Facts record 0194346570492, tagged the United States. Ingredients are copied from that record.
+Great Value Ripple Cheddar & Sour Cream is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Pringles Snack Stacks Original
 
 URL: https://worldofchips.com/chips/pringles/snack-stacks-original/
 
-Pringles potato crisp in Open Food Facts record 03808306, tagged the United States. Ingredients are copied from that record.
+Pringles Snack Stacks Original is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Siete Serrano Sea Salt Vinegar Potato Chips
 
 URL: https://worldofchips.com/chips/siete/serrano-sea-salt-vinegar-potato-chips/
 
-Siete potato crisp in Open Food Facts record 0539866008085, tagged the United States. Ingredients are copied from that record.
-
-### Potato crisp 0708163261046
-
-URL: https://worldofchips.com/chips/boulder-canyon/avocado-oil-spicy-green-chili-kettle-style-potat-261046/
-
-Boulder Canyon potato crisp in Open Food Facts record 0708163261046, tagged the United States. Ingredients are copied from that record.
+Siete Serrano Sea Salt Vinegar Potato Chips is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Boulder Canyon Wavy Sea Salt
 
 URL: https://worldofchips.com/chips/boulder-canyon/wavy-sea-salt/
 
-Boulder Canyon potato crisp in Open Food Facts record 0708163261060, tagged the United States. Ingredients are copied from that record.
+Boulder Canyon Wavy Sea Salt is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Torres Mediterranean Salt Potato Chips
 
 URL: https://worldofchips.com/chips/torres/mediterranean-salt-potato-chips/
 
-Torres potato crisp in Open Food Facts record 0850063756051, tagged the United States. Ingredients are copied from that record.
+Torres Mediterranean Salt Potato Chips is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Keogh's Irish Potato Chips, Truffle And Irish Bu
 
 URL: https://worldofchips.com/chips/keoghs/irish-potato-chips-truffle-and-irish-butter/
 
-Keogh's potato crisp in Open Food Facts record 0850804008487, tagged the United States. Ingredients are copied from that record.
+Keogh's Irish Potato Chips, Truffle And Irish Butter is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Siete Chile Lime Potato Chips
 
 URL: https://worldofchips.com/chips/siete/chile-lime-potato-chips/
 
-Siete potato crisp in Open Food Facts record 0853986008108, tagged the United States. Ingredients are copied from that record.
+Siete Chile Lime Potato Chips is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Great Lakes Potato Chip Co SEA SALT & VINEGAR
 
 URL: https://worldofchips.com/chips/great-lakes-potato-chip-co/sea-salt-and-vinegar/
 
-Great Lakes Potato Chip Co potato crisp in Open Food Facts record 0857776002673, tagged the United States. Ingredients are copied from that record.
+Great Lakes Potato Chip Co SEA SALT & VINEGAR is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Oishi cracklings (bwn) 90g salt & vinegar
 
 URL: https://worldofchips.com/chips/oishi/cracklings-bwn-90g-salt-and-vinegar/
 
-Oishi potato crisp in Open Food Facts record 0897399001028, tagged the United States. Ingredients are copied from that record.
+Oishi cracklings (bwn) 90g salt & vinegar is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Deep River Snacks Zesty Jalapeño Flavored Kettle
 
 URL: https://worldofchips.com/chips/deep-river-snacks/zesty-jalape-o-flavored-kettle-cooked-potato-chi/
 
-Deep River Snacks potato crisp in Open Food Facts record 11583271, tagged the United States. Ingredients are copied from that record.
-
-### Walkers Walkers Cheese & Onion Crisps 7821
-
-URL: https://worldofchips.com/chips/walkers/walkers-cheese-and-onion-crisps-917821/
-
-Walkers potato crisp in Open Food Facts record 13917821, tagged the United Kingdom. Ingredients are copied from that record.
+Deep River Snacks Zesty Jalapeño Flavored Kettle Cooked Potato Chips is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Walkers French Fries - Cheese & Onion
 
 URL: https://worldofchips.com/chips/walkers/french-fries-cheese-and-onion/
 
-Walkers potato crisp in Open Food Facts record 13918811, tagged the United Kingdom. Ingredients are copied from that record.
+Walkers French Fries - Cheese & Onion is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Walkers Ready salted crisp
 
 URL: https://worldofchips.com/chips/walkers/ready-salted-crisp/
 
-Walkers potato crisp in Open Food Facts record 14871252, tagged the United Kingdom. Ingredients are copied from that record.
+Walkers Ready salted crisp is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
-### Deluxe Deluxe Sweet Chilli & Sour Cream Hand coo
+### Deluxe Sweet Chilli & Sour Cream Hand cooked Pot
 
 URL: https://worldofchips.com/chips/deluxe/deluxe-sweet-chilli-and-sour-cream-hand-cooked-p/
 
-Deluxe potato crisp in Open Food Facts record 20453923, tagged the United Kingdom. Ingredients are copied from that record.
+Deluxe Sweet Chilli & Sour Cream Hand cooked Potato Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Deluxe Mature cheddar & red onion
 
 URL: https://worldofchips.com/chips/deluxe/mature-cheddar-and-red-onion/
 
-Deluxe potato crisp in Open Food Facts record 20453930, tagged the United Kingdom. Ingredients are copied from that record.
+Deluxe Mature cheddar & red onion is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Snack Day Prawn Cocktail 6 Pack
 
 URL: https://worldofchips.com/chips/snack-day/prawn-cocktail-6-pack/
 
-Snack Day potato crisp in Open Food Facts record 20846077, tagged the United Kingdom. Ingredients are copied from that record.
+Snack Day Prawn Cocktail 6 Pack is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Snackrite Teddy Faces
 
 URL: https://worldofchips.com/chips/snackrite/teddy-faces/
 
-Snackrite potato crisp in Open Food Facts record 25334098, tagged the United Kingdom. Ingredients are copied from that record.
+Snackrite Teddy Faces is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Marks & Spencer Sea salt & vinegar crisps
 
 URL: https://worldofchips.com/chips/marks-and-spencer/sea-salt-and-vinegar-crisps/
 
-Marks & Spencer potato crisp in Open Food Facts record 29214303, tagged the United Kingdom. Ingredients are copied from that record.
+Marks & Spencer Sea salt & vinegar crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Marks & Spencers salt and pepper seasoned shaped
 
 URL: https://worldofchips.com/chips/marks-and-spencers/salt-and-pepper-seasoned-shaped-potato-snacks/
 
-Marks & Spencers potato crisp in Open Food Facts record 29434411, tagged the United Kingdom. Ingredients are copied from that record.
+Marks & Spencers salt and pepper seasoned shaped potato snacks is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Marks & Spencer 100% Extra Virgin Olive Oil Cris
 
 URL: https://worldofchips.com/chips/marks-and-spencer/100-extra-virgin-olive-oil-crisps-with-mediterra/
 
-Marks & Spencer potato crisp in Open Food Facts record 29436637, tagged the United Kingdom. Ingredients are copied from that record.
+Marks & Spencer 100% Extra Virgin Olive Oil Crisps with Mediterranean Sea Salt is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Lorenz Crunchips Papryka
 
 URL: https://worldofchips.com/chips/lorenz/crunchips-papryka/
 
-Lorenz potato crisp in Open Food Facts record 36271474, tagged the United Kingdom. Ingredients are copied from that record.
+Lorenz Crunchips Papryka is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Lorenz Crunchips X'Cut Paprika
 
 URL: https://worldofchips.com/chips/lorenz/crunchips-xcut-paprika/
 
-Lorenz potato crisp in Open Food Facts record 4018077005411, tagged the United Kingdom. Ingredients are copied from that record.
+Lorenz Crunchips X'Cut Paprika is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Snaktastic Original Flavour Potato Snacks
 
 URL: https://worldofchips.com/chips/snaktastic/original-flavour-potato-snacks/
 
-Snaktastic potato crisp in Open Food Facts record 4056489248415, tagged the United Kingdom. Ingredients are copied from that record.
+Snaktastic Original Flavour Potato Snacks is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Lidl Ridge Cut Paprika Potato Crisps
 
 URL: https://worldofchips.com/chips/lidl/ridge-cut-paprika-potato-crisps/
 
-Lidl potato crisp in Open Food Facts record 4056489519911, tagged the United Kingdom. Ingredients are copied from that record.
+Lidl Ridge Cut Paprika Potato Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Lidl Lightly salted hand cooked potato crisps mu
 
 URL: https://worldofchips.com/chips/lidl/lightly-salted-hand-cooked-potato-crisps-multipa/
 
-Lidl potato crisp in Open Food Facts record 4056489519997, tagged the United Kingdom. Ingredients are copied from that record.
+Lidl Lightly salted hand cooked potato crisps multipack is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Lidl Cheddar and Red Onion crisps
 
 URL: https://worldofchips.com/chips/lidl/cheddar-and-red-onion-crisps/
 
-Lidl potato crisp in Open Food Facts record 4056489520009, tagged the United Kingdom. Ingredients are copied from that record.
+Lidl Cheddar and Red Onion crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Deluxe RIDGE CUT SEA SALTED HAND COOKED POTATO C
 
 URL: https://worldofchips.com/chips/deluxe/ridge-cut-sea-salted-hand-cooked-potato-crisps/
 
-Deluxe potato crisp in Open Food Facts record 4056489540045, tagged the United Kingdom. Ingredients are copied from that record.
+Deluxe RIDGE CUT SEA SALTED HAND COOKED POTATO CRISPS is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Lidl Sea Salt & Suffolk Cider Vinegar
 
 URL: https://worldofchips.com/chips/lidl/sea-salt-and-suffolk-cider-vinegar/
 
-Lidl potato crisp in Open Food Facts record 4056489540090, tagged the United Kingdom. Ingredients are copied from that record.
+Lidl Sea Salt & Suffolk Cider Vinegar is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Deluxe Sea Salt & Crushed Black Pepper Hand Cook
 
 URL: https://worldofchips.com/chips/deluxe/sea-salt-and-crushed-black-pepper-hand-cooked-po/
 
-Deluxe potato crisp in Open Food Facts record 4056489540120, tagged the United Kingdom. Ingredients are copied from that record.
+Deluxe Sea Salt & Crushed Black Pepper Hand Cooked Potato Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Lidl Lightly salted hand cooked potato crisps
 
 URL: https://worldofchips.com/chips/lidl/lightly-salted-hand-cooked-potato-crisps/
 
-Lidl potato crisp in Open Food Facts record 4056489559528, tagged the United Kingdom. Ingredients are copied from that record.
+Lidl Lightly salted hand cooked potato crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Snaktastic Ready Salted Crisps
 
 URL: https://worldofchips.com/chips/snaktastic/ready-salted-crisps/
 
-Snaktastic potato crisp in Open Food Facts record 4056489900979, tagged the United Kingdom. Ingredients are copied from that record.
+Snaktastic Ready Salted Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Snaktastic Ridge Cut Crisp Cheddar & Onion
 
 URL: https://worldofchips.com/chips/snaktastic/ridge-cut-crisp-cheddar-and-onion/
 
-Snaktastic potato crisp in Open Food Facts record 4056489901044, tagged the United Kingdom. Ingredients are copied from that record.
+Snaktastic Ridge Cut Crisp Cheddar & Onion is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Snackrite Mighty crisps
 
 URL: https://worldofchips.com/chips/snackrite/mighty-crisps/
 
-Snackrite potato crisp in Open Food Facts record 4061459106695, tagged the United Kingdom. Ingredients are copied from that record.
+Snackrite Mighty crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Snackrite THICK CUT IDGE VARIETY
 
 URL: https://worldofchips.com/chips/snackrite/thick-cut-idge-variety/
 
-Snackrite potato crisp in Open Food Facts record 4061459764307, tagged the United Kingdom. Ingredients are copied from that record.
+Snackrite THICK CUT IDGE VARIETY is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Clancy's Avocado Oil Sea Salt & Vinegar Kettle C
 
 URL: https://worldofchips.com/chips/clancys/avocado-oil-sea-salt-and-vinegar-kettle-cooked-p/
 
-Clancy's potato crisp in Open Food Facts record 4069365018873, tagged the United States. Ingredients are copied from that record.
+Clancy's Avocado Oil Sea Salt & Vinegar Kettle Cooked Potato Chips is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Aldi Hand Cooked Crisps
 
 URL: https://worldofchips.com/chips/aldi/hand-cooked-crisps/
 
-Aldi potato crisp in Open Food Facts record 4088600007878, tagged Ireland, the United Kingdom. Ingredients are copied from that record.
+Aldi Hand Cooked Crisps is a potato chip recorded as sold in Ireland, United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Specially Selected Sea Salt & Cracked Black Pepp
 
 URL: https://worldofchips.com/chips/specially-selected/sea-salt-and-cracked-black-pepper-hand-cooked-cr/
 
-Specially Selected potato crisp in Open Food Facts record 4088600007885, tagged the United Kingdom. Ingredients are copied from that record.
+Specially Selected Sea Salt & Cracked Black Pepper Hand Cooked Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Snackrite Prawn Cocktail Crisps
 
 URL: https://worldofchips.com/chips/snackrite/prawn-cocktail-crisps/
 
-Snackrite potato crisp in Open Food Facts record 4088600165936, tagged the United Kingdom. Ingredients are copied from that record.
+Snackrite Prawn Cocktail Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
-### Snackrite Snackrite
+### Snackrite
 
 URL: https://worldofchips.com/chips/snackrite/snackrite/
 
-Snackrite potato crisp in Open Food Facts record 4088600165943, tagged the United Kingdom. Ingredients are copied from that record.
+Snackrite is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
-### Snackrite Snackrite Salt & Vinegar Crisps
+### Snackrite Salt & Vinegar Crisps
 
 URL: https://worldofchips.com/chips/snackrite/snackrite-salt-and-vinegar-crisps/
 
-Snackrite potato crisp in Open Food Facts record 4088600166018, tagged the United Kingdom. Ingredients are copied from that record.
+Snackrite Salt & Vinegar Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Aldi Prawn Cocktail flavour crisps
 
 URL: https://worldofchips.com/chips/aldi/prawn-cocktail-flavour-crisps/
 
-Aldi potato crisp in Open Food Facts record 4088600167138, tagged the United Kingdom. Ingredients are copied from that record.
+Aldi Prawn Cocktail flavour crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Snackrite Ready salted crisps
 
 URL: https://worldofchips.com/chips/snackrite/ready-salted-crisps/
 
-Snackrite potato crisp in Open Food Facts record 4088600167145, tagged the United Kingdom. Ingredients are copied from that record.
+Snackrite Ready salted crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
-### Snackrite Snackrite 6 Pack Salt and Vinegar Pota
+### Snackrite 6 Pack Salt and Vinegar Potato Crisps
 
 URL: https://worldofchips.com/chips/snackrite/snackrite-6-pack-salt-and-vinegar-potato-crisps/
 
-Snackrite potato crisp in Open Food Facts record 4088600167152, tagged the United Kingdom. Ingredients are copied from that record.
+Snackrite 6 Pack Salt and Vinegar Potato Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Snackrite Cheese and onion crisps
 
 URL: https://worldofchips.com/chips/snackrite/cheese-and-onion-crisps/
 
-Snackrite potato crisp in Open Food Facts record 4088600167169, tagged the United Kingdom. Ingredients are copied from that record.
+Snackrite Cheese and onion crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Snackrite Crisps
 
 URL: https://worldofchips.com/chips/snackrite/crisps/
 
-Snackrite potato crisp in Open Food Facts record 4088600167176, tagged the United Kingdom. Ingredients are copied from that record.
+Snackrite Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Aldi Thick Cut Ridged
 
 URL: https://worldofchips.com/chips/aldi/thick-cut-ridged/
 
-Aldi potato crisp in Open Food Facts record 4088600195162, tagged the United Kingdom. Ingredients are copied from that record.
+Aldi Thick Cut Ridged is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Snackrite Lights
 
 URL: https://worldofchips.com/chips/snackrite/lights/
 
-Snackrite potato crisp in Open Food Facts record 4088600195179, tagged the United Kingdom. Ingredients are copied from that record.
+Snackrite Lights is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Aldi Specially Selected Sea salt & chardonny vin
 
 URL: https://worldofchips.com/chips/aldi-specially-selected/sea-salt-and-chardonny-vinegar/
 
-Aldi Specially Selected potato crisp in Open Food Facts record 4088600198392, tagged the United Kingdom. Ingredients are copied from that record.
+Aldi Specially Selected Sea salt & chardonny vinegar is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Specially Selected Hand Cooked Lightly Salted Po
 
 URL: https://worldofchips.com/chips/specially-selected/hand-cooked-lightly-salted-potato-crisps/
 
-Specially Selected potato crisp in Open Food Facts record 4088600206400, tagged the United Kingdom. Ingredients are copied from that record.
+Specially Selected Hand Cooked Lightly Salted Potato Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Aldi Mature Cheddar and Red Onion Hand Cooked Cr
 
 URL: https://worldofchips.com/chips/aldi/mature-cheddar-and-red-onion-hand-cooked-crisps/
 
-Aldi potato crisp in Open Food Facts record 4088600206417, tagged the United Kingdom. Ingredients are copied from that record.
+Aldi Mature Cheddar and Red Onion Hand Cooked Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Aldi Hoops
 
 URL: https://worldofchips.com/chips/aldi/hoops/
 
-Aldi potato crisp in Open Food Facts record 4088600213095, tagged the United Kingdom. Ingredients are copied from that record.
+Aldi Hoops is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Specially Selected Roast beef with horseradish c
 
 URL: https://worldofchips.com/chips/specially-selected/roast-beef-with-horseradish-crisps/
 
-Specially Selected potato crisp in Open Food Facts record 4088600314945, tagged the United Kingdom. Ingredients are copied from that record.
+Specially Selected Roast beef with horseradish crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Snackrite Perfections roast chicken and thyme
 
 URL: https://worldofchips.com/chips/snackrite/perfections-roast-chicken-and-thyme/
 
-Snackrite potato crisp in Open Food Facts record 4088600365046, tagged the United Kingdom. Ingredients are copied from that record.
+Snackrite Perfections roast chicken and thyme is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Snackrite Pop Outs BBQ Flavour
 
 URL: https://worldofchips.com/chips/snackrite/pop-outs-bbq-flavour/
 
-Snackrite potato crisp in Open Food Facts record 4088600565354, tagged the United Kingdom. Ingredients are copied from that record.
+Snackrite Pop Outs BBQ Flavour is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### SNACKRITE Cheese and onion flavour chrisps
 
 URL: https://worldofchips.com/chips/snackrite/cheese-and-onion-flavour-chrisps/
 
-SNACKRITE potato crisp in Open Food Facts record 4088600569093, tagged the United States. Ingredients are copied from that record.
+SNACKRITE Cheese and onion flavour chrisps is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Clancy's Kettle Chips Jalapeño Flavored
 
 URL: https://worldofchips.com/chips/clancys/kettle-chips-jalape-o-flavored/
 
-Clancy's potato crisp in Open Food Facts record 4099100032307, tagged the United States. Ingredients are copied from that record.
+Clancy's Kettle Chips Jalapeño Flavored is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Clancy’s Sour Cream & Onion Flavored Potato Chip
 
 URL: https://worldofchips.com/chips/clancys/sour-cream-and-onion-flavored-potato-chips/
 
-Clancy’s potato crisp in Open Food Facts record 4099100066852, tagged the United States. Ingredients are copied from that record.
-
-### Clancy's Original Potato Crisps
-
-URL: https://worldofchips.com/chips/clancys/original-potato-crisps/
-
-Clancy's potato crisp in Open Food Facts record 4099100069136, tagged the United States. Ingredients are copied from that record.
+Clancy’s Sour Cream & Onion Flavored Potato Chips is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Clancy's Garlic Mashed Wavy Potato Chips
 
 URL: https://worldofchips.com/chips/clancys/garlic-mashed-wavy-potato-chips/
 
-Clancy's potato crisp in Open Food Facts record 4099100337174, tagged the United States. Ingredients are copied from that record.
+Clancy's Garlic Mashed Wavy Potato Chips is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Albert Heijn Chips paprika
 
 URL: https://worldofchips.com/chips/albert-heijn/chips-paprika/
 
-Albert Heijn potato crisp in Open Food Facts record 4718900948815, tagged the Netherlands. Ingredients are copied from that record.
+Albert Heijn Chips paprika is a potato chip recorded as sold in Netherlands. Ingredients, pack size and sources are listed on this page.
 
-### Oishi oishi potato chips plain salted
+### oishi potato chips plain salted
 
 URL: https://worldofchips.com/chips/oishi/oishi-potato-chips-plain-salted/
 
-Oishi potato crisp in Open Food Facts record 4800194115063, tagged the United States. Ingredients are copied from that record.
+oishi potato chips plain salted is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Calbee Norishio Potato Chips
 
 URL: https://worldofchips.com/chips/calbee/norishio-potato-chips/
 
-Calbee potato crisp in Open Food Facts record 4901330513580, tagged the United States. Ingredients are copied from that record.
+Calbee Norishio Potato Chips is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
 ### Tesco Cheese & Onion Crisps
 
 URL: https://worldofchips.com/chips/tesco/cheese-and-onion-crisps/
 
-Tesco potato crisp in Open Food Facts record 5000119126115, tagged France, the United Kingdom. Ingredients are copied from that record.
+Tesco Cheese & Onion Crisps is a potato chip recorded as sold in France, United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Tesco tescos variety pack
 
 URL: https://worldofchips.com/chips/tesco/tescos-variety-pack/
 
-Tesco potato crisp in Open Food Facts record 5000119143020, tagged the United Kingdom. Ingredients are copied from that record.
+Tesco tescos variety pack is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
-### Tesco Tesco Ready Salted Potato Chips
+### Tesco Ready Salted Potato Chips
 
 URL: https://worldofchips.com/chips/tesco/tesco-ready-salted-potato-chips/
 
-Tesco potato crisp in Open Food Facts record 5000119794819, tagged the United Kingdom. Ingredients are copied from that record.
+Tesco Ready Salted Potato Chips is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Coop Aberdeen Angus Steak & Peppercorn Cut Crisp
 
 URL: https://worldofchips.com/chips/coop/aberdeen-angus-steak-and-peppercorn-cut-crisps/
 
-Coop potato crisp in Open Food Facts record 5000128708579, tagged the United Kingdom. Ingredients are copied from that record.
+Coop Aberdeen Angus Steak & Peppercorn Cut Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
-### Coop Coop Irresistible Hand Cooked
+### Coop Irresistible Hand Cooked
 
 URL: https://worldofchips.com/chips/coop/coop-irresistible-hand-cooked/
 
-Coop potato crisp in Open Food Facts record 5000128785587, tagged the United Kingdom. Ingredients are copied from that record.
+Coop Irresistible Hand Cooked is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Coop Sweet thai chilli crinkle cut crisps
 
 URL: https://worldofchips.com/chips/coop/sweet-thai-chilli-crinkle-cut-crisps/
 
-Coop potato crisp in Open Food Facts record 5000128893510, tagged the United Kingdom. Ingredients are copied from that record.
+Coop Sweet thai chilli crinkle cut crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Waitrose Hand Cooked Sea Salt Crisps
 
 URL: https://worldofchips.com/chips/waitrose/hand-cooked-sea-salt-crisps/
 
-Waitrose potato crisp in Open Food Facts record 5000169028247, tagged the United Kingdom. Ingredients are copied from that record.
+Waitrose Hand Cooked Sea Salt Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Waitrose Ready salted potato crisps
 
 URL: https://worldofchips.com/chips/waitrose/ready-salted-potato-crisps/
 
-Waitrose potato crisp in Open Food Facts record 5000169052860, tagged the United Kingdom. Ingredients are copied from that record.
+Waitrose Ready salted potato crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Waitrose Calorie Controlled Ready Salted Crinkle
 
 URL: https://worldofchips.com/chips/waitrose/calorie-controlled-ready-salted-crinkle-cut-cris/
 
-Waitrose potato crisp in Open Food Facts record 5000169103777, tagged the United Kingdom. Ingredients are copied from that record.
-
-### KP Snacks Skips Prawn Cocktail Flavour 8296
-
-URL: https://worldofchips.com/chips/kp-snacks/skips-prawn-cocktail-flavour-088296/
-
-KP Snacks potato crisp in Open Food Facts record 5000237088296, tagged the United Kingdom. Ingredients are copied from that record.
-
-### HULA HOOPS ORIGINAL SALTED POTATO RINGS
-
-URL: https://worldofchips.com/chips/hula-hoops/original-salted-potato-rings-117446/
-
-HULA HOOPS potato crisp in Open Food Facts record 5000237117446, tagged the United Kingdom. Ingredients are copied from that record.
+Waitrose Calorie Controlled Ready Salted Crinkle Cut Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Hula Hoops BBQ Beef Flavour Hula Hoops
 
 URL: https://worldofchips.com/chips/hula-hoops/bbq-beef-flavour-hula-hoops/
 
-Hula Hoops potato crisp in Open Food Facts record 5000237117460, tagged Ireland, the United Kingdom. Ingredients are copied from that record.
+Hula Hoops BBQ Beef Flavour Hula Hoops is a potato chip recorded as sold in Ireland, United Kingdom. Ingredients, pack size and sources are listed on this page.
 
-### Hula Hoops Hula Hoops Flavarings Salt And Vinega
+### Hula Hoops Flavarings Salt And Vinegar
 
 URL: https://worldofchips.com/chips/hula-hoops/hula-hoops-flavarings-salt-and-vinegar/
 
-Hula Hoops potato crisp in Open Food Facts record 5000237127773, tagged the United Kingdom. Ingredients are copied from that record.
+Hula Hoops Flavarings Salt And Vinegar is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
-### Discos Discos - Cheese & Onion flavour
+### Discos - Cheese & Onion flavour
 
 URL: https://worldofchips.com/chips/discos/discos-cheese-and-onion-flavour/
 
-Discos potato crisp in Open Food Facts record 5000237128244, tagged the United Kingdom. Ingredients are copied from that record.
+Discos - Cheese & Onion flavour is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
-### Frisps Frisps
+### Frisps
 
 URL: https://worldofchips.com/chips/frisps/frisps/
 
-Frisps potato crisp in Open Food Facts record 5000237128251, tagged the United Kingdom. Ingredients are copied from that record.
+Frisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
-### Frisps frisps cheese and onion
+### frisps cheese and onion
 
 URL: https://worldofchips.com/chips/frisps/frisps-cheese-and-onion/
 
-Frisps potato crisp in Open Food Facts record 5000237128268, tagged the United Kingdom. Ingredients are copied from that record.
+frisps cheese and onion is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Frisps KP Frisps Assorted 6pk
 
 URL: https://worldofchips.com/chips/frisps/kp-frisps-assorted-6pk/
 
-Frisps potato crisp in Open Food Facts record 5000237128299, tagged the United Kingdom. Ingredients are copied from that record.
+Frisps KP Frisps Assorted 6pk is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Hula Hoops Original Salted Potato Rings
 
 URL: https://worldofchips.com/chips/hula-hoops/original-salted-potato-rings/
 
-Hula Hoops potato crisp in Open Food Facts record 5000237128978, tagged the United Kingdom. Ingredients are copied from that record.
-
-### Potato crisp 5000237129906
-
-URL: https://worldofchips.com/chips/mccoys/salt-and-malt-vinegar-flavour-potato-crisps-129906/
-
-McCoy's potato crisp in Open Food Facts record 5000237129906, tagged the United Kingdom. Ingredients are copied from that record.
+Hula Hoops Original Salted Potato Rings is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### McCoy's Cheddar & Onion Flavour Potato Crisps
 
 URL: https://worldofchips.com/chips/mccoys/cheddar-and-onion-flavour-potato-crisps/
 
-McCoy's potato crisp in Open Food Facts record 5000237129913, tagged the United Kingdom. Ingredients are copied from that record.
+McCoy's Cheddar & Onion Flavour Potato Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
-### McCoy's McCoy's Thai Sweet Chicken
+### McCoy's Thai Sweet Chicken
 
 URL: https://worldofchips.com/chips/mccoys/mccoys-thai-sweet-chicken/
 
-McCoy's potato crisp in Open Food Facts record 5000237129975, tagged the United Kingdom. Ingredients are copied from that record.
+McCoy's Thai Sweet Chicken is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### McCoy's McCoys Salt & Malt Vinegar 6pk
 
 URL: https://worldofchips.com/chips/mccoys/mccoys-salt-and-malt-vinegar-6pk/
 
-McCoy's potato crisp in Open Food Facts record 5000237130018, tagged the United Kingdom. Ingredients are copied from that record.
+McCoy's McCoys Salt & Malt Vinegar 6pk is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Mccoy's Crisps
 
 URL: https://worldofchips.com/chips/mccoys/crisps/
 
-Mccoy's potato crisp in Open Food Facts record 5000237130933, tagged the United Kingdom. Ingredients are copied from that record.
+Mccoy's Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### KP Snacks Skips Prawn Cocktail Flavour
 
 URL: https://worldofchips.com/chips/kp-snacks/skips-prawn-cocktail-flavour/
 
-KP Snacks potato crisp in Open Food Facts record 5000237131091, tagged Ireland, the United Kingdom. Ingredients are copied from that record.
+KP Snacks Skips Prawn Cocktail Flavour is a potato chip recorded as sold in Ireland, United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Popchips pop chip bbq
 
 URL: https://worldofchips.com/chips/popchips/pop-chip-bbq/
 
-Popchips potato crisp in Open Food Facts record 5000237134580, tagged the United Kingdom. Ingredients are copied from that record.
+Popchips pop chip bbq is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### KP Snacks T-Bome Steak Roysters
 
 URL: https://worldofchips.com/chips/kp-snacks/t-bome-steak-roysters/
 
-KP Snacks potato crisp in Open Food Facts record 5000237135600, tagged the United Kingdom. Ingredients are copied from that record.
+KP Snacks T-Bome Steak Roysters is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Hula Hoops BIG HOOPS BARBECUE BEEF FLAVOUR
 
 URL: https://worldofchips.com/chips/hula-hoops/big-hoops-barbecue-beef-flavour/
 
-Hula Hoops potato crisp in Open Food Facts record 5000237138328, tagged the United Kingdom. Ingredients are copied from that record.
+Hula Hoops BIG HOOPS BARBECUE BEEF FLAVOUR is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Hula Hoops Salted Potato Rings
 
 URL: https://worldofchips.com/chips/hula-hoops/salted-potato-rings/
 
-Hula Hoops potato crisp in Open Food Facts record 5000237138342, tagged the United Kingdom. Ingredients are copied from that record.
+Hula Hoops Salted Potato Rings is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### KP Snacks Nik Naks Nice 'N' Spicy
 
 URL: https://worldofchips.com/chips/kp-snacks/nik-naks-nice-n-spicy/
 
-KP Snacks potato crisp in Open Food Facts record 5000237138380, tagged the United Kingdom. Ingredients are copied from that record.
+KP Snacks Nik Naks Nice 'N' Spicy is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Hula Hoops Big Hoops Sharp Salt & Vinegar Flavou
 
 URL: https://worldofchips.com/chips/hula-hoops/big-hoops-sharp-salt-and-vinegar-flavour/
 
-Hula Hoops potato crisp in Open Food Facts record 5000237138403, tagged the United Kingdom. Ingredients are copied from that record.
-
-### McCoy's Thai Sweet Chicken Flavour Potato Crisps
-
-URL: https://worldofchips.com/chips/mccoys/thai-sweet-chicken-flavour-potato-crisps/
-
-McCoy's potato crisp in Open Food Facts record 5000237138540, tagged the United Kingdom. Ingredients are copied from that record.
+Hula Hoops Big Hoops Sharp Salt & Vinegar Flavour is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### MCCOY's Salted Flavour Potato Crisps
 
 URL: https://worldofchips.com/chips/mccoys/salted-flavour-potato-crisps/
 
-MCCOY's potato crisp in Open Food Facts record 5000237138564, tagged the United Kingdom. Ingredients are copied from that record.
-
-### McCoy's Cheddar & Onion Flavour Potato Crisps 86
-
-URL: https://worldofchips.com/chips/mccoys/cheddar-and-onion-flavour-potato-crisps-138601/
-
-McCoy's potato crisp in Open Food Facts record 5000237138601, tagged the United Kingdom. Ingredients are copied from that record.
+MCCOY's Salted Flavour Potato Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### McCoy's Salt & Malt Vinegar Flavour Potato Crisp
 
 URL: https://worldofchips.com/chips/mccoys/salt-and-malt-vinegar-flavour-potato-crisps/
 
-McCoy's potato crisp in Open Food Facts record 5000237138625, tagged the United Kingdom. Ingredients are copied from that record.
+McCoy's Salt & Malt Vinegar Flavour Potato Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### McCoy's Flame Grilled Steak Flavour Potato Crisp
 
 URL: https://worldofchips.com/chips/mccoys/flame-grilled-steak-flavour-potato-crisps/
 
-McCoy's potato crisp in Open Food Facts record 5000237138700, tagged the United Kingdom. Ingredients are copied from that record.
+McCoy's Flame Grilled Steak Flavour Potato Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### KP Snacks Mini Chips: beef flavour
 
 URL: https://worldofchips.com/chips/kp-snacks/mini-chips-beef-flavour/
 
-KP Snacks potato crisp in Open Food Facts record 5000237139172, tagged Ireland, the United Kingdom. Ingredients are copied from that record.
+KP Snacks Mini Chips: beef flavour is a potato chip recorded as sold in Ireland, United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### popchips sour cream & onion flavour potato snack
 
 URL: https://worldofchips.com/chips/popchips/sour-cream-and-onion-flavour-potato-snacks/
 
-popchips potato crisp in Open Food Facts record 5000237139394, tagged Ireland, the United Kingdom. Ingredients are copied from that record.
+popchips sour cream & onion flavour potato snacks is a potato chip recorded as sold in Ireland, United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### KP Snacks Popchips Sea Salt and vinegar
 
 URL: https://worldofchips.com/chips/kp-snacks/popchips-sea-salt-and-vinegar/
 
-KP Snacks potato crisp in Open Food Facts record 5000237203033, tagged the United Kingdom. Ingredients are copied from that record.
+KP Snacks Popchips Sea Salt and vinegar is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Tyrrells Beef brisket and black peppercorn
 
 URL: https://worldofchips.com/chips/tyrrells/beef-brisket-and-black-peppercorn/
 
-Tyrrells potato crisp in Open Food Facts record 5000237205679, tagged the United Kingdom. Ingredients are copied from that record.
+Tyrrells Beef brisket and black peppercorn is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
-### Walkers walkers cheese and onion
+### walkers cheese and onion
 
 URL: https://worldofchips.com/chips/walkers/walkers-cheese-and-onion/
 
-Walkers potato crisp in Open Food Facts record 5000328013602, tagged the United Kingdom. Ingredients are copied from that record.
+walkers cheese and onion is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
-### Walkers Seriously Salt and Vinegar crisps
-
-URL: https://worldofchips.com/chips/walkers/seriously-salt-and-vinegar-crisps-013626/
-
-Walkers potato crisp in Open Food Facts record 5000328013626, tagged the United Kingdom. Ingredients are copied from that record.
-
-### Walkers Walkers - Lightly Salted
+### Walkers - Lightly Salted
 
 URL: https://worldofchips.com/chips/walkers/walkers-lightly-salted/
 
-Walkers potato crisp in Open Food Facts record 5000328013961, tagged the United Kingdom. Ingredients are copied from that record.
+Walkers - Lightly Salted is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Walkers oven baked cheese & onion flavour potato
 
 URL: https://worldofchips.com/chips/walkers/oven-baked-cheese-and-onion-flavour-potato-snack/
 
-Walkers potato crisp in Open Food Facts record 5000328015897, tagged the United Kingdom. Ingredients are copied from that record.
+Walkers oven baked cheese & onion flavour potato snack is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Walkers oven baked
 
 URL: https://worldofchips.com/chips/walkers/oven-baked/
 
-Walkers potato crisp in Open Food Facts record 5000328015941, tagged the United Kingdom. Ingredients are copied from that record.
+Walkers oven baked is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
-### Walkers Walkers unbelievable BBQ pork ribs 5 pac
+### Walkers unbelievable BBQ pork ribs 5 pack
 
 URL: https://worldofchips.com/chips/walkers/walkers-unbelievable-bbq-pork-ribs-5-pack/
 
-Walkers potato crisp in Open Food Facts record 5000328016467, tagged the United Kingdom. Ingredients are copied from that record.
+Walkers unbelievable BBQ pork ribs 5 pack is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Walkers squares salt and vinegar
 
 URL: https://worldofchips.com/chips/walkers/squares-salt-and-vinegar/
 
-Walkers potato crisp in Open Food Facts record 5000328017891, tagged the United Kingdom. Ingredients are copied from that record.
+Walkers squares salt and vinegar is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
-### Walkers Walkers Max Hot Chicken Crisps 140g
+### Walkers Max Hot Chicken Crisps 140g
 
 URL: https://worldofchips.com/chips/walkers/walkers-max-hot-chicken-crisps-140g/
 
-Walkers potato crisp in Open Food Facts record 5000328019406, tagged the United Kingdom. Ingredients are copied from that record.
+Walkers Max Hot Chicken Crisps 140g is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
-### Walkers Walkers x20 Meaty Pack
+### Walkers x20 Meaty Pack
 
 URL: https://worldofchips.com/chips/walkers/walkers-x20-meaty-pack/
 
-Walkers potato crisp in Open Food Facts record 5000328020068, tagged the United States. Ingredients are copied from that record.
+Walkers x20 Meaty Pack is a potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
-### Walkers Walkers Classic Variety Multipack Crisps
+### Walkers Classic Variety Multipack Crisps 24 X 25
 
 URL: https://worldofchips.com/chips/walkers/walkers-classic-variety-multipack-crisps-24-x-25/
 
-Walkers potato crisp in Open Food Facts record 5000328020112, tagged the United Kingdom. Ingredients are copied from that record.
+Walkers Classic Variety Multipack Crisps 24 X 25G is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### walkers Max pizza hut pepperoni feast crisps
 
 URL: https://worldofchips.com/chips/walkers-max/pizza-hut-pepperoni-feast-crisps/
 
-walkers Max potato crisp in Open Food Facts record 5000328022550, tagged the United Kingdom. Ingredients are copied from that record.
+walkers Max pizza hut pepperoni feast crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Walkers crinkles simply salted potato chips
 
 URL: https://worldofchips.com/chips/walkers/crinkles-simply-salted-potato-chips/
 
-Walkers potato crisp in Open Food Facts record 5000328024165, tagged the United Kingdom. Ingredients are copied from that record.
+Walkers crinkles simply salted potato chips is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Walkers Crushed Sea Salt & Black Peppercorn Cris
 
 URL: https://worldofchips.com/chips/walkers/crushed-sea-salt-and-black-peppercorn-crisps/
 
-Walkers potato crisp in Open Food Facts record 5000328025438, tagged the United Kingdom. Ingredients are copied from that record.
+Walkers Crushed Sea Salt & Black Peppercorn Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### WALKERS SENSATIONS THAI SWEET CHILLI FLAVOUR POT
 
 URL: https://worldofchips.com/chips/walkers-sensations/thai-sweet-chilli-flavour-potato-crisps/
 
-WALKERS SENSATIONS potato crisp in Open Food Facts record 5000328028941, tagged Ireland, the United Kingdom. Ingredients are copied from that record.
+WALKERS SENSATIONS THAI SWEET CHILLI FLAVOUR POTATO CRISPS is a potato chip recorded as sold in Ireland, United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Walkers Sensations Sweet Chilli
 
 URL: https://worldofchips.com/chips/walkers/sensations-sweet-chilli/
 
-Walkers potato crisp in Open Food Facts record 5000328028972, tagged the United Kingdom. Ingredients are copied from that record.
+Walkers Sensations Sweet Chilli is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Walkers Sensations Honey Glased Roast Ham Crisps
 
 URL: https://worldofchips.com/chips/walkers-sensations/honey-glased-roast-ham-crisps/
 
-Walkers Sensations potato crisp in Open Food Facts record 5000328030838, tagged the United Kingdom. Ingredients are copied from that record.
+Walkers Sensations Honey Glased Roast Ham Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
-### Walkers Walkers Salt Vinegar Crisps 6pk
+### Walkers Salt Vinegar Crisps 6pk
 
 URL: https://worldofchips.com/chips/walkers/walkers-salt-vinegar-crisps-6pk/
 
-Walkers potato crisp in Open Food Facts record 5000328035369, tagged the United Kingdom. Ingredients are copied from that record.
-
-### Walkers Cheese & Onion Flavour Potato Crisps
-
-URL: https://worldofchips.com/chips/walkers/cheese-and-onion-flavour-potato-crisps/
-
-Walkers potato crisp in Open Food Facts record 5000328036526, tagged the United Kingdom. Ingredients are copied from that record.
+Walkers Salt Vinegar Crisps 6pk is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Walkers K e WALKERS Masala Chicken FLAVOUR POTAT
 
 URL: https://worldofchips.com/chips/walkers/k-e-walkers-masala-chicken-flavour-potato-crisps/
 
-Walkers potato crisp in Open Food Facts record 5000328037837, tagged the United Kingdom. Ingredients are copied from that record.
+Walkers K e WALKERS Masala Chicken FLAVOUR POTATO CRISPS is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Walkers MAX Jalapeño & Cheese
 
 URL: https://worldofchips.com/chips/walkers-max/jalape-o-and-cheese/
 
-Walkers MAX potato crisp in Open Food Facts record 5000328039718, tagged the United Kingdom. Ingredients are copied from that record.
+Walkers MAX Jalapeño & Cheese is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Walkers Powdery Paprika Ridged Potato Crisps
 
 URL: https://worldofchips.com/chips/walkers/powdery-paprika-ridged-potato-crisps/
 
-Walkers potato crisp in Open Food Facts record 5000328041803, tagged the United Kingdom. Ingredients are copied from that record.
+Walkers Powdery Paprika Ridged Potato Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Walkers Chorizo and Onion Crisps
 
 URL: https://worldofchips.com/chips/walkers/chorizo-and-onion-crisps/
 
-Walkers potato crisp in Open Food Facts record 5000328078458, tagged the United Kingdom. Ingredients are copied from that record.
+Walkers Chorizo and Onion Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Walkers Max KFC original chicken flavour crisp
 
 URL: https://worldofchips.com/chips/walkers/max-kfc-original-chicken-flavour-crisp/
 
-Walkers potato crisp in Open Food Facts record 5000328080222, tagged the United Kingdom. Ingredients are copied from that record.
+Walkers Max KFC original chicken flavour crisp is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Walkers Poppables - Sweet Chilli Flavour
 
 URL: https://worldofchips.com/chips/walkers/poppables-sweet-chilli-flavour/
 
-Walkers potato crisp in Open Food Facts record 5000328101460, tagged the United Kingdom. Ingredients are copied from that record.
+Walkers Poppables - Sweet Chilli Flavour is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Walkers Max Strong Jalapeño and Cheese
 
 URL: https://worldofchips.com/chips/walkers/max-strong-jalape-o-and-cheese/
 
-Walkers potato crisp in Open Food Facts record 5000328123097, tagged the United Kingdom. Ingredients are copied from that record.
+Walkers Max Strong Jalapeño and Cheese is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Walkers PUNCHY PAPRIKA
 
 URL: https://worldofchips.com/chips/walkers/punchy-paprika/
 
-Walkers potato crisp in Open Food Facts record 5000328123301, tagged France, the United Kingdom. Ingredients are copied from that record.
-
-### Walkers Sensations Thai Sweet Chilli Crisps
-
-URL: https://worldofchips.com/chips/walkers/sensations-thai-sweet-chilli-crisps/
-
-Walkers potato crisp in Open Food Facts record 5000328192871, tagged the United Kingdom. Ingredients are copied from that record.
+Walkers PUNCHY PAPRIKA is a potato chip recorded as sold in France, United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Walkers Max double crunch
 
 URL: https://worldofchips.com/chips/walkers/max-double-crunch/
 
-Walkers potato crisp in Open Food Facts record 5000328197364, tagged the United Kingdom. Ingredients are copied from that record.
+Walkers Max double crunch is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Walkers Max Double Crunch Cheddar & Onion
 
 URL: https://worldofchips.com/chips/walkers/max-double-crunch-cheddar-and-onion/
 
-Walkers potato crisp in Open Food Facts record 5000328197876, tagged the United Kingdom. Ingredients are copied from that record.
+Walkers Max Double Crunch Cheddar & Onion is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
-### Walkers Walkers max punchy paprika
+### Walkers max punchy paprika
 
 URL: https://worldofchips.com/chips/walkers/walkers-max-punchy-paprika/
 
-Walkers potato crisp in Open Food Facts record 5000328200378, tagged the United Kingdom. Ingredients are copied from that record.
+Walkers max punchy paprika is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
-### Walkers Seriously Salt and Vinegar Crisps
+### Walkers Sensations 5pk
 
-URL: https://worldofchips.com/chips/walkers/seriously-salt-and-vinegar-crisps/
+URL: https://worldofchips.com/chips/walkers/walkers-sensations-5pk/
 
-Walkers potato crisp in Open Food Facts record 5000328270630, tagged Italy, the United Kingdom. Ingredients are copied from that record.
+Walkers Sensations 5pk is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
-### Walkers Cheese & Onion Potato Crisps
+### Walkers Sensations thai sweet chilli
 
-URL: https://worldofchips.com/chips/walkers/cheese-and-onion-potato-crisps/
+URL: https://worldofchips.com/chips/walkers/sensations-thai-sweet-chilli/
 
-Walkers potato crisp in Open Food Facts record 5000328270715, tagged the United Kingdom. Ingredients are copied from that record.
+Walkers Sensations thai sweet chilli is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
-### Walkers Supreme prawn cocktail
+### Walkers Ready Salted Grab Bag Crisps
 
-URL: https://worldofchips.com/chips/walkers/supreme-prawn-cocktail-270890/
+URL: https://worldofchips.com/chips/walkers/ready-salted-grab-bag-crisps/
 
-Walkers potato crisp in Open Food Facts record 5000328270890, tagged Ireland, the United Kingdom. Ingredients are copied from that record.
+Walkers Ready Salted Grab Bag Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Walkers Sizzling smokey bacon
+
+URL: https://worldofchips.com/chips/walkers/sizzling-smokey-bacon/
+
+Walkers Sizzling smokey bacon is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Walkers Wotsits Crunchy
+
+URL: https://worldofchips.com/chips/walkers/wotsits-crunchy/
+
+Walkers Wotsits Crunchy is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Walkers Wotsits Crunchy Sweet & Spicy Flamin' Ho
 
 URL: https://worldofchips.com/chips/walkers/wotsits-crunchy-sweet-and-spicy-flamin-hot-flavo/
 
-Walkers potato crisp in Open Food Facts record 5000328328812, tagged the United Kingdom. Ingredients are copied from that record.
+Walkers Wotsits Crunchy Sweet & Spicy Flamin' Hot flavour corn puffs is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
-### Walkers Walkers Salt & Vinegar crisps 6 Pack - O
+### Walkers Wotsits GIANTS Baked
+
+URL: https://worldofchips.com/chips/walkers/wotsits-giants-baked/
+
+Walkers Wotsits GIANTS Baked is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Smiths Frazzles
+
+URL: https://worldofchips.com/chips/smiths/frazzles/
+
+Smiths Frazzles is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Walkers Salt & Vinegar crisps 6 Pack - OUTER PAC
 
 URL: https://worldofchips.com/chips/walkers/walkers-salt-and-vinegar-crisps-6-pack-outer-pac/
 
-Walkers potato crisp in Open Food Facts record 5000328375618, tagged France, the United Kingdom. Ingredients are copied from that record.
+Walkers Salt & Vinegar crisps 6 Pack - OUTER PACKAGING ONLY is a potato chip recorded as sold in France, United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Walkers classic pack 6pk
+
+URL: https://worldofchips.com/chips/walkers/walkers-classic-pack-6pk/
+
+Walkers classic pack 6pk is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Walkers Prawn cocktail walkers
 
 URL: https://worldofchips.com/chips/walkers/prawn-cocktail-walkers/
 
-Walkers potato crisp in Open Food Facts record 5000328376240, tagged the United Kingdom. Ingredients are copied from that record.
+Walkers Prawn cocktail walkers is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Walkers Ready Salted Crisps 6pk
+
+URL: https://worldofchips.com/chips/walkers/walkers-ready-salted-crisps-6pk/
+
+Walkers Ready Salted Crisps 6pk is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Walkers Max Flamin' Hot Crisps
 
 URL: https://worldofchips.com/chips/walkers/max-flamin-hot-crisps/
 
-Walkers potato crisp in Open Food Facts record 5000328397160, tagged the United Kingdom. Ingredients are copied from that record.
+Walkers Max Flamin' Hot Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
-### Walkers Salt & Vinegar Crisps 1755
+### Walkers Wotsits
 
-URL: https://worldofchips.com/chips/walkers/salt-and-vinegar-crisps/
+URL: https://worldofchips.com/chips/walkers/walkers-wotsits/
 
-Walkers potato crisp in Open Food Facts record 5000328461755, tagged Ireland, the United Kingdom. Ingredients are copied from that record.
+Walkers Wotsits is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
-### Walkers Squares Salt & Vinegar
+### Walkers Max deep ridged crisps
 
-URL: https://worldofchips.com/chips/walkers/squares-salt-and-vinegar-475905/
+URL: https://worldofchips.com/chips/walkers/max-deep-ridged-crisps/
 
-Walkers potato crisp in Open Food Facts record 5000328475905, tagged the United Kingdom. Ingredients are copied from that record.
+Walkers Max deep ridged crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
-### Walkers Cheese And Onion Crisps
+### Walkers Salt & Shake Potato Crisps
 
-URL: https://worldofchips.com/chips/walkers/cheese-and-onion-crisps/
+URL: https://worldofchips.com/chips/walkers/salt-and-shake-potato-crisps/
 
-Walkers potato crisp in Open Food Facts record 5000328529233, tagged France, the United Kingdom. Ingredients are copied from that record.
+Walkers Salt & Shake Potato Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
-### Walkers Cheese & Onion Crisps
-
-URL: https://worldofchips.com/chips/walkers/cheese-and-onion-crisps-698823/
-
-Walkers potato crisp in Open Food Facts record 5000328698823, tagged the United Kingdom. Ingredients are copied from that record.
-
-### Walkers Walkers Max punchy paprika 6pk
+### Walkers Max punchy paprika 6pk
 
 URL: https://worldofchips.com/chips/walkers/walkers-max-punchy-paprika-6pk/
 
-Walkers potato crisp in Open Food Facts record 5000328908137, tagged the United Kingdom. Ingredients are copied from that record.
+Walkers Max punchy paprika 6pk is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Walkers Punchy Paprika Flavour Ridged Potato Cri
 
 URL: https://worldofchips.com/chips/walkers/punchy-paprika-flavour-ridged-potato-crisps/
 
-Walkers potato crisp in Open Food Facts record 5000328941653, tagged the United Kingdom. Ingredients are copied from that record.
+Walkers Punchy Paprika Flavour Ridged Potato Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Walkers Sensations Caribbean Jerk Chicken
+
+URL: https://worldofchips.com/chips/walkers/sensations-caribbean-jerk-chicken/
+
+Walkers Sensations Caribbean Jerk Chicken is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Walkers Thai sweet chilli flavour potato crisps
+
+URL: https://worldofchips.com/chips/walkers/thai-sweet-chilli-flavour-potato-crisps/
+
+Walkers Thai sweet chilli flavour potato crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Walkers Cheese onion 12pk
+
+URL: https://worldofchips.com/chips/walkers/walkers-cheese-onion-12pk/
+
+Walkers Cheese onion 12pk is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Tesco Finest Mature Cheddar & Red Onion Flavour
+
+URL: https://worldofchips.com/chips/tesco-finest/mature-cheddar-and-red-onion-flavour-hand-cooked/
+
+Tesco Finest Mature Cheddar & Red Onion Flavour Hand Cooked Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Tesco Sea Salt & Cider Vinegar
+
+URL: https://worldofchips.com/chips/tesco/sea-salt-and-cider-vinegar/
+
+Tesco Sea Salt & Cider Vinegar is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### McCain Quick Chips Crinkle
+
+URL: https://worldofchips.com/chips/mccain/quick-chips-crinkle/
+
+McCain Quick Chips Crinkle is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Morrisons Ready Salted Crisps
+
+URL: https://worldofchips.com/chips/morrisons/ready-salted-crisps/
+
+Morrisons Ready Salted Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Morrisons salt vinegar twirls morrisons
+
+URL: https://worldofchips.com/chips/morrisons/salt-vinegar-twirls-morrisons/
+
+Morrisons salt vinegar twirls morrisons is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Morrisons salted potato sticks
+
+URL: https://worldofchips.com/chips/morrisons/salted-potato-sticks/
+
+Morrisons salted potato sticks is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Morrisons Sweet chilli ridged crisps
+
+URL: https://worldofchips.com/chips/morrisons/sweet-chilli-ridged-crisps/
+
+Morrisons Sweet chilli ridged crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Morrisons Hand cooked cheddar and onion crisps
+
+URL: https://worldofchips.com/chips/morrisons/hand-cooked-cheddar-and-onion-crisps/
+
+Morrisons Hand cooked cheddar and onion crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Morrisons Skin On Steak, Ale & Caramelised Onion
+
+URL: https://worldofchips.com/chips/morrisons/skin-on-steak-ale-and-caramelised-onion-ridged-c/
+
+Morrisons Skin On Steak, Ale & Caramelised Onion Ridged Cridpd is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Morrisons The Best Sea Salted Crisps
+
+URL: https://worldofchips.com/chips/morrisons/the-best-sea-salted-crisps/
+
+Morrisons The Best Sea Salted Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Morrisons Zesty Pesto Flavour Ridge Cut Crisps
+
+URL: https://worldofchips.com/chips/morrisons/zesty-pesto-flavour-ridge-cut-crisps/
+
+Morrisons Zesty Pesto Flavour Ridge Cut Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Morrisons Sweet Chilli Crisps - The Best
+
+URL: https://worldofchips.com/chips/morrisons/sweet-chilli-crisps-the-best/
+
+Morrisons Sweet Chilli Crisps - The Best is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Seabrook SEA SALTED POTATO CRISPS
+
+URL: https://worldofchips.com/chips/seabrook/sea-salted-potato-crisps/
+
+Seabrook SEA SALTED POTATO CRISPS is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Seabrook Sea Salt and vinegar
 
 URL: https://worldofchips.com/chips/seabrook/sea-salt-and-vinegar/
 
-Seabrook potato crisp in Open Food Facts record 5016451062134, tagged the United Kingdom. Ingredients are copied from that record.
+Seabrook Sea Salt and vinegar is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
-### Seabrook Prawn Cocktail Crisps 2578
+### Seabrook Loaded Spicy Mexican Taco Flavour
 
-URL: https://worldofchips.com/chips/seabrook/prawn-cocktail-crisps-062578/
+URL: https://worldofchips.com/chips/seabrook/loaded-spicy-mexican-taco-flavour/
 
-Seabrook potato crisp in Open Food Facts record 5016451062578, tagged the United Kingdom. Ingredients are copied from that record.
+Seabrook Loaded Spicy Mexican Taco Flavour is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Seabrook cheese and onion
 
 URL: https://worldofchips.com/chips/seabrook/cheese-and-onion/
 
-Seabrook potato crisp in Open Food Facts record 5016451761129, tagged the United Kingdom. Ingredients are copied from that record.
+Seabrook cheese and onion is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Seabrook Prawn Cocktail flavour Crinkle Cut cris
 
 URL: https://worldofchips.com/chips/seabrook/prawn-cocktail-flavour-crinkle-cut-crisps/
 
-Seabrook potato crisp in Open Food Facts record 5016451761167, tagged the United Kingdom. Ingredients are copied from that record.
+Seabrook Prawn Cocktail flavour Crinkle Cut crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Seabrook lattice cheese and onion flavour
 
 URL: https://worldofchips.com/chips/seabrook/lattice-cheese-and-onion-flavour/
 
-Seabrook potato crisp in Open Food Facts record 5016451768012, tagged the United Kingdom. Ingredients are copied from that record.
+Seabrook lattice cheese and onion flavour is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Kettle Lightly Salted Potato chips
+
+URL: https://worldofchips.com/chips/kettle/lightly-salted-potato-chips/
+
+Kettle Lightly Salted Potato chips is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Kettle Mature Cheddar & Red Onion Potato Chips
+
+URL: https://worldofchips.com/chips/kettle/mature-cheddar-and-red-onion-potato-chips/
+
+Kettle Mature Cheddar & Red Onion Potato Chips is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Kettle Chips Honey Barbecue
 
 URL: https://worldofchips.com/chips/kettle/chips-honey-barbecue/
 
-Kettle potato crisp in Open Food Facts record 5017764112059, tagged Belgium, France, Germany and 1 more. Ingredients are copied from that record.
+Kettle Chips Honey Barbecue is a potato chip recorded as sold in Belgium, France, Germany and 1 more. Ingredients, pack size and sources are listed on this page.
+
+### Kettle chips Sweet chili & sour cream
+
+URL: https://worldofchips.com/chips/kettle-chips/sweet-chili-and-sour-cream/
+
+Kettle chips Sweet chili & sour cream is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Kettle Chips Sweet Chilli & Sour Cream
+
+URL: https://worldofchips.com/chips/kettle-chips/kettle-chips-sweet-chilli-and-sour-cream/
+
+Kettle Chips Sweet Chilli & Sour Cream is a kettle-cooked potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Kettle Sea Salt And Balsamic Vinegar
+
+URL: https://worldofchips.com/chips/kettle/sea-salt-and-balsamic-vinegar/
+
+Kettle Sea Salt And Balsamic Vinegar is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Kettle Sheese and red onion
+
+URL: https://worldofchips.com/chips/kettle/sheese-and-red-onion/
+
+Kettle Sheese and red onion is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Kettle Chips Salt and Balsamic Vinegar of Modern
+
+URL: https://worldofchips.com/chips/kettle-chips/kettle-chips-salt-and-balsamic-vinegar-of-modern/
+
+Kettle Chips Salt and Balsamic Vinegar of Moderna is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Cofresh CHILLI & LEMON GRILLS FLAVOURED POTATO S
+
+URL: https://worldofchips.com/chips/cofresh/chilli-and-lemon-grills-flavoured-potato-snack/
+
+Cofresh CHILLI & LEMON GRILLS FLAVOURED POTATO SNACK is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Cofresh Hot chilli flavour potato hoops
+
+URL: https://worldofchips.com/chips/cofresh/hot-chilli-flavour-potato-hoops/
+
+Cofresh Hot chilli flavour potato hoops is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### cofresh Jalapeno Grills
+
+URL: https://worldofchips.com/chips/cofresh/jalapeno-grills/
+
+cofresh Jalapeno Grills is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Burts Devon Roast Beef Crisps
+
+URL: https://worldofchips.com/chips/burts/devon-roast-beef-crisps/
+
+Burts Devon Roast Beef Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Burts British handcooked potato chips
+
+URL: https://worldofchips.com/chips/burts/british-handcooked-potato-chips/
+
+Burts British handcooked potato chips is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### REAL HAM AND MUSTARD FLAVOUR HAND COOKED POTATO
+
+URL: https://worldofchips.com/chips/real/ham-and-mustard-flavour-hand-cooked-potato-crisp/
+
+REAL HAM AND MUSTARD FLAVOUR HAND COOKED POTATO CRISPS is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Real Hand cooked sweet chili Crisps
+
+URL: https://worldofchips.com/chips/real/real-hand-cooked-sweet-chili-crisps/
+
+Real Hand cooked sweet chili Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Mackies Potato crisps curry
+
+URL: https://worldofchips.com/chips/mackies/potato-crisps-curry/
+
+Mackies Potato crisps curry is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Mackie's Sea Salt & Vinegar Crisps
 
 URL: https://worldofchips.com/chips/mackies/sea-salt-and-vinegar-crisps/
 
-Mackie's potato crisp in Open Food Facts record 5039378004384, tagged the United Kingdom. Ingredients are copied from that record.
+Mackie's Sea Salt & Vinegar Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Taylors Potato Crisps - Pickled Onion Flavour
+
+URL: https://worldofchips.com/chips/taylors/taylors-potato-crisps-pickled-onion-flavour/
+
+Taylors Potato Crisps - Pickled Onion Flavour is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Taylors Potato Crisps Sea Salt & Vinegar
 
 URL: https://worldofchips.com/chips/taylors/potato-crisps-sea-salt-and-vinegar/
 
-Taylors potato crisp in Open Food Facts record 5039378004919, tagged the United Kingdom. Ingredients are copied from that record.
+Taylors Potato Crisps Sea Salt & Vinegar is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### taylors thai sweet chilli
+
+URL: https://worldofchips.com/chips/taylors/taylors-thai-sweet-chilli/
+
+taylors thai sweet chilli is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### TESCO Salt & Vinegar Twirls
 
 URL: https://worldofchips.com/chips/tesco/salt-and-vinegar-twirls/
 
-TESCO potato crisp in Open Food Facts record 5051008181975, tagged Ireland, the United Kingdom. Ingredients are copied from that record.
+TESCO Salt & Vinegar Twirls is a potato chip recorded as sold in Ireland, United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Asda Crisps
+
+URL: https://worldofchips.com/chips/asda/crisps/
+
+Asda Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Tesco Six Meaty Variety Pack￼
+
+URL: https://worldofchips.com/chips/tesco/six-meaty-variety-pack/
+
+Tesco Six Meaty Variety Pack￼ is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Asda Ready Salted
+
+URL: https://worldofchips.com/chips/asda/ready-salted/
+
+Asda Ready Salted is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### TESCO SWEET POTATO CHIPS
+
+URL: https://worldofchips.com/chips/tesco/sweet-potato-chips/
+
+TESCO SWEET POTATO CHIPS is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Pringles Texas BBQ Sauce
 
 URL: https://worldofchips.com/chips/pringles/texas-bbq-sauce/
 
-Pringles potato crisp in Open Food Facts record 5053990161966, tagged France, Germany, greece and 4 more. Ingredients are copied from that record.
+Pringles Texas BBQ Sauce is a potato chip recorded as sold in France, Germany, greece and 4 more. Ingredients, pack size and sources are listed on this page.
 
 ### Pringles Sour Cream & Onion
 
 URL: https://worldofchips.com/chips/pringles/sour-cream-and-onion/
 
-Pringles potato crisp in Open Food Facts record 5053990172160, tagged libya, the United Kingdom. Ingredients are copied from that record.
+Pringles Sour Cream & Onion is a potato chip recorded as sold in libya, United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Asda Ready salted potato sticks
+
+URL: https://worldofchips.com/chips/asda/ready-salted-potato-sticks/
+
+Asda Ready salted potato sticks is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Tesco finest Sea Salt And Black Pepper Crisps
+
+URL: https://worldofchips.com/chips/tesco-finest/finest-sea-salt-and-black-pepper-crisps/
+
+Tesco finest Sea Salt And Black Pepper Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Asda Sweet chilli hand cooked crisps
+
+URL: https://worldofchips.com/chips/asda/sweet-chilli-hand-cooked-crisps/
+
+Asda Sweet chilli hand cooked crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Tesco Finest Prawn Marie Rose Hand Cooked Crisps
+
+URL: https://worldofchips.com/chips/tesco-finest/prawn-marie-rose-hand-cooked-crisps/
+
+Tesco Finest Prawn Marie Rose Hand Cooked Crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
+
+### Tesco Crinkle cut hand cooked crisps
+
+URL: https://worldofchips.com/chips/tesco/crinkle-cut-hand-cooked-crisps/
+
+Tesco Crinkle cut hand cooked crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Tyrrell’s Hand Cooked English Crisps smoked papr
 
 URL: https://worldofchips.com/chips/tyrrells/hand-cooked-english-crisps-smoked-paprika-imp/
 
-Tyrrell’s potato crisp in Open Food Facts record 5060042642052, tagged France, Germany, switzerland and 1 more. Ingredients are copied from that record.
+Tyrrell’s Hand Cooked English Crisps smoked paprika imp is a potato chip recorded as sold in France, Germany, switzerland and 1 more. Ingredients, pack size and sources are listed on this page.
 
 ### Tyrrell’s Sea Salt & Vinegar Furrows
 
 URL: https://worldofchips.com/chips/tyrrells/sea-salt-and-vinegar-furrows/
 
-Tyrrell’s potato crisp in Open Food Facts record 5060042643509, tagged France, Germany, the United Kingdom. Ingredients are copied from that record.
-
-### Popchips Sea Salt & Vinegar Potato Chips
-
-URL: https://worldofchips.com/chips/popchips/sea-salt-and-vinegar-potato-chips/
-
-Popchips potato crisp in Open Food Facts record 5060292308500, tagged France, the United Kingdom. Ingredients are copied from that record.
+Tyrrell’s Sea Salt & Vinegar Furrows is a potato chip recorded as sold in France, Germany, United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Swaha Salt and vinegar crinkle cut potato crisps
 
 URL: https://worldofchips.com/chips/swaha/salt-and-vinegar-crinkle-cut-potato-crisps/
 
-Swaha potato crisp in Open Food Facts record 5061009831298, tagged the United Kingdom. Ingredients are copied from that record.
-
-### Walkers Walkers Cheese & Onion crisps
-
-URL: https://worldofchips.com/chips/walkers/walkers-cheese-and-onion-crisps-000005/
-
-Walkers potato crisp in Open Food Facts record 51000005, tagged the United Kingdom. Ingredients are copied from that record.
-
-### Walkers Salt and Vinegar Flavour Potato Crisps
-
-URL: https://worldofchips.com/chips/walkers/salt-and-vinegar-flavour-potato-crisps/
-
-Walkers potato crisp in Open Food Facts record 51000009, tagged the United Kingdom. Ingredients are copied from that record.
-
-### Walkers Walkers Supreme Prawn Cocktail
-
-URL: https://worldofchips.com/chips/walkers/walkers-supreme-prawn-cocktail/
-
-Walkers potato crisp in Open Food Facts record 51000012, tagged the United Kingdom. Ingredients are copied from that record.
-
-### Walkers french fries Cheese & Onion
-
-URL: https://worldofchips.com/chips/walkers/french-fries-cheese-and-onion-000638/
-
-Walkers potato crisp in Open Food Facts record 51000638, tagged the United Kingdom. Ingredients are copied from that record.
-
-### Walkers SQUARES Salt & Vinegar
-
-URL: https://worldofchips.com/chips/walkers/squares-salt-and-vinegar-000646/
-
-Walkers potato crisp in Open Food Facts record 51000646, tagged guernsey, the United Kingdom. Ingredients are copied from that record.
+Swaha Salt and vinegar crinkle cut potato crisps is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Croky Paprika
 
-URL: https://worldofchips.com/chips/croky/paprika/
-
-Croky potato crisp in Open Food Facts record 5414359911019, tagged the Netherlands. Ingredients are copied from that record.
-
-### Croky Croky Paprika
-
 URL: https://worldofchips.com/chips/croky/croky-paprika/
 
-Croky potato crisp in Open Food Facts record 5414359922015, tagged Belgium, the Netherlands. Ingredients are copied from that record.
+Croky Paprika is a potato chip recorded as sold in Belgium, Netherlands. Ingredients, pack size and sources are listed on this page.
 
-### Croky Croky Paprika flavour
-
-URL: https://worldofchips.com/chips/croky/croky-paprika-flavour/
-
-Croky potato crisp in Open Food Facts record 5414359931512, tagged France, the Netherlands. Ingredients are copied from that record.
-
-### Croky Croky Explosions paprika bel
+### Croky Explosions paprika bel
 
 URL: https://worldofchips.com/chips/croky/croky-explosions-paprika-bel/
 
-Croky potato crisp in Open Food Facts record 5414359962646, tagged the Netherlands. Ingredients are copied from that record.
+Croky Explosions paprika bel is a potato chip recorded as sold in Netherlands. Ingredients, pack size and sources are listed on this page.
 
 ### Lay's Barbecue Rib Crisps
 
 URL: https://worldofchips.com/chips/lays/barbecue-rib-crisps/
 
-Lay's potato crisp in Open Food Facts record 5900259130686, tagged lithuania, the United Kingdom. Ingredients are copied from that record.
+Lay's Barbecue Rib Crisps is a potato chip recorded as sold in lithuania, United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Cheetos 377004 Ketchup flavoured
 
 URL: https://worldofchips.com/chips/cheetos/377004-ketchup-flavoured/
 
-Cheetos potato crisp in Open Food Facts record 5900259353276, tagged hungary, the United Kingdom. Ingredients are copied from that record.
+Cheetos 377004 Ketchup flavoured is a potato chip recorded as sold in hungary, United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Lorenz Potato crisps with paprika flavour.
 
 URL: https://worldofchips.com/chips/lorenz/potato-crisps-with-paprika-flavour/
 
-Lorenz potato crisp in Open Food Facts record 5905187114746, tagged Poland, the United Kingdom. Ingredients are copied from that record.
+Lorenz Potato crisps with paprika flavour. is a potato chip recorded as sold in Poland, United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Lay's Lays Cu gust de paprica. Paprika
 
 URL: https://worldofchips.com/chips/lays/lays-cu-gust-de-paprica-paprika/
 
-Lay's potato crisp in Open Food Facts record 5941000031944, tagged the United Kingdom. Ingredients are copied from that record.
+Lay's Lays Cu gust de paprica. Paprika is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Albert Heijn Ribbelchips paprika
 
 URL: https://worldofchips.com/chips/albert-heijn/ribbelchips-paprika/
 
-Albert Heijn potato crisp in Open Food Facts record 6559066948770, tagged Belgium, the Netherlands. Ingredients are copied from that record.
+Albert Heijn Ribbelchips paprika is a potato chip recorded as sold in Belgium, Netherlands. Ingredients, pack size and sources are listed on this page.
 
 ### Sabritas Stax Flamin' Hot
 
 URL: https://worldofchips.com/chips/sabritas/stax-flamin-hot/
 
-Sabritas potato crisp in Open Food Facts record 7500478030309, tagged Mexico. Ingredients are copied from that record.
+Sabritas Stax Flamin' Hot is a potato chip recorded as sold in Mexico. Ingredients, pack size and sources are listed on this page.
 
 ### Sabritas Receta Crujiente Flamin Hot
 
 URL: https://worldofchips.com/chips/sabritas/receta-crujiente-flamin-hot/
 
-Sabritas potato crisp in Open Food Facts record 7501011159266, tagged Mexico. Ingredients are copied from that record.
+Sabritas Receta Crujiente Flamin Hot is a potato chip recorded as sold in Mexico. Ingredients, pack size and sources are listed on this page.
 
-### Lay's Lay's Paprika
+### Lay's Paprika
 
 URL: https://worldofchips.com/chips/lays/lays-paprika/
 
-Lay's potato crisp in Open Food Facts record 8710398159496, tagged the Netherlands. Ingredients are copied from that record.
-
-### Lay's Paprika Chips
-
-URL: https://worldofchips.com/chips/lays/paprika-chips/
-
-Lay's potato crisp in Open Food Facts record 8710398307583, tagged the Netherlands. Ingredients are copied from that record.
-
-### Lay's Lays paprika
-
-URL: https://worldofchips.com/chips/lays/lays-paprika-500434/
-
-Lay's potato crisp in Open Food Facts record 8710398500434, tagged Belgium, the Netherlands. Ingredients are copied from that record.
-
-### Lay's Paprika Flavour 7006
-
-URL: https://worldofchips.com/chips/lays/paprika-flavour-507006/
-
-Lay's potato crisp in Open Food Facts record 8710398507006, tagged Belgium, France, the Netherlands. Ingredients are copied from that record.
+Lay's Paprika is a potato chip recorded as sold in Netherlands. Ingredients, pack size and sources are listed on this page.
 
 ### Lay's MAX PAPRIKA FLAVOUR
 
 URL: https://worldofchips.com/chips/lays/max-paprika-flavour/
 
-Lay's potato crisp in Open Food Facts record 8710398524195, tagged the Netherlands. Ingredients are copied from that record.
-
-### Lay's Paprika chips
-
-URL: https://worldofchips.com/chips/lays/paprika-chips-525918/
-
-Lay's potato crisp in Open Food Facts record 8710398525918, tagged Belgium, the Netherlands. Ingredients are copied from that record.
-
-### Lay's Paprika Flavour
-
-URL: https://worldofchips.com/chips/lays/paprika-flavour-528889/
-
-Lay's potato crisp in Open Food Facts record 8710398528889, tagged the Netherlands. Ingredients are copied from that record.
+Lay's MAX PAPRIKA FLAVOUR is a potato chip recorded as sold in Netherlands. Ingredients, pack size and sources are listed on this page.
 
 ### Lay's Max Flamin Hot
 
 URL: https://worldofchips.com/chips/lays/max-flamin-hot/
 
-Lay's potato crisp in Open Food Facts record 8710398530097, tagged the Netherlands. Ingredients are copied from that record.
+Lay's Max Flamin Hot is a potato chip recorded as sold in Netherlands. Ingredients, pack size and sources are listed on this page.
 
 ### 1de Beste Paprika ribbelchips
 
 URL: https://worldofchips.com/chips/1de-beste/paprika-ribbelchips/
 
-1de Beste potato crisp in Open Food Facts record 8710871355124, tagged the Netherlands. Ingredients are copied from that record.
-
-### Kettle Honey Barbecue
-
-URL: https://worldofchips.com/chips/kettle/honey-barbecue/
-
-Kettle potato crisp in Open Food Facts record 8718781203375, tagged the Netherlands. Ingredients are copied from that record.
+1de Beste Paprika ribbelchips is a potato chip recorded as sold in Netherlands. Ingredients, pack size and sources are listed on this page.
 
 ### Albert Heijn Minifriet paprika
 
 URL: https://worldofchips.com/chips/albert-heijn/minifriet-paprika/
 
-Albert Heijn potato crisp in Open Food Facts record 8718906948655, tagged the Netherlands. Ingredients are copied from that record.
+Albert Heijn Minifriet paprika is a potato chip recorded as sold in Netherlands. Ingredients, pack size and sources are listed on this page.
 
 ### Albert Heijn AH Ribbelchips paprika
 
 URL: https://worldofchips.com/chips/albert-heijn/ah-ribbelchips-paprika/
 
-Albert Heijn potato crisp in Open Food Facts record 8718906948730, tagged the Netherlands. Ingredients are copied from that record.
+Albert Heijn AH Ribbelchips paprika is a potato chip recorded as sold in Netherlands. Ingredients, pack size and sources are listed on this page.
 
 ### Epixs Paprika Flavoured Chips
 
 URL: https://worldofchips.com/chips/epixs/paprika-flavoured-chips/
 
-Epixs potato crisp in Open Food Facts record 8718989031183, tagged the Netherlands. Ingredients are copied from that record.
-
-### Albert Heijn Ribbel chips paprika
-
-URL: https://worldofchips.com/chips/albert-heijn/ribbel-chips-paprika/
-
-Albert Heijn potato crisp in Open Food Facts record 8719587110720, tagged the Netherlands. Ingredients are copied from that record.
+Epixs Paprika Flavoured Chips is a potato chip recorded as sold in Netherlands. Ingredients, pack size and sources are listed on this page.
 
 ### Lay's Lays wavy texts bbq
 
 URL: https://worldofchips.com/chips/lays/lays-wavy-texts-bbq/
 
-Lay's potato crisp in Open Food Facts record 8964002346677, tagged the United Kingdom. Ingredients are copied from that record.
+Lay's Lays wavy texts bbq is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 
 ### Chio Popchips paprika
 
 URL: https://worldofchips.com/chips/chio/popchips-paprika/
 
-Chio potato crisp in Open Food Facts record 9000159161660, tagged the Netherlands. Ingredients are copied from that record.
+Chio Popchips paprika is a potato chip recorded as sold in Netherlands. Ingredients, pack size and sources are listed on this page.
 
-### Pringles Original Stacked Chips
+### Pringles Original
 
 URL: https://worldofchips.com/chips/pringles/original/
 
-Pringles Original is the stacked potato crisp. This record does not copy any price from the Pringles Index. Ingredients are from one Open Food Facts barcode.
+Pringles Original is a stacked potato chip recorded as sold in United States, Bolivia. Ingredients, pack size and sources are listed on this page.
 
-### Ruffles Original Ridged Chips
+### Ruffles Original
 
 URL: https://worldofchips.com/chips/ruffles/original/
 
-Ruffles Original is Frito-Lay's ridged potato chip. The ingredient line is from one US barcode, and a second barcode in the same export gives a 28.3 g pack.
+Ruffles Original is a ridged potato chip recorded as sold in United States. Ingredients, pack size and sources are listed on this page.
 
-### Walkers Salt & Vinegar Crisps
+### Walkers Salt & Vinegar
 
 URL: https://worldofchips.com/chips/walkers/salt-and-vinegar/
 
-Walkers Salt & Vinegar is one of the brand's main crisp flavours, introduced in 1967. The ingredient line below is the Open Food Facts text for one UK barcode.
+Walkers Salt & Vinegar is a potato chip recorded as sold in United Kingdom. Ingredients, pack size and sources are listed on this page.
 

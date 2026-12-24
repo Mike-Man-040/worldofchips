@@ -65,7 +65,7 @@ The builder scores 0–100. Heat and price are not scored: null is the right val
 | Credited image | 6 |
 | A where-to-buy row | 4 |
 
-**Indexing rule, approved 16 November 2026.** A public product page is indexable only when completeness is **60 or more** and `ingredients_text` is present. Otherwise it is noindex. Both conditions are required. Sabritas American Brisket, Takis Fuego and Doritos Nacho Cheese score 60 and have no ingredient text, so their pages stay noindex. Korean nutrient rows have no ingredient text, so they stay noindex as well.
+**Indexing rule, approved 16 November 2026.** A public product page is indexable only when completeness is **60 or more** and `ingredients_text` is present. Otherwise it is noindex. Near-duplicate product URLs stay published: one canonical page can stay indexable, and the others are noindex with their canonical pointing at that page. `/brands/marks-and-spencers/` stays live, noindex, and canonical to `/brands/marks-and-spencer/`. Both conditions are required. Sabritas American Brisket, Takis Fuego and Doritos Nacho Cheese score 60 and have no ingredient text, so their pages stay noindex. Korean nutrient rows have no ingredient text, so they stay noindex as well.
 
 ## Open data
 
