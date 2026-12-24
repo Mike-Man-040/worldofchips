@@ -617,6 +617,49 @@ def check_chip_db(problems):
     home_nav = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read().split("<!-- SITE-NAV:START", 1)[1].split("<!-- SITE-NAV:END -->", 1)[0]
     if "christmas-chip-gifts-2026" in home_nav or "christmas-snack-box-comparison-2026" in home_nav:
         problems.append("site nav still links the Christmas pages")
+    new_guides = (
+        "best-chips-for-dipping",
+        "chip-gift-baskets",
+        "korean-snack-box",
+        "lays-flavours-around-the-world",
+        "takis-flavours-ranked",
+    )
+    sitemap_locs = set(re.findall(r"<loc>(.*?)</loc>", open(os.path.join(ROOT, "sitemap.xml"), encoding="utf-8").read()))
+    llms_txt = open(os.path.join(ROOT, "llms.txt"), encoding="utf-8").read() if os.path.isfile(os.path.join(ROOT, "llms.txt")) else ""
+    for slug in new_guides:
+        page = os.path.join(ROOT, slug, "index.html")
+        if not os.path.isfile(page):
+            problems.append(f"{slug}/index.html is missing")
+            continue
+        html = open(page, encoding="utf-8").read()
+        if "<!-- SITE-NAV:START" not in html:
+            problems.append(f"{slug}: missing site nav")
+            continue
+        nav = html.split("<!-- SITE-NAV:START", 1)[1].split("<!-- SITE-NAV:END -->", 1)[0]
+        if "christmas-chip-gifts-2026" in nav or "christmas-snack-box-comparison-2026" in nav:
+            problems.append(f"{slug}: site nav still links the Christmas pages")
+        if f"{SITE}/{slug}/" not in sitemap_locs:
+            problems.append(f"sitemap.xml does not list /{slug}/")
+        if f"({SITE}/{slug}/)" not in llms_txt:
+            problems.append(f"llms.txt does not link https://worldofchips.com/{slug}/")
+        body = html.split("<!-- SITE-NAV:END -->", 1)[-1]
+        snack_at = min((body.find(marker) for marker in ('id="snack-box"', 'id="universal-yums"', 'id="daebak"', 'id="gift-cta"') if marker in body), default=-1)
+        amazon_at = body.find("amazon.com")
+        if amazon_at >= 0 and (snack_at < 0 or snack_at > amazon_at):
+            problems.append(f"{slug}: snack-box CTA must sit above the first Amazon link")
+    stale_nav = []
+    for path in glob.glob(os.path.join(ROOT, "**", "index.html"), recursive=True):
+        rel = os.path.relpath(path, ROOT).replace(os.sep, "/")
+        if rel.startswith("pringles-index/"):
+            continue
+        html = open(path, encoding="utf-8").read()
+        if "<!-- SITE-NAV:START" not in html:
+            continue
+        nav = html.split("<!-- SITE-NAV:START", 1)[1].split("<!-- SITE-NAV:END -->", 1)[0]
+        if "christmas-chip-gifts-2026" in nav or "christmas-snack-box-comparison-2026" in nav:
+            stale_nav.append(rel)
+    if stale_nav:
+        problems.append(f"Christmas links remain in site nav on {len(stale_nav)} pages, e.g. {stale_nav[0]}")
     credit = "Source: Ministry of Food and Drug Safety (식품의약품안전처), processed food nutrient database"
     mfds_url = "https://various.foodsafetykorea.go.kr/nutrient/general/down/list.do"
     korea = open(os.path.join(ROOT, "south-korea", "index.html"), encoding="utf-8").read()
