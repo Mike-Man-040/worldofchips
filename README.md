@@ -2,6 +2,14 @@
 
 Static site for https://worldofchips.com (served as plain files, no build step on the host).
 
+The live host is DigitalOcean App Platform behind Cloudflare. App Platform serves `/united-states`, `/united-states/` and `/united-states/index.html` as 200 and has no wildcard trailing-slash redirect. Do not change DNS. Add Cloudflare Redirect Rules (preserve query string, 301):
+
+1. `/index.html` → `/`, and `/*/index.html` → the folder URL with a trailing slash.
+2. Paths that do not end in `/` and do not contain a `.` → the same path with `/` appended. Leave `/` unchanged.
+3. After the duplicate-page change is live, 301 each noindex duplicate product URL to its canonical product URL, and `/brands/marks-and-spencers/` to `/brands/marks-and-spencer/`.
+
+`https://www.worldofchips.com` currently fails TLS because the certificate covers only the apex. Add `www` as a hostname on the same Cloudflare zone and DigitalOcean app, issue a certificate that includes `www.worldofchips.com`, and 301 `www` to `https://worldofchips.com`. Do not change DNS for this.
+
 ## Country pages
 
 Every country has a static, crawlable page at `/<slug>/` (e.g. `/japan/`, `/south-korea/`).

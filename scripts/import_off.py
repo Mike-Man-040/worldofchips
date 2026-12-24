@@ -422,12 +422,26 @@ def off_image(file_key, wh, alt, credit, code):
     }
 
 
-def make_title(brand, name, code, used):
-    b = "" if not brand or DIETARY.search(brand) else brand
+def clean_product_head(brand, name):
+    b = "" if not brand or DIETARY.search(brand) else collapse(brand)
     n = safe_text(name)
-    head = collapse(f"{b} {n}")
-    if len(head) < 2:
-        head = f"Potato crisp {code[-6:]}"
+    n = re.sub(r"\b\d{8,14}\b", " ", n)
+    n = re.sub(r"\s+\d{4}$", "", n)
+    n = collapse(n)
+    if b and n.lower().startswith(b.lower() + " "):
+        head = n
+    elif b and n.lower() == b.lower():
+        head = b
+    else:
+        head = collapse(f"{b} {n}")
+    head = re.sub(r"\b(\S+)(\s+\1\b)+", r"\1", head, flags=re.I)
+    if len(head) < 2 or re.fullmatch(r"(?i)potato crisps?", head):
+        head = collapse(f"{b} potato crisp") if b else "Potato crisp"
+    return head
+
+
+def make_title(brand, name, code, used):
+    head = clean_product_head(brand, name)
     room = 65 - len(TITLE_SUFFIX)
 
     def clip(h):
@@ -440,25 +454,25 @@ def make_title(brand, name, code, used):
     ntry = 0
     while title in used:
         ntry += 1
-        title = clip(f"{head} {code[-4:]}{'' if ntry == 1 else '-' + str(ntry)}")
+        title = clip(f"{head} {ntry + 1}")
         if ntry > 30:
-            title = clip(f"Potato crisp {code}")
+            title = clip(f"{head} pack")
             break
     used.add(title)
     return title
 
 
-def make_description(brand, countries, code):
+def make_description(brand, countries, code, name=""):
     b = "" if not brand or DIETARY.search(brand) else brand
     names = [COUNTRY_NAMES.get(c, c.replace("-", " ")) for c in countries[:3]]
     places = ", ".join(names) if names else "a listed country"
     if len(countries) > 3:
         places += f" and {len(countries) - 3} more"
-    lead = f"{b} potato crisp" if b else "Potato crisp"
-    text = f"{lead} in Open Food Facts record {code}, tagged {places}. Ingredients are copied from that record."
+    lead = clean_product_head(brand, name) if name else (f"{b} potato crisp" if b else "Potato crisp")
+    text = f"{lead}, recorded as sold in {places}. Ingredients, pack size and sources are listed on this page."
     text = collapse(text)
     if len(text) > 200 or DIETARY.search(text):
-        text = f"Potato crisp in Open Food Facts record {code}. Ingredients are copied from that record."
+        text = f"Potato crisp recorded as sold in {places}. Ingredients, pack size and sources are listed on this page."
     if len(text) < 40:
         text += " Check the pack; recipes change."
     return text[:200]
@@ -607,7 +621,7 @@ def build_record(group, paths, titles, brand_names):
             break
     paths.add(path)
     title = make_title(brand if not DIETARY.search(brand) else "", name_local, code, titles)
-    description = make_description(brand, countries, code)
+    description = make_description(brand, countries, code, name_local)
     file_key = f"off-{code}"
     record = {
         "id": f"off-{code}",

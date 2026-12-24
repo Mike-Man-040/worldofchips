@@ -127,6 +127,7 @@ const HOLIDAY_SHIPPING = `
 const GUIDES = [
   {
     slug: 'best-japanese-chips',
+    snackLead: true,
     flag: '🇯🇵',
     crumb: 'Best Japanese Chips',
     h1: 'The Best Japanese Chips to Buy Online (2026 Guide)',
@@ -364,6 +365,7 @@ const GUIDES = [
   },
   {
     slug: 'best-international-chip-variety-packs',
+    snackLead: true,
     flag: '🌍',
     crumb: 'International Chip Variety Packs',
     h1: 'Best Place to Buy International-Flavor Potato Chips Online: Variety Packs & Samplers (2026)',

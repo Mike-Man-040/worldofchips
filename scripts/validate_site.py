@@ -474,6 +474,13 @@ def check_chip_db(problems):
             problems.append(f"chip-db: {pid} is in wave 1 but its page is not index, follow")
         if not indexed and 'content="noindex' not in page_html:
             problems.append(f"chip-db: {pid} is outside wave 1 but its page is indexable")
+        canon = f"{SITE}/chips/{p.get('brand_slug')}/{p.get('slug')}/"
+        if indexed and canon not in page_html:
+            problems.append(f"chip-db: {pid} indexable page must keep its own canonical")
+        if not indexed:
+            m = re.search(r'<link rel="canonical" href="([^"]+)"', page_html)
+            if not m:
+                problems.append(f"chip-db: {pid} missing canonical")
         if indexed:
             indexable_products.append(p)
     if len(indexable_products) > int(data.get("wave_size") or 0):
@@ -481,7 +488,7 @@ def check_chip_db(problems):
     brand_counts = {}
     for p in indexable_products:
         brand_counts[p.get("brand_slug")] = brand_counts.get(p.get("brand_slug"), 0) + 1
-    indexable_brands = {b for b, n in brand_counts.items() if n >= 3}
+    indexable_brands = {b for b, n in brand_counts.items() if n >= 3 and b != "marks-and-spencers"}
     chip_sm = ET.parse(os.path.join(ROOT, "sitemap-chips.xml")).getroot()
     ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
     locs = {e.text for e in chip_sm.findall("s:url/s:loc", ns)}
@@ -592,6 +599,24 @@ def check_chip_db(problems):
         html = open(page, encoding="utf-8").read()
         if 'content="noindex' in html:
             problems.append(f"brands/{slug}/index.html: brand with an indexable product must be indexable")
+    alias_brand = os.path.join(ROOT, "brands", "marks-and-spencers", "index.html")
+    if os.path.isfile(alias_brand):
+        html = open(alias_brand, encoding="utf-8").read()
+        if 'content="noindex' not in html:
+            problems.append("brands/marks-and-spencers/: duplicate brand hub must be noindex")
+        if 'https://worldofchips.com/brands/marks-and-spencer/' not in html:
+            problems.append("brands/marks-and-spencers/: canonical must point at /brands/marks-and-spencer/")
+    chips_hub = open(os.path.join(ROOT, "chips", "index.html"), encoding="utf-8").read()
+    missing_hub = []
+    for p in indexable_products:
+        href = f"/chips/{p.get('brand_slug')}/{p.get('slug')}/"
+        if f'href="{href}"' not in chips_hub:
+            missing_hub.append(href)
+    if missing_hub:
+        problems.append(f"chips/index.html: {len(missing_hub)} indexable product pages are not linked in HTML, e.g. {missing_hub[0]}")
+    home_nav = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read().split("<!-- SITE-NAV:START", 1)[1].split("<!-- SITE-NAV:END -->", 1)[0]
+    if "christmas-chip-gifts-2026" in home_nav or "christmas-snack-box-comparison-2026" in home_nav:
+        problems.append("site nav still links the Christmas pages")
     credit = "Source: Ministry of Food and Drug Safety (식품의약품안전처), processed food nutrient database"
     mfds_url = "https://various.foodsafetykorea.go.kr/nutrient/general/down/list.do"
     korea = open(os.path.join(ROOT, "south-korea", "index.html"), encoding="utf-8").read()
