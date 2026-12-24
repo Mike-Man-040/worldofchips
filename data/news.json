@@ -1,5 +1,54 @@
 [
   {
+    "id": "pringles-uk-festive-range-personalised-tubes-2026",
+    "date": "2026-12-21",
+    "title": "Pringles Launches Mystery Santa’s Secret Flavour and Personalised Tubes in the UK",
+    "summary": "Talking Retail reports that Pringles has rolled out its UK festive line-up, led by Limited Edition Santa’s Secret Flavour alongside returning favourites Pigs in Blankets and Baked Cheese Garlic & Herbs in 165 g tubes. The brand has also introduced its first-ever personalised tubes featuring common UK names and labels such as Mum, Bestie and Nan across four core flavours.",
+    "category": "New Flavor",
+    "country": "united-kingdom",
+    "source_name": "Talking Retail",
+    "source_url": "https://www.talkingretail.com/products-news/crisps-snacks/pringles-targets-independent-retailers-with-seasonal-range-21-12-2026/"
+  },
+  {
+    "id": "lays-southeast-asia-lunar-new-year-roast-goose-abalone-2026",
+    "date": "2026-12-19",
+    "title": "Lay’s Introduces Roasted Goose and Abalone Lunar New Year Chips in Southeast Asia",
+    "summary": "Mini Me Insights reports that PepsiCo Malaysia has introduced two limited-edition Lay’s potato chip flavours imported from Hong Kong for Lunar New Year: Prosperity Roasted Goose and Prosperity Abalone. Inspired by festive Chinese dining dishes, the chips come in blue-and-gold and red-and-gold packaging and are also on sale in Singapore and the Philippines.",
+    "category": "New Flavor",
+    "source_name": "Mini Me Insights",
+    "source_url": "https://www.minimeinsights.com/2026/12/19/lays-introduces-imported-lunar-new-year-inspired-potato-chips-in-southeast-asia/"
+  },
+  {
+    "id": "pladis-uk-jacobs-cracker-crisps-undeclared-milk-recall-2026",
+    "date": "2026-12-18",
+    "title": "Pladis Expands UK Snack Recall to Jacob’s Cracker Crisps Over Undeclared Milk",
+    "summary": "The UK Food Standards Agency has issued an updated allergy alert after Pladis expanded its recall to cover four more snack lines over undeclared milk, including 150 g packs of Jacob’s Cracker Crisps Sea Salt & Balsamic Vinegar (best before 1 May and 29 May 2027). Some packets may have been filled with the wrong milk-containing product.",
+    "category": "Safety Recall",
+    "country": "united-kingdom",
+    "source_name": "Food Standards Agency",
+    "source_url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-56-2026-update-1"
+  },
+  {
+    "id": "mars-14b-snacks-investment-pringles-expansion-2026",
+    "date": "2026-12-11",
+    "title": "Mars Plans $14 Billion Five-Year Snack Push as It Expands Pringles Production",
+    "summary": "In a Forbes interview marking one year since Mars closed its $35.9 billion acquisition of Kellanova, Mars Snacking president Andrew Clarke said the company plans to invest another $14 billion in snacks over five years. Pringles—a $3 billion global brand sold in over 200 flavours—is a core growth pillar, with Mars recently adding a second production line at its Thailand plant.",
+    "category": "Investment",
+    "country": "united-states",
+    "source_name": "Forbes",
+    "source_url": "https://www.forbes.com/sites/chloesorvino/2026/12/11/why-the-mms-family-spent-36-billion-on-pringles-cheez-it-pop-tarts-and-more/"
+  },
+  {
+    "id": "calbee-european-distribution-asia-express-food-2026",
+    "date": "2026-12-10",
+    "title": "Calbee Signs First European Distribution Deal to Expand Potato Chips Across the EU",
+    "summary": "Just Food reports that Japanese snack maker Calbee has signed its first European distribution agreement for Calbee UK, partnering with Netherlands-based Asia Express Food. The distributor will promote Calbee’s potato chips and Kappa Ebisen shrimp snacks to Asian-food stockists across the EU and mainstream grocery retailers in France, Germany and Benelux as Calbee targets global expansion by 2035.",
+    "category": "Industry",
+    "country": "japan",
+    "source_name": "Just Food",
+    "source_url": "https://www.just-food.com/news/calbee-embarks-on-european-push/"
+  },
+  {
     "id": "walkers-do-us-a-flavour-2026-salt-pepper-chicken-winner",
     "date": "2026-12-10",
     "title": "Walkers Makes Do Us A Flavour Winner Salt & Pepper Chicken a Permanent Crisp",
