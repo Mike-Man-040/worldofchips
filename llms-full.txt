@@ -1174,6 +1174,30 @@ A: Pringles cans differ by market, from about 102 g in parts of Asia to 165 g in
 **Q: How reliable is the Pringles Index?**
 A: It uses one main source per country at one point in time, a snapshot rather than an average. Low-confidence rows (ranges, marketplace or undated prices) are marked with an asterisk and can be hidden.
 
+### Global Chip Price Report 2027: 11 Countries
+
+URL: https://worldofchips.com/global-chip-price-report-2027/
+
+We verified 66 supermarket prices across 11 countries—comparing mainstream, store-brand and kettle chips per 100g and against local median daily wages.
+
+**Q: Where are mainstream potato chips most expensive?**
+A: In this December 2026 snapshot, the United Kingdom and the United States tie at $1.98 per 100g. That is more than double Sweden at $0.97 per 100g.
+
+**Q: Where is the 3-tier chip basket cheapest?**
+A: Sweden, at $0.97 / €0.91 per 100g, followed by Canada ($1.02 / €0.96) and France ($1.11 / €1.04).
+
+**Q: What is the brand tax in this report?**
+A: The brand tax is how much more the mainstream best-seller costs per 100g than the store-brand average. It runs from +12% in Sweden to +183% in the Netherlands.
+
+**Q: Where do chips take the largest share of a day’s wage?**
+A: Japan: 100g of mainstream Calbee Usu-shio takes 1.76% of a median daily wage. Spain is next at 1.25%. Italy uses a labelled average wage because no comparable national median is published.
+
+**Q: How does this differ from the Pringles Index?**
+A: The Pringles Index compares one can of Pringles Original in 30 countries. This report compares a 3-tier sliced potato chip basket in 11 countries. The two studies sit side by side; neither replaces the other.
+
+**Q: Why were Mexico, India, Brazil, South Africa and South Korea left out?**
+A: Each failed the two-source, three-tier rule: a missing store-brand or kettle pair, blocked retailer pages, or no comparable supermarket own-brand sliced plain chip.
+
 ### Chip Shrinkflation Tracker
 
 URL: https://worldofchips.com/shrinkflation/

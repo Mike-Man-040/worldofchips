@@ -10,6 +10,7 @@ import { ingredientStudy, MEASURES as STUDY_MEASURES } from './ingredient_study.
 import fs from 'node:fs';
 import path from 'node:path';
 import pringlesPage from './pringles_page.mjs';
+import priceReportPage from './price_report_2027.mjs';
 
 const WP = (t) => `https://en.wikipedia.org/wiki/${t}`;
 const FOOD52 = 'https://food52.com/recipes/18123-homemade-potato-chips';
@@ -897,5 +898,5 @@ var m=location.search.match(/[?&]r=([a-z-]+)/);if(m)show(m[1],false);})();`;
     sources: [],
     related: [['which-chip-are-you', '❓ Chip quiz'], ['pringles-index', '📊 Pringles Index'], ['flavors', '🌍 Chip flavours'], ['whats-in-a-bag-of-chips', '🧪 What’s in a bag?']],
   };
-  return [...hubAndRecipe, ...cluster.map((g) => ({ ...CK, ...g })), spice, superBowlPage({ S, D, buy, esc }), pringlesFlavoursPage({ ROOT, S, buy }), flavorIndex, ...flavorPages, calendar, halloween, quiz, submit, pringlesPage({ esc, ROOT, CK }), shrink, study, parmesan, smoky, classroom].map((g) => ({ ...CK, ...g }));
+  return [...hubAndRecipe, ...cluster.map((g) => ({ ...CK, ...g })), spice, superBowlPage({ S, D, buy, esc }), pringlesFlavoursPage({ ROOT, S, buy }), flavorIndex, ...flavorPages, calendar, halloween, quiz, submit, pringlesPage({ esc, ROOT, CK }), priceReportPage({ esc, ROOT }), shrink, study, parmesan, smoky, classroom].map((g) => ({ ...CK, ...g }));
 }
