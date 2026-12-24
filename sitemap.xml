@@ -235,6 +235,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://worldofchips.com/global-chip-price-report-2027/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://worldofchips.com/shrinkflation/</loc>
     <lastmod>2026-10-27</lastmod>
     <changefreq>monthly</changefreq>
