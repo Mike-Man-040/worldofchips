@@ -30,6 +30,16 @@ export const DAEBAK_REL = 'sponsored nofollow noopener';
 // Paku Mystery Box affiliate link (code WORLD20: 20% off orders of $29.99+, once per customer).
 export const PAKU_URL = 'https://gopaku.com/WORLD20';
 export const PAKU_REL = 'sponsored nofollow noopener';
+// Box styled like the Daebak / Universal Yums boxes (.shop-top/.buy-btn-lg); place ABOVE Amazon picks.
+// Copy is limited to facts already on /snack-boxes/ and the Super Bowl page.
+export const pakuBox = (indent = '    ') => `
+${indent}<aside class="cp-section shop-top paku-top" id="paku" aria-labelledby="paku-top-title">
+${indent}  <h2 id="paku-top-title">🇯🇵 Japanese &amp; Taiwanese snack box: Paku</h2>
+${indent}  <p>Paku Mystery Box: full-size Japanese and Taiwanese snacks, $29.99, US only. Code WORLD20 takes 20% off orders of $29.99 or more, once per customer.</p>
+${indent}  <a href="${PAKU_URL}" target="_blank" rel="${PAKU_REL}" class="buy-btn buy-btn-lg" data-affiliate="paku">Build a Paku box &#8594;</a>
+${indent}  <p class="aff-disc">Affiliate link: World of Chips may earn a commission if you order, at no extra cost to you.</p>
+${indent}</aside>
+`;
 // Box styled like the "Shop on Amazon" / Universal Yums boxes (.shop-top/.buy-btn-lg); place ABOVE Amazon picks.
 export const daebakBox = (indent = '    ') => `
 ${indent}<aside class="cp-section shop-top daebak-top" id="daebak" aria-labelledby="daebak-top-title">
