@@ -17,7 +17,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
-import { retag, daebakBox, bolBox, snackBoxLead } from './affiliate_tags.mjs';
+import { retag, daebakBox, bolBox, snackBoxLead, pakuBox } from './affiliate_tags.mjs';
 import { xmasStrip, nextSteps } from './seasonal.mjs';
 import { PAGE_PHOTO, photoFor, photoFigure, ogPhoto, shareRow, PHOTO_CSS_LINK } from './photos.mjs';
 import { countryChipsSection } from './chip_links.mjs';
@@ -267,7 +267,7 @@ function buildFaq(x) {
 // High-traffic country pages: snack-box affiliate before any Amazon pick.
 // None of these countries is a documented Universal Yums "first box" (that list is Japan and
 // South Korea only). Canada is tailored because Universal Yums ships there.
-const SNACK_LEAD = new Set(['thailand', 'argentina', 'spain', 'canada', 'germany', 'new-zealand', 'netherlands', 'france', 'turkey', 'brazil']);
+const SNACK_LEAD = new Set(['thailand', 'argentina', 'spain', 'canada', 'germany', 'new-zealand', 'netherlands', 'france', 'turkey', 'brazil', 'united-states']);
 function snackLead(slug) {
   if (!SNACK_LEAD.has(slug)) return '';
   return snackBoxLead({ shipsToCanada: slug === 'canada', tone: slug === 'canada' ? 'canada' : 'country' });
@@ -303,6 +303,7 @@ function glanceBox(x) {
   const first = productFirst(csm[name] || defaultShop)[0];
   let buy;
   if (slug === 'south-korea') buy = '<a href="#daebak">Korean snack box and Amazon picks &#8595;</a>';
+  else if (slug === 'japan') buy = '<a href="#paku">Paku snack box and Amazon picks &#8595;</a>';
   else if (SNACK_LEAD.has(slug)) buy = '<a href="#snack-box">Snack box and Amazon picks &#8595;</a>';
   else buy = `<a href="${esc(retag(first.u, 'country'))}" target="_blank" rel="sponsored nofollow noopener">${esc(first.n)}</a> <span class="cp-glance-note">(${isSearch(first.u) ? 'Amazon search' : 'Amazon'})</span>`;
   const rows = [
@@ -527,7 +528,7 @@ ${siteNav}
   <div class="cp-body">
 ${xmasStrip()}${glanceBox(x)}    <p class="cp-intro">${esc(c.intro)}</p>
 ${photo ? photoFigure(photo, { eager: true }) : ''}
-${slug === 'south-korea' ? daebakBox() : ''}${snackLead(slug)}${buyBox(x)}${x.slug === 'netherlands' ? bolBox([{ n: 'Shop chips', q: 'chips' }, { n: 'Pringles', q: 'pringles' }, { n: "Lay's", q: 'lays chips' }, { n: 'Paprika chips', q: 'paprika chips' }]) + '\n' : ''}${quickFacts(x)}
+${slug === 'south-korea' ? daebakBox() : ''}${slug === 'japan' ? pakuBox() : ''}${snackLead(slug)}${buyBox(x)}${x.slug === 'netherlands' ? bolBox([{ n: 'Shop chips', q: 'chips' }, { n: 'Pringles', q: 'pringles' }, { n: "Lay's", q: 'lays chips' }, { n: 'Paprika chips', q: 'paprika chips' }]) + '\n' : ''}${quickFacts(x)}
     <div class="cp-stats">
 ${d.marketSize ? `      <div class="cp-stat"><div class="val">${esc(d.marketSize)}</div><div class="lbl">Market Size</div></div>\n` : ''}${d.perCapita ? `      <div class="cp-stat"><div class="val">${esc(d.perCapita)}</div><div class="lbl">Per Capita / Year</div></div>\n` : ''}      <div class="cp-stat"><div class="val">${esc(d.avgCost)}</div><div class="lbl">Avg. Bag Price</div></div>
       <div class="cp-stat"><div class="val">${esc(d.growth)}</div><div class="lbl">Annual Growth</div></div>

@@ -149,6 +149,16 @@ h1.hero-tagline{font-weight:700;letter-spacing:.01em}
   padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:56px;
 }
 .nav-logo{font-family:'Playfair Display',serif;color:var(--gold);font-size:1.2rem;font-weight:700;display:flex;align-items:center;gap:.5rem}
+.shop-top{background:var(--paper);border:2px solid var(--gold);border-radius:14px;padding:1.3rem 1.4rem;margin:1.2rem auto 1.6rem;text-align:center;box-shadow:0 6px 18px rgba(232,168,56,.18);max-width:760px}
+.shop-top h2{margin-bottom:.4rem}
+.shop-top p{margin:.3rem 0}
+.buy-btn{display:inline-flex;align-items:center;min-height:48px;background:var(--gold);color:#fff;font-weight:700;padding:.8rem 1.5rem;border-radius:999px;text-decoration:none;font-size:.98rem}
+.buy-btn:hover{filter:brightness(1.08)}
+.buy-btn.buy-btn-lg{justify-content:center;min-height:58px;font-size:1.15rem;padding:1rem 2.4rem;margin:.7rem 0 .4rem;box-shadow:0 4px 12px rgba(196,138,32,.35)}
+@media(max-width:600px){.buy-btn.buy-btn-lg{display:flex;width:100%}}
+.snack-more{margin:.7rem auto 0;max-width:34rem;text-align:left}
+.snack-more summary{cursor:pointer;font-weight:700;color:var(--brown)}
+.snack-more .buy-btn{margin-top:.35rem}
 .shop-top.yums-top{background:linear-gradient(180deg,#FFF9F0 0%,#F7EDD4 100%);border:1px solid #E4C98A;border-radius:18px;box-shadow:0 8px 22px rgba(196,138,32,.14)}
 .shop-top.yums-top h2{border-bottom:2px solid rgba(196,138,32,.4);padding-bottom:.35rem;margin-bottom:.55rem}
 .shop-top.yums-top>p:first-of-type{color:#3D2B0F;font-size:.98rem;line-height:1.55;max-width:38rem;margin-left:auto;margin-right:auto}

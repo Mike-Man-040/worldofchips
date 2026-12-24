@@ -18,7 +18,7 @@
 //         node scripts/build_guides.mjs --check   exit 1 if any output is out of date
 // build_country_pages.mjs, build_news.mjs and build_snack_boxes.mjs preserve these sitemap entries.
 
-import { DEFAULT_AMAZON_TAG, guideSection, retag, UNIVERSAL_YUMS_AWIN, AWIN_REL, yumsBox, daebakBox, snackBoxLead, DAEBAK_LINK, DAEBAK_REL, PAKU_URL, PAKU_REL, bolBox } from './affiliate_tags.mjs';
+import { DEFAULT_AMAZON_TAG, guideSection, retag, UNIVERSAL_YUMS_AWIN, AWIN_REL, yumsBox, daebakBox, snackBoxLead, DAEBAK_LINK, DAEBAK_REL, PAKU_URL, PAKU_REL, pakuBox, bolBox } from './affiliate_tags.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -129,6 +129,7 @@ const GUIDES = [
   {
     slug: 'best-japanese-chips',
     snackLead: true,
+    pakuTop: true,
     flag: '🇯🇵',
     crumb: 'Best Japanese Chips',
     h1: 'The Best Japanese Chips to Buy Online (2026 Guide)',
@@ -173,6 +174,7 @@ const GUIDES = [
   },
   {
     slug: 'where-to-buy-asian-chips-europe',
+    pakuTop: true,
     bol: [{ n: 'Takis', q: 'takis' }, { n: 'Japanese snacks', q: 'japanse snacks' }, { n: 'Korean snacks', q: 'koreaanse snacks' }, { n: 'Pringles', q: 'pringles' }],
     flag: '🇪🇺',
     crumb: 'Where to Buy in Europe',
@@ -382,7 +384,7 @@ const GUIDES = [
         ['Sabritas Chile Lim&#243;n Mix &amp; Takis Rolled Tortilla Variety Packs (Mexico)', 'PepsiCo Mexico&#8217;s Sabritas (founded in Mexico City in 1943) and Grupo Bimbo&#8217;s Barcel (creator of Takis in 1999) define Mexican <em>botana</em> snacking. Multi-bag packs let you sample Adobadas, Chile &amp; Lim&#243;n, Habanero and Takis Fuego (launched 2006) without buying full-size cases.', amazonSearch('sabritas variety pack mexican chips')],
         ['Walkers Classic British Crisps Variety Multipack (UK)', 'Founded in Leicester in 1948, Walkers is Britain&#8217;s biggest crisp brand. Variety multipacks bundle the classic UK pub and packed-lunch quartet &#8212; Cheese &amp; Onion (introduced in 1954), Salt &amp; Vinegar (1967), Ready Salted and Prawn Cocktail &#8212; in individual 25 g packets.', amazonSearch('walkers crisps variety pack uk')],
         ['German &amp; European Paprika Chip Bundles (funny-frisch, Lorenz Crunchips &amp; Chio)', 'Paprika is the default chip flavour across Germany, the Netherlands and Central Europe: Germans bought 95.7 million kg of potato chips in 2024 and nearly half were paprika. Multi-packs of funny-frisch Chipsfrisch ungarisch (since 1968), Lorenz Crunchips (1992) and Chio (1962) let you taste Europe&#8217;s smoky-sweet staple at home.', amazonSearch('german paprika potato chips funny frisch chio')],
-        ['Universal Yums &amp; One-Off World Snack Sampler Boxes', 'If you want a curated country-by-country box of sweet and savoury snacks (including regional chips and crackers) without committing to a recurring subscription on a separate website, look for single-purchase world snack boxes sold directly on Amazon.', amazonSearch('universal yums snack box')],
+        ['Universal Yums', 'Universal Yums sends sweet and savory snacks from a different country each month, plus a booklet with trivia and games. It ships to the US and Canada only, with free shipping in the contiguous US.', 'yums:'],
       ] },
     ],
     extra: `
@@ -1050,7 +1052,7 @@ function render(g) {
       <h2>${s.h2}</h2>${s.lead ? `
       <p>${s.lead}</p>` : ''}
       <ol class="gd-picks">
-        ${s.items.map(([n, d, h]) => `<li><strong>${n}</strong><p>${fill(d)}</p><p>${h.startsWith('dp:') ? `<a href="${esc(href(h))}" target="_blank" rel="sponsored nofollow noopener" class="buy-btn">Buy on Amazon &#8594;</a>` : amz(h, `Find ${n} on Amazon &#8594;`)}</p></li>`).join('\n        ')}
+        ${s.items.map(([n, d, h]) => `<li><strong>${n}</strong><p>${fill(d)}</p><p>${h.startsWith('dp:') ? `<a href="${esc(href(h))}" target="_blank" rel="sponsored nofollow noopener" class="buy-btn">Buy on Amazon &#8594;</a>` : h.startsWith('yums:') ? `<a href="${esc(UNIVERSAL_YUMS_AWIN)}" target="_blank" rel="${AWIN_REL}" class="buy-btn snack-yums" data-affiliate="universalyums">🌍 Open a Universal Yums box &#8594;</a>` : amz(h, `Find ${n} on Amazon &#8594;`)}</p></li>`).join('\n        ')}
       </ol>
       ${s.note === '' ? '' : '<p class="sb-muted">We link to Amazon searches where single import listings go in and out of stock often; pick a listing that shows as in stock and check the pack size.</p>'}
     </section>`);
@@ -1092,7 +1094,7 @@ ${PHOTO_CSS_LINK}
 .cp-intro-dark{color:var(--muted);max-width:640px;margin:1rem auto 0;font-size:.95rem}
 .cp-cta h2{font-family:'Playfair Display',serif;font-size:1.3rem;color:var(--brown);margin-bottom:.6rem}
 .sb-top-disc{margin:0 auto 2rem;padding-top:0;border-top:none}
-${g.shopTop || g.picksFirst || g.yumsTop || g.daebakTop || g.snackLead || g.snackCss || g.bol ? SHOP_TOP_CSS : ''}${g.snackLead || g.snackCss ? `.snack-more{margin:.7rem auto 0;max-width:34rem;text-align:left}
+${g.shopTop || g.picksFirst || g.yumsTop || g.daebakTop || g.pakuTop || g.snackLead || g.snackCss || g.bol ? SHOP_TOP_CSS : ''}${g.pakuTop ? '.paku-top a.buy-btn{color:#fff}\n' : ''}${g.slug === 'best-international-chip-variety-packs' ? '.gd-picks a.snack-yums{background:linear-gradient(180deg,#F8D78A 0%,#E8A838 46%,#D4922A 100%);color:#1A1108;font-weight:700}\n' : ''}${g.snackLead || g.snackCss ? `.snack-more{margin:.7rem auto 0;max-width:34rem;text-align:left}
 .snack-more summary{cursor:pointer;font-weight:700;color:var(--brown)}
 .snack-more .buy-btn{margin-top:.35rem}
 ` : ''}.gd-picks{margin:1rem 0 0 1.3rem}
@@ -1134,7 +1136,7 @@ ${siteNav}
 ${g.disc === false ? '' : `    <p class="aff-disc sb-top-disc">${DISCLOSURE}</p>`}
 
     <p class="cp-intro">${intro}</p>
-${g.afterIntro || ''}${photo ? photoFigure(photo, { eager: true }) : ''}${g.snackLead ? snackBoxLead({ tone: 'spice' }) : ''}${g.shopTop ? shopTop(g.shopTop) : ''}${g.yumsTop ? yumsBox() : ''}${g.daebakTop ? daebakBox() : ''}${early}${g.nlTop ? giftNewsletter() : ''}${/^(best-|where-to-buy-|spiciest-chips-you-can-buy$)/.test(g.slug) && g.slug !== 'best-chip-gift-boxes' && !/fryer|mandoline/.test(g.slug) ? GIFT_BANNER : ''}${fill(g.top || '')}${sections}${fill(g.body || '')}${g.bol ? bolBox(g.bol) : ''}${g.nlEarly ? '\n    ' + newsletterBlock('    ').replace('Get the monthly Chip Report', g.nlEarly) + '\n' : ''}${fill(g.extra || '')}
+${g.afterIntro || ''}${photo ? photoFigure(photo, { eager: true }) : ''}${g.snackLead ? snackBoxLead({ tone: 'spice' }) : ''}${g.shopTop ? shopTop(g.shopTop) : ''}${g.yumsTop ? yumsBox() : ''}${g.daebakTop ? daebakBox() : ''}${g.pakuTop ? pakuBox() : ''}${early}${g.nlTop ? giftNewsletter() : ''}${/^(best-|where-to-buy-|spiciest-chips-you-can-buy$)/.test(g.slug) && g.slug !== 'best-chip-gift-boxes' && !/fryer|mandoline/.test(g.slug) ? GIFT_BANNER : ''}${fill(g.top || '')}${sections}${fill(g.body || '')}${g.bol ? bolBox(g.bol) : ''}${g.nlEarly ? '\n    ' + newsletterBlock('    ').replace('Get the monthly Chip Report', g.nlEarly) + '\n' : ''}${fill(g.extra || '')}
 
 ${hasAuthor(g) ? authorBox : ''}    <section class="cp-section sb-faq" id="faq">
       <h2>FAQs</h2>
