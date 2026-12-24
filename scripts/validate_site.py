@@ -474,6 +474,13 @@ def check_chip_db(problems):
             problems.append(f"chip-db: {pid} is in wave 1 but its page is not index, follow")
         if not indexed and 'content="noindex' not in page_html:
             problems.append(f"chip-db: {pid} is outside wave 1 but its page is indexable")
+        canon = f"{SITE}/chips/{p.get('brand_slug')}/{p.get('slug')}/"
+        if indexed and canon not in page_html:
+            problems.append(f"chip-db: {pid} indexable page must keep its own canonical")
+        if not indexed:
+            m = re.search(r'<link rel="canonical" href="([^"]+)"', page_html)
+            if not m:
+                problems.append(f"chip-db: {pid} missing canonical")
         if indexed:
             indexable_products.append(p)
     if len(indexable_products) > int(data.get("wave_size") or 0):
@@ -481,7 +488,7 @@ def check_chip_db(problems):
     brand_counts = {}
     for p in indexable_products:
         brand_counts[p.get("brand_slug")] = brand_counts.get(p.get("brand_slug"), 0) + 1
-    indexable_brands = {b for b, n in brand_counts.items() if n >= 3}
+    indexable_brands = {b for b, n in brand_counts.items() if n >= 3 and b != "marks-and-spencers"}
     chip_sm = ET.parse(os.path.join(ROOT, "sitemap-chips.xml")).getroot()
     ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
     locs = {e.text for e in chip_sm.findall("s:url/s:loc", ns)}
@@ -592,6 +599,67 @@ def check_chip_db(problems):
         html = open(page, encoding="utf-8").read()
         if 'content="noindex' in html:
             problems.append(f"brands/{slug}/index.html: brand with an indexable product must be indexable")
+    alias_brand = os.path.join(ROOT, "brands", "marks-and-spencers", "index.html")
+    if os.path.isfile(alias_brand):
+        html = open(alias_brand, encoding="utf-8").read()
+        if 'content="noindex' not in html:
+            problems.append("brands/marks-and-spencers/: duplicate brand hub must be noindex")
+        if 'https://worldofchips.com/brands/marks-and-spencer/' not in html:
+            problems.append("brands/marks-and-spencers/: canonical must point at /brands/marks-and-spencer/")
+    chips_hub = open(os.path.join(ROOT, "chips", "index.html"), encoding="utf-8").read()
+    missing_hub = []
+    for p in indexable_products:
+        href = f"/chips/{p.get('brand_slug')}/{p.get('slug')}/"
+        if f'href="{href}"' not in chips_hub:
+            missing_hub.append(href)
+    if missing_hub:
+        problems.append(f"chips/index.html: {len(missing_hub)} indexable product pages are not linked in HTML, e.g. {missing_hub[0]}")
+    home_nav = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read().split("<!-- SITE-NAV:START", 1)[1].split("<!-- SITE-NAV:END -->", 1)[0]
+    if "christmas-chip-gifts-2026" in home_nav or "christmas-snack-box-comparison-2026" in home_nav:
+        problems.append("site nav still links the Christmas pages")
+    new_guides = (
+        "best-chips-for-dipping",
+        "chip-gift-baskets",
+        "korean-snack-box",
+        "lays-flavours-around-the-world",
+        "takis-flavours-ranked",
+    )
+    sitemap_locs = set(re.findall(r"<loc>(.*?)</loc>", open(os.path.join(ROOT, "sitemap.xml"), encoding="utf-8").read()))
+    llms_txt = open(os.path.join(ROOT, "llms.txt"), encoding="utf-8").read() if os.path.isfile(os.path.join(ROOT, "llms.txt")) else ""
+    for slug in new_guides:
+        page = os.path.join(ROOT, slug, "index.html")
+        if not os.path.isfile(page):
+            problems.append(f"{slug}/index.html is missing")
+            continue
+        html = open(page, encoding="utf-8").read()
+        if "<!-- SITE-NAV:START" not in html:
+            problems.append(f"{slug}: missing site nav")
+            continue
+        nav = html.split("<!-- SITE-NAV:START", 1)[1].split("<!-- SITE-NAV:END -->", 1)[0]
+        if "christmas-chip-gifts-2026" in nav or "christmas-snack-box-comparison-2026" in nav:
+            problems.append(f"{slug}: site nav still links the Christmas pages")
+        if f"{SITE}/{slug}/" not in sitemap_locs:
+            problems.append(f"sitemap.xml does not list /{slug}/")
+        if f"({SITE}/{slug}/)" not in llms_txt:
+            problems.append(f"llms.txt does not link https://worldofchips.com/{slug}/")
+        body = html.split("<!-- SITE-NAV:END -->", 1)[-1]
+        snack_at = min((body.find(marker) for marker in ('id="snack-box"', 'id="universal-yums"', 'id="daebak"', 'id="gift-cta"') if marker in body), default=-1)
+        amazon_at = body.find("amazon.com")
+        if amazon_at >= 0 and (snack_at < 0 or snack_at > amazon_at):
+            problems.append(f"{slug}: snack-box CTA must sit above the first Amazon link")
+    stale_nav = []
+    for path in glob.glob(os.path.join(ROOT, "**", "index.html"), recursive=True):
+        rel = os.path.relpath(path, ROOT).replace(os.sep, "/")
+        if rel.startswith("pringles-index/"):
+            continue
+        html = open(path, encoding="utf-8").read()
+        if "<!-- SITE-NAV:START" not in html:
+            continue
+        nav = html.split("<!-- SITE-NAV:START", 1)[1].split("<!-- SITE-NAV:END -->", 1)[0]
+        if "christmas-chip-gifts-2026" in nav or "christmas-snack-box-comparison-2026" in nav:
+            stale_nav.append(rel)
+    if stale_nav:
+        problems.append(f"Christmas links remain in site nav on {len(stale_nav)} pages, e.g. {stale_nav[0]}")
     credit = "Source: Ministry of Food and Drug Safety (식품의약품안전처), processed food nutrient database"
     mfds_url = "https://various.foodsafetykorea.go.kr/nutrient/general/down/list.do"
     korea = open(os.path.join(ROOT, "south-korea", "index.html"), encoding="utf-8").read()

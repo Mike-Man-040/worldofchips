@@ -842,9 +842,9 @@
       "completeness": 84,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0000200000296",
@@ -1331,7 +1331,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0000200004390",
@@ -3370,9 +3370,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-00051248",
@@ -5759,7 +5759,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0011110088840",
@@ -9455,7 +9455,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0011594271035",
@@ -10641,7 +10641,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0020685000294",
@@ -10824,7 +10824,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0020685000645",
@@ -10996,7 +10996,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0020685000744",
@@ -11529,7 +11529,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0020685001642",
@@ -12079,7 +12079,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0020685002298",
@@ -12251,7 +12251,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0020685002304",
@@ -12753,7 +12753,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0020685002694",
@@ -13426,7 +13426,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0020685003035",
@@ -13946,9 +13946,9 @@
       "completeness": 74,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0020685003172",
@@ -14438,7 +14438,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0020685003202",
@@ -14796,7 +14796,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0020685003387",
@@ -15511,7 +15511,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0021130401956",
@@ -16484,7 +16484,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0021908812427",
@@ -17879,7 +17879,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400001748",
@@ -18038,7 +18038,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400002264",
@@ -18362,9 +18362,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400003001",
@@ -18523,7 +18523,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400003919",
@@ -18682,7 +18682,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400008617",
@@ -18853,7 +18853,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400009973",
@@ -20003,7 +20003,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400017152",
@@ -20321,7 +20321,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400019927",
@@ -20480,7 +20480,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400019934",
@@ -20645,9 +20645,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400034005",
@@ -20965,7 +20965,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400043304",
@@ -21786,7 +21786,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400047012",
@@ -22456,7 +22456,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400069151",
@@ -23490,7 +23490,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400084468",
@@ -23821,7 +23821,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400090094",
@@ -23980,7 +23980,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400090162",
@@ -24304,9 +24304,9 @@
       "completeness": 84,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400090858",
@@ -24489,9 +24489,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400090889",
@@ -24656,9 +24656,9 @@
       "completeness": 84,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400091534",
@@ -25664,7 +25664,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400159388",
@@ -26991,7 +26991,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400175371",
@@ -27150,7 +27150,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400175395",
@@ -27309,7 +27309,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400175432",
@@ -27468,7 +27468,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400176224",
@@ -28130,7 +28130,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400189224",
@@ -28289,7 +28289,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400199148",
@@ -28467,9 +28467,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400199612",
@@ -28640,7 +28640,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400199636",
@@ -28799,7 +28799,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400199988",
@@ -28958,7 +28958,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400200592",
@@ -29136,9 +29136,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400200608",
@@ -29310,7 +29310,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400200684",
@@ -29628,7 +29628,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400201285",
@@ -30129,9 +30129,9 @@
       "completeness": 84,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400201322",
@@ -30608,7 +30608,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400239349",
@@ -31741,7 +31741,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400310444",
@@ -31900,7 +31900,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400310468",
@@ -32059,7 +32059,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400310505",
@@ -32218,7 +32218,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400310543",
@@ -32713,7 +32713,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400312837",
@@ -32872,7 +32872,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400323826",
@@ -33031,7 +33031,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400323857",
@@ -33190,7 +33190,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400323888",
@@ -33508,7 +33508,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400324205",
@@ -34144,7 +34144,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400324472",
@@ -34462,7 +34462,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400331760",
@@ -34780,7 +34780,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400355599",
@@ -35098,7 +35098,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400355629",
@@ -35257,7 +35257,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400355841",
@@ -35429,7 +35429,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400357265",
@@ -36065,7 +36065,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400372183",
@@ -36542,7 +36542,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400372985",
@@ -37035,7 +37035,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400377027",
@@ -37200,9 +37200,9 @@
       "completeness": 84,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400420532",
@@ -37361,7 +37361,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400420631",
@@ -37687,7 +37687,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400431439",
@@ -38013,7 +38013,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400441070",
@@ -38172,7 +38172,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400515887",
@@ -38820,7 +38820,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400517225",
@@ -39151,7 +39151,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400517744",
@@ -39310,7 +39310,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400575829",
@@ -39946,7 +39946,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400632423",
@@ -40105,7 +40105,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400632867",
@@ -40423,7 +40423,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400644327",
@@ -40582,7 +40582,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400645249",
@@ -40741,7 +40741,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400645492",
@@ -40912,7 +40912,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400655842",
@@ -41556,7 +41556,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400679114",
@@ -41919,9 +41919,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1"
     },
     {
       "id": "off-0028400686723",
@@ -42904,7 +42904,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400720205",
@@ -43381,7 +43381,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400734035",
@@ -43699,7 +43699,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400744508",
@@ -47213,7 +47213,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400769075",
@@ -47378,9 +47378,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400769228",
@@ -47558,9 +47558,9 @@
       "completeness": 84,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400769655",
@@ -47878,7 +47878,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400770088",
@@ -48384,7 +48384,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400770262",
@@ -48543,7 +48543,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0028400770699",
@@ -52466,7 +52466,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0033049001004",
@@ -56468,7 +56468,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0038000202278",
@@ -56845,7 +56845,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0038000249341",
@@ -58423,9 +58423,9 @@
       "completeness": 74,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0038000848940",
@@ -60232,7 +60232,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0041200104662",
@@ -60709,7 +60709,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0041200104938",
@@ -60868,7 +60868,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0041200104945",
@@ -61027,7 +61027,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0041220208111",
@@ -64914,7 +64914,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0041262271852",
@@ -66186,7 +66186,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0041262286641",
@@ -66523,9 +66523,9 @@
       "completeness": 84,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0041262286962",
@@ -68152,7 +68152,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0041633010905",
@@ -69157,7 +69157,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0041780000118",
@@ -69668,7 +69668,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0041780000415",
@@ -69827,7 +69827,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0041780001191",
@@ -70158,7 +70158,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0041780001795",
@@ -71310,7 +71310,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0041780271501",
@@ -72613,7 +72613,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0041780272065",
@@ -73270,7 +73270,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0041780352835",
@@ -78442,9 +78442,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0060410061039",
@@ -78809,9 +78809,9 @@
       "completeness": 84,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0060410085899",
@@ -83680,7 +83680,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0072600001732",
@@ -85317,7 +85317,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0072600031432",
@@ -85476,7 +85476,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0072600031531",
@@ -85826,9 +85826,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0072600031579",
@@ -86688,7 +86688,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0072600032873",
@@ -86847,7 +86847,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0072600033634",
@@ -87663,7 +87663,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0072600036628",
@@ -88677,7 +88677,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0072600083516",
@@ -89339,7 +89339,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0074690201290",
@@ -89498,7 +89498,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0074690205564",
@@ -89975,7 +89975,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0074690240282",
@@ -90134,7 +90134,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0074690240312",
@@ -90293,7 +90293,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0074690240664",
@@ -91101,7 +91101,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0074931131096",
@@ -98266,7 +98266,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0082666500803",
@@ -99888,7 +99888,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0083791010137",
@@ -101715,7 +101715,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0084000199988",
@@ -102645,7 +102645,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0084114030702",
@@ -102841,7 +102841,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0084114032164",
@@ -103621,7 +103621,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0084114033338",
@@ -104203,7 +104203,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0084114108142",
@@ -104374,7 +104374,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0084114108159",
@@ -104941,7 +104941,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0084114112729",
@@ -105296,7 +105296,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0084114113337",
@@ -106064,7 +106064,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0084114114495",
@@ -106249,7 +106249,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0084114115447",
@@ -106617,7 +106617,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0084114116321",
@@ -108269,7 +108269,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0084114123534",
@@ -108642,7 +108642,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0084114126566",
@@ -109882,7 +109882,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0084114901590",
@@ -110066,7 +110066,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0084114901903",
@@ -111083,7 +111083,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0084114902047",
@@ -111254,7 +111254,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0084114902061",
@@ -111769,7 +111769,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0084114902108",
@@ -112321,7 +112321,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0084114902153",
@@ -112505,7 +112505,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0084114902160",
@@ -112704,7 +112704,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0084114902245",
@@ -113048,7 +113048,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0084114902634",
@@ -113232,7 +113232,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0084114902801",
@@ -116528,9 +116528,9 @@
       "completeness": 84,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0096619615162",
@@ -118316,7 +118316,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0099482535421",
@@ -120751,7 +120751,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0194346266999",
@@ -123181,7 +123181,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-05100012",
@@ -123339,7 +123339,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0539866008085",
@@ -124006,7 +124006,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0614156000908",
@@ -124496,7 +124496,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0614156061503",
@@ -125145,7 +125145,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0614156061770",
@@ -125304,7 +125304,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0614156062036",
@@ -129207,7 +129207,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0708163115608",
@@ -130286,7 +130286,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0708163118555",
@@ -131359,7 +131359,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0708163123399",
@@ -132426,7 +132426,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0708163260995",
@@ -132786,9 +132786,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0708163261060",
@@ -134310,7 +134310,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0708163275647",
@@ -134988,7 +134988,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0713733466660",
@@ -139205,7 +139205,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0764218651262",
@@ -139561,7 +139561,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0767367008970",
@@ -140939,7 +140939,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0785654161108",
@@ -142743,7 +142743,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0810091780947",
@@ -144833,7 +144833,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0816346020141",
@@ -145004,7 +145004,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0816346020257",
@@ -145176,7 +145176,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0817703010317",
@@ -148587,7 +148587,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0850063756051",
@@ -149423,7 +149423,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0850668000443",
@@ -152133,7 +152133,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0851562007804",
@@ -152494,7 +152494,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-0851562007842",
@@ -158972,7 +158972,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-11583271",
@@ -159469,7 +159469,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-13917821",
@@ -159646,9 +159646,9 @@
       "completeness": 84,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-13918811",
@@ -165718,7 +165718,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-3497917001782",
@@ -177850,7 +177850,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-4088600195162",
@@ -180754,7 +180754,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-4099100032307",
@@ -181781,7 +181781,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-4099100066739",
@@ -182276,7 +182276,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-4099100066791",
@@ -182448,7 +182448,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-4099100066807",
@@ -182952,9 +182952,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-4099100142037",
@@ -186008,7 +186008,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-4690388124441",
@@ -193457,7 +193457,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5000119126115",
@@ -197495,9 +197495,9 @@
       "completeness": 84,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5000237117446",
@@ -197661,9 +197661,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5000237117460",
@@ -199929,9 +199929,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5000237129913",
@@ -200255,7 +200255,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5000237129975",
@@ -200758,7 +200758,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5000237130933",
@@ -202834,9 +202834,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5000237138564",
@@ -203166,9 +203166,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5000237138625",
@@ -205443,7 +205443,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5000328013329",
@@ -205601,7 +205601,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5000328013343",
@@ -205917,7 +205917,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5000328013602",
@@ -206247,9 +206247,9 @@
       "completeness": 84,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5000328013930",
@@ -207721,7 +207721,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5000328017891",
@@ -212050,7 +212050,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5000328035130",
@@ -212709,9 +212709,9 @@
       "completeness": 84,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5000328036588",
@@ -212869,7 +212869,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5000328037189",
@@ -213027,7 +213027,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5000328037523",
@@ -213198,7 +213198,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5000328037837",
@@ -213877,7 +213877,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5000328041803",
@@ -215628,9 +215628,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5000328196237",
@@ -215788,7 +215788,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5000328197364",
@@ -216819,9 +216819,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5000328207018",
@@ -216998,9 +216998,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5000328210513",
@@ -217480,9 +217480,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5000328270630",
@@ -217678,9 +217678,9 @@
       "completeness": 74,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5000328270715",
@@ -217844,9 +217844,9 @@
       "completeness": 84,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5000328270890",
@@ -218042,9 +218042,9 @@
       "completeness": 84,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5000328271095",
@@ -218208,9 +218208,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5000328328645",
@@ -218374,9 +218374,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5000328328812",
@@ -218706,9 +218706,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5000328329833",
@@ -219070,9 +219070,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5000328347790",
@@ -219238,7 +219238,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5000328366005",
@@ -219594,7 +219594,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5000328375373",
@@ -220103,7 +220103,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5000328376165",
@@ -220267,9 +220267,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5000328376240",
@@ -220806,9 +220806,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5000328397160",
@@ -221328,9 +221328,9 @@
       "completeness": 84,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5000328475905",
@@ -221494,9 +221494,9 @@
       "completeness": 84,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5000328490557",
@@ -221654,7 +221654,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5000328529233",
@@ -221837,9 +221837,9 @@
       "completeness": 74,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5000328530055",
@@ -222016,9 +222016,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5000328532905",
@@ -222364,9 +222364,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5000328533285",
@@ -222886,9 +222886,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5000328698823",
@@ -223065,9 +223065,9 @@
       "completeness": 84,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5000328787251",
@@ -224057,9 +224057,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5000328990231",
@@ -224223,9 +224223,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5000328992082",
@@ -224389,9 +224389,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5000358776508",
@@ -224573,9 +224573,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5000358939484",
@@ -224752,9 +224752,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5000436405719",
@@ -225847,7 +225847,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5010052115671",
@@ -227037,9 +227037,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5010251433644",
@@ -227216,9 +227216,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5010251597322",
@@ -227382,9 +227382,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5010251716617",
@@ -227724,9 +227724,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5010251903192",
@@ -228530,9 +228530,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5010525167633",
@@ -228872,9 +228872,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5010525167664",
@@ -229038,9 +229038,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5010525167671",
@@ -229222,9 +229222,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5010525167695",
@@ -229740,9 +229740,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5010525353418",
@@ -229906,9 +229906,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5011096015330",
@@ -230066,7 +230066,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5012159020957",
@@ -231244,9 +231244,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5016451062127",
@@ -232130,9 +232130,9 @@
       "completeness": 84,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5016451362203",
@@ -232491,9 +232491,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5016451761112",
@@ -233540,7 +233540,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5017764003135",
@@ -233885,9 +233885,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5017764003159",
@@ -234068,7 +234068,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5017764003920",
@@ -234747,7 +234747,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5017764004750",
@@ -234924,9 +234924,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5017764004880",
@@ -236077,9 +236077,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5017764112691",
@@ -236597,9 +236597,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5017764115005",
@@ -236812,7 +236812,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5017764115074",
@@ -237382,9 +237382,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5017764126100",
@@ -237925,7 +237925,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5017764130565",
@@ -238112,9 +238112,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5017764130787",
@@ -238302,7 +238302,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5017764430085",
@@ -238500,7 +238500,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5017764430092",
@@ -238671,7 +238671,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5017764901219",
@@ -238835,9 +238835,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5017764901226",
@@ -239519,9 +239519,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5026489479668",
@@ -239698,9 +239698,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5026489480527",
@@ -239864,9 +239864,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5027017267153",
@@ -241222,7 +241222,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5033060100156",
@@ -243326,9 +243326,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5034709005726",
@@ -243492,9 +243492,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5035336000054",
@@ -243697,7 +243697,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5035336000764",
@@ -243874,9 +243874,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5035336004021",
@@ -244040,9 +244040,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5039378002687",
@@ -244394,9 +244394,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5039378004384",
@@ -245042,9 +245042,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5039378004919",
@@ -245690,9 +245690,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5039378006906",
@@ -246034,7 +246034,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5050854989971",
@@ -246875,9 +246875,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5052320543052",
@@ -247041,9 +247041,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5052449638066",
@@ -247207,9 +247207,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5053947703836",
@@ -247391,9 +247391,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5053990149971",
@@ -248776,9 +248776,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5054070853917",
@@ -250153,9 +250153,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5057172182022",
@@ -250819,9 +250819,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5057172821273",
@@ -251321,7 +251321,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5057373749130",
@@ -251876,9 +251876,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5057545954591",
@@ -252218,9 +252218,9 @@
       "completeness": 78,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": false,
-      "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "wave_1": true,
+      "noindex": false,
+      "noindex_reason": ""
     },
     {
       "id": "off-5057753654696",
@@ -254405,7 +254405,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5060042640751",
@@ -260971,9 +260971,9 @@
       "completeness": 74,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5060356680009",
@@ -261714,7 +261714,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5060356680085",
@@ -262253,7 +262253,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5060356680375",
@@ -267443,9 +267443,9 @@
       "completeness": 84,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-51000009",
@@ -267622,9 +267622,9 @@
       "completeness": 84,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-51000012",
@@ -267801,9 +267801,9 @@
       "completeness": 84,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-51000015",
@@ -268311,7 +268311,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-51000638",
@@ -268488,9 +268488,9 @@
       "completeness": 84,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-51000640",
@@ -269018,9 +269018,9 @@
       "completeness": 74,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-51000648",
@@ -269708,7 +269708,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5202336027330",
@@ -270767,7 +270767,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5414359910500",
@@ -271333,9 +271333,9 @@
       "completeness": 74,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5414359911026",
@@ -272094,9 +272094,9 @@
       "completeness": 74,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5414359931758",
@@ -272656,7 +272656,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5414359962646",
@@ -274191,7 +274191,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-5900259099419",
@@ -279026,7 +279026,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-7500478007974",
@@ -279690,7 +279690,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-7500478030309",
@@ -280346,7 +280346,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-7500478044221",
@@ -282662,7 +282662,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-7501011115590",
@@ -283339,7 +283339,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-7501011133921",
@@ -286432,7 +286432,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-7802000009280",
@@ -290860,7 +290860,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-8710398159496",
@@ -291944,9 +291944,9 @@
       "completeness": 74,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-8710398500410",
@@ -292133,7 +292133,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-8710398500434",
@@ -292318,9 +292318,9 @@
       "completeness": 74,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-8710398502322",
@@ -292691,9 +292691,9 @@
       "completeness": 74,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-8710398513977",
@@ -293413,7 +293413,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-8710398524195",
@@ -294286,7 +294286,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-8710398524607",
@@ -294620,7 +294620,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-8710398524683",
@@ -295005,9 +295005,9 @@
       "completeness": 74,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-8710398525932",
@@ -295546,7 +295546,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-8710398526052",
@@ -295731,7 +295731,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-8710398526694",
@@ -295918,7 +295918,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-8710398526724",
@@ -296077,7 +296077,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-8710398527370",
@@ -296616,7 +296616,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-8710398528889",
@@ -296781,9 +296781,9 @@
       "completeness": 74,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-8710398529022",
@@ -296942,7 +296942,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-8710398530097",
@@ -297620,7 +297620,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-8710398532244",
@@ -298012,7 +298012,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-8710398532749",
@@ -298749,7 +298749,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-8710398602589",
@@ -299160,7 +299160,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-8710398604613",
@@ -304394,7 +304394,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-8718452498031",
@@ -304712,7 +304712,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-8718452836284",
@@ -305038,7 +305038,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-8718452908851",
@@ -306898,9 +306898,9 @@
       "completeness": 74,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-8718781203436",
@@ -307099,7 +307099,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-8718781203795",
@@ -310688,9 +310688,9 @@
       "completeness": 74,
       "ingredients_present": true,
       "public_indexable": true,
-      "wave_1": true,
-      "noindex": false,
-      "noindex_reason": ""
+      "wave_1": false,
+      "noindex": true,
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-8719587290224",
@@ -314791,7 +314791,7 @@
       "public_indexable": true,
       "wave_1": false,
       "noindex": true,
-      "noindex_reason": "not in release wave 1"
+      "noindex_reason": "not in release wave 1; duplicate of another product page"
     },
     {
       "id": "off-9817239006632",
