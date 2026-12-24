@@ -104,7 +104,7 @@ const BOXES = [
     shipEU: 'Yes', shipEUCost: 'from $6.99/box, VAT &amp; duties included', shipUS: '$4.99 (Original) / $9.99 (Deluxe)',
     inside: 'Daebak&#8217;s Korean snack box is called SnackFever: a surprise mix of what is trending in Seoul convenience stores, including jellies, chips and crackers, chocolate and candy. Daebak names Haitai Honey Butter Chips, Pepero, Choco Pie, Buldak noodles and Nongshim shrimp crackers as typical picks. Note that it is <strong>seasonal, not monthly</strong>: four boxes a year. Daebak also sells the Daebak Box ($50/$70), a mixed K-beauty, snack and lifestyle box.',
     shipping: 'Ships from Seoul to 100+ countries, and VAT and customs duties are included in the shipping fee, so nothing extra is due on delivery. Per-box rates for Original/Deluxe: France, Italy, Spain and Poland $6.99/$9.99; the Netherlands $8.99/$9.99; the UK $6.99/$13.99; Sweden, Denmark, Greece and others $8.99/$17.99; Austria, Belgium, Finland, Portugal and others $10.99/$19.99; US and Canada $4.99/$9.99. Rates for other countries (including Germany) are shown at checkout. The first box usually arrives within 15&#8211;20 days.',
-    bestFor: 'Korean snack fans, chip lovers, and European buyers who want a box with no surprise customs bill.',
+    bestFor: 'Korean snack fans, chip lovers, and European buyers who want a box with no surprise customs bill. See our <a href="/korean-snack-box/">Korean snack box guide</a>.',
     sources: ['https://daebak.co/', 'https://daebak.co/products/snackfever', 'https://daebak.co/pages/faq'],
   },
   {
@@ -268,7 +268,7 @@ const card = (b) => `<article class="sb-box" id="${b.id}">
     </article>`;
 
 const chipRank = [...BOXES].filter((b) => b.chipScore >= 2).sort((a, b) => b.chipScore - a.chipScore);
-const otherGuides = [['christmas-chip-gifts-2026', '🎄 Christmas chip gift guide'], ['christmas-snack-box-comparison-2026', '🎄 Christmas snack boxes compared'], ['best-chip-gift-boxes', '🎁 Chip gift boxes'], ['best-international-chip-variety-packs', '🌍 International chip variety packs'], ['best-japanese-chips', '🇯🇵 Best Japanese chips'], ['where-to-buy-asian-chips-europe', '🇪🇺 Buying in Europe'], ['japan', '🇯🇵 Japan'], ['south-korea', '🇰🇷 South Korea'], ['china', '🇨🇳 China'], ['thailand', '🇹🇭 Thailand'], ['indonesia', '🇮🇩 Indonesia']];
+const otherGuides = [['korean-snack-box', '🇰🇷 Korean snack boxes'], ['chip-gift-baskets', '🎁 Chip gift baskets'], ['best-chips-for-dipping', '🥣 Best chips for dipping'], ['christmas-chip-gifts-2026', '🎄 Christmas chip gift guide'], ['christmas-snack-box-comparison-2026', '🎄 Christmas snack boxes compared'], ['best-chip-gift-boxes', '🎁 Chip gift boxes'], ['best-international-chip-variety-packs', '🌍 International chip variety packs'], ['best-japanese-chips', '🇯🇵 Best Japanese chips'], ['where-to-buy-asian-chips-europe', '🇪🇺 Buying in Europe'], ['japan', '🇯🇵 Japan'], ['south-korea', '🇰🇷 South Korea'], ['china', '🇨🇳 China'], ['thailand', '🇹🇭 Thailand'], ['indonesia', '🇮🇩 Indonesia']];
 for (const [s] of otherGuides) if (!fs.existsSync(path.join(ROOT, s, 'index.html'))) throw new Error(`missing country page /${s}/`);
 
 const page = `<!DOCTYPE html>

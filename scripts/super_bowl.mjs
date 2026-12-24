@@ -82,6 +82,7 @@ export default function superBowlPage({ S, D, buy, esc }) {
       </table>
       </div>
       <p class="sb-muted">Order data: Instacart, 7&#8211;9 February 2025, via ${src(FW, 'Food &amp; Wine')} and ${src(INSTA, 'FOX 13')}. Tortilla chips rose 106% and potato chips 32%.</p>
+      <p>Choosing a bag for the dip bowl? See <a href="/best-chips-for-dipping/">best chips for dipping</a>.</p>
     </section>
 ${snackBoxLead({ tone: 'spice' })}
     <section class="cp-section" id="picks">
@@ -166,5 +167,5 @@ start();})();`;
     ],
     sourcesNote: 'World of Chips is not affiliated with the NFL. Checked on 22 December 2026',
     sources: [NFL, SI, SNAC, INSTA, FW, TT, LEMON, TICKETS],
-    related: [['spiciest-chips', '🌶️ Spice ladder'], ['united-states', '🇺🇸 American chips'], ['best-mexican-chips-to-buy-online', '🇲🇽 Mexican chips'], ['limited-edition-chips', '📅 Limited-edition drops'], ['snack-boxes', '🍱 Snack boxes']] };
+    related: [['best-chips-for-dipping', '🥣 Best chips for dipping'], ['spiciest-chips', '🌶️ Spice ladder'], ['united-states', '🇺🇸 American chips'], ['best-mexican-chips-to-buy-online', '🇲🇽 Mexican chips'], ['limited-edition-chips', '📅 Limited-edition drops'], ['snack-boxes', '🍱 Snack boxes']] };
 }
