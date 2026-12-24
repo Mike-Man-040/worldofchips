@@ -303,7 +303,7 @@ ${nextSteps([
       ['Are Takis hotter than Flamin&#8217; Hot chips?', 'Takis rates Fuego and Blue Heat as Extreme on its own Heat-O-Meter. Neither brand names its pepper or publishes a scale, so ranking Takis above Ruffles Flamin&#8217; Hot is our editorial estimate, not a lab measurement.'],
     ],
     sources: [WP('One_Chip_Challenge'), WP('Carolina_Reaper'), WP('Bhut_jolokia'), WP('Habanero'), WP('Jalape%C3%B1o'), WP('Trinidad_moruga_scorpion')],
-    related: [['spiciest-chips-you-can-buy', '🌶️ Spicy chips to buy online'], ['flavors/flamin-hot', '🔥 Flamin\u2019 Hot history'], ['mexico', '🇲🇽 Mexico'], ['which-chip-are-you', '❓ Which country\u2019s chip are you?']] };
+    related: [['takis-flavours-ranked', '🌶️ Takis flavours ranked by heat'], ['spiciest-chips-you-can-buy', '🌶️ Spicy chips to buy online'], ['flavors/flamin-hot', '🔥 Flamin\u2019 Hot history'], ['mexico', '🇲🇽 Mexico'], ['which-chip-are-you', '❓ Which country\u2019s chip are you?']] };
 
   // ---------- flavour pages ----------
   const F = [
@@ -381,7 +381,7 @@ ${nextSteps([
       [`Where can I buy ${plain(f.n).toLowerCase()} chips?`, `In shops in ${f.countries.map(([, l]) => l.replace(/^\S+\s/, '')).join(', ')}, and online through importers and Amazon sellers. Stock changes often, so check the pack size and seller before ordering.`],
     ],
     sources: f.src,
-    related: [['flavors', '🌍 All chip flavours'], ...F.filter((x) => x.s !== f.s).slice(0, 3).map((x) => [`flavors/${x.s}`, `${x.flag} ${plain(x.n)}`])],
+    related: [['flavors', '🌍 All chip flavours'], ...(f.s === 'sour-cream-and-onion' ? [['best-chips-for-dipping', '🥣 Best chips for dipping']] : []), ...(f.s === 'flamin-hot' ? [['takis-flavours-ranked', '🌶️ Takis flavours ranked']] : []), ...F.filter((x) => x.s !== f.s).slice(0, 3).map((x) => [`flavors/${x.s}`, `${x.flag} ${plain(x.n)}`])],
   }));
   const flavorIndex = { slug: 'flavors', flag: '🌍', crumb: 'Flavours', ...CK,
     h1: 'Chip Flavours of the World',
@@ -397,7 +397,7 @@ ${nextSteps([
       <p style="margin-top:1rem">Like it hot? Climb the <a href="/spiciest-chips/">chip spice ladder</a>.</p>
     </section>`,
     faqs: [['What was the first flavoured crisp?', 'Cheese and onion. In 1954 Joe &#8220;Spud&#8221; Murphy of Ireland&#8217;s Tayto developed a way to add cheese and onion seasoning during production (Wikipedia, Walkers article).'], ['What flavour of chips is most popular in the UK?', 'Cheese &amp; onion. It was Walkers&#8217; most popular flavour as of 2010, and a 2024 Perspectus Global survey of British crisp eaters also put it first.']],
-    sources: [WP('Walkers_(snack_foods)')], related: [['spiciest-chips', '🌶️ Spice ladder'], ['limited-edition-chips', '📅 Limited-edition drops'], ['make-chips-at-home', '🥔 Make chips at home']] };
+    sources: [WP('Walkers_(snack_foods)')], related: [['lays-flavours-around-the-world', '🗺️ Lay\'s flavours around the world'], ['best-chips-for-dipping', '🥣 Best chips for dipping'], ['spiciest-chips', '🌶️ Spice ladder'], ['limited-edition-chips', '📅 Limited-edition drops'], ['make-chips-at-home', '🥔 Make chips at home']] };
 
   // ---------- limited-edition calendar (data/limited_editions.json) ----------
   const drops = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'limited_editions.json'), 'utf8')).sort((a, b) => b.date.localeCompare(a.date));
@@ -425,7 +425,7 @@ ${nextSteps([
     intro: `🎃 Halloween? See <a href="/halloween-chips-2026/">spooky &amp; limited-edition chips around the world</a>. Each entry links to its source and, where we covered it, to our news story. Dates are on-shelf dates from the source. Where the source only reported a launch, we show &#8220;Reported&#8221; with the article date. The calendar is updated weekly (${drops.length} drops listed; last checked ${CK.checkedLabel}). Know a launch we missed? Reply to the newsletter.`,
     sections: [], body: calBody,
     faqs: [['How often is the limited-edition calendar updated?', 'Weekly, from launches covered by our news desk and from brand press releases and trade press. Every entry carries its source.'], ['What are the Lay\'s holiday flavours for 2026?', 'According to PepsiCo, the Holi-LAY\'S lineup is Cheddar Scalloped-Style Potatoes and Roasted Holiday Turkey (25 October), Maple Bacon (8 November), and chocolate-covered Wavy Milk Chocolate and Dubai-Style Dark Chocolate at select retailers from 1 December.']],
-    nlEarly: 'Get the monthly drop calendar', sources: [], related: [['news', '📰 Chip news'], ['flavors', '🌍 Chip flavours'], ['spiciest-chips', '🌶️ Spice ladder']] };
+    nlEarly: 'Get the monthly drop calendar', sources: [], related: [['lays-flavours-around-the-world', '🗺️ Lay\'s flavours around the world'], ['news', '📰 Chip news'], ['flavors', '🌍 Chip flavours'], ['spiciest-chips', '🌶️ Spice ladder']] };
   void lastDrop;
 
   // ---------- Halloween 2026 feature (spooky picks verified with 2+ sources + seasonal drops from limited_editions.json) ----------

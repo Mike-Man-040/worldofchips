@@ -122,7 +122,7 @@ export default function priceReportPage({ esc, ROOT }) {
         <button type="button" class="filter-btn active" data-ccy="usd">USD</button>
         <button type="button" class="filter-btn" data-ccy="eur">EUR</button>
       </p>
-      <p class="sb-muted">FX: European Central Bank euro reference rates via Frankfurter, ${FX_LABEL}.</p>
+      <p class="sb-muted">FX: European Central Bank euro reference rates via Frankfurter, ${FX_LABEL}. The UK and Sweden basket cards switch to the euro figures published in the findings. The country table keeps the published USD basket ranking.</p>
     </section>`;
 
   const maxUsd = Math.max(...rows.map((r) => Number(r.price_per_100g_usd)));
@@ -165,14 +165,14 @@ export default function priceReportPage({ esc, ROOT }) {
   const wageRank = [...SUMMARY].sort((a, b) => Number(b.wage.replace('%', '')) - Number(a.wage.replace('%', '')));
   const rankList = (items, kind) => items.map((s, i) => {
     const row = typeof s === 'string' ? SUMMARY.find((x) => x.country === s) : s;
-    const val = kind === 'usd' ? (row.basketEur ? priceCell(row.basketUsd, row.basketEur) : money('$', row.basketUsd)) : esc(row.wage);
+    const val = kind === 'usd' ? money('$', row.basketUsd) : esc(row.wage);
     return `<li data-country="${esc(row.country)}"><span class="pr-rank">${i + 1}</span> ${esc(row.country)} <strong>${val}</strong>${row.country === 'Italy' ? ' <span class="sb-muted">(average wage, labelled)</span>' : ''}</li>`;
   }).join('\n        ');
 
   const tableRows = SUMMARY.map((s) => {
     const t = byCountry[s.country].tiers;
     const m = t.Mainstream, st = t['Store-brand'], k = t['Premium/Kettle'];
-    const basketEur = s.basketEur ? priceCell(s.basketUsd, s.basketEur) : `<span class="pr-usd">${money('$', s.basketUsd)}</span><span class="pr-eur" hidden>${money('$', s.basketUsd)} <span class="sb-muted">(published basket ranking is in USD)</span></span>`;
+    const basketEur = money('$', s.basketUsd);
     const detail = [m, st, k].map((r) => `<div class="pr-detail">
           <p><strong>${esc(r.tier)}:</strong> ${esc(r.product)} · ${esc(r.pack_size)} · ${esc(r.currency)} ${esc(r.local_price)} · ${esc(r.price_per_100g_local)} ${esc(r.currency)}/100g · ${priceCell(r.price_per_100g_usd, r.price_per_100g_eur)}/100g · ${esc(r.pct_of_median_daily_wage)} of daily wage${r.wage_metric_type === 'average_gross_labelled' ? ' (average gross, labelled)' : ''}</p>
           <p class="sb-sources">Accessed ${esc(r.access_date)}. ${srcA(r.source1_url, r.source1_retailer)} (${esc(r.currency)} ${esc(r.source1_price_local)} / ${esc(r.source1_pack_g)}g) · ${srcA(r.source2_url, r.source2_retailer)} (${esc(r.currency)} ${esc(r.source2_price_local)} / ${esc(r.source2_pack_g)}g)</p>
@@ -225,6 +225,9 @@ export default function priceReportPage({ esc, ROOT }) {
     .pr-rank{width:1.4rem;color:var(--muted);font-weight:700}
     .pr-expand{background:none;border:0;color:#1A4570;font:inherit;font-weight:700;cursor:pointer;padding:0;text-align:left}
     .pr-detail{margin:.4rem 0 .8rem}
+    .pr-filters input{min-height:40px;border:1px solid var(--light-border);border-radius:999px;padding:.4rem .8rem;font:inherit;background:#fff}
+    .pr-panel{margin-top:1rem;background:var(--paper);border:1px solid var(--light-border);border-radius:12px;padding:1rem 1.1rem;scroll-margin-top:5.5rem}
+    .pr-panel .sb-sources,.pr-panel p{overflow-wrap:anywhere}
     .pr-cite{background:var(--paper);border:1px solid var(--light-border);border-radius:12px;padding:1rem 1.1rem}
     @media(max-width:820px){.pr-ladder-row,.pr-ranks{grid-template-columns:1fr}.pr-ladder-vals{font-size:.8rem}}
     </style>
@@ -269,14 +272,15 @@ export default function priceReportPage({ esc, ROOT }) {
       </p>
       <div class="sb-table-wrap">
       <table class="sb-table" id="prTable">
-        <thead><tr><th scope="col">Country</th><th scope="col">Mainstream /100g &amp; pack</th><th scope="col">Store-brand /100g</th><th scope="col">Premium/Kettle /100g</th><th scope="col">3-tier basket avg</th><th scope="col">Brand tax</th><th scope="col">Mainstream % of daily wage</th></tr></thead>
+        <thead><tr><th scope="col">Country</th><th scope="col">Mainstream /100g &amp; pack</th><th scope="col">Store-brand /100g</th><th scope="col">Premium/Kettle /100g</th><th scope="col">3-tier basket avg (USD)</th><th scope="col">Brand tax</th><th scope="col">Mainstream % of daily wage</th></tr></thead>
         <tbody>
         ${tableRows}
         </tbody>
       </table>
       </div>
-      <p class="sb-muted">* Italy wage share uses ISTAT/Eurostat full-time-adjusted gross average (labelled in prices.csv), as no comparable annual national median is published. Brand-tax and basket figures are the published values in the study findings. EUR basket averages are shown only where the findings state them.</p>
-      <p><a href="${CSV_HREF}" download="prices.csv">Download prices.csv</a> — 66 verified retail observations, two retailer URLs per row, access date ${ACCESS}.</p>
+      <p class="sb-muted">Swipe the table sideways on a small screen to see basket, brand tax and wage share. * Italy wage share uses ISTAT/Eurostat full-time-adjusted gross average (labelled in prices.csv), as no comparable annual national median is published. Brand-tax and basket figures are the published USD values in the study findings. The currency toggle switches the per-100g tier prices, which are published in both USD and EUR.</p>
+      <p><a href="${CSV_HREF}" download="prices.csv">Download prices.csv</a> — 33 product rows and 66 retailer price observations, two retailer URLs per row, access date ${ACCESS}.</p>
+      <div id="prPanel" class="pr-panel" hidden></div>
     </section>
     <section class="cp-section" id="sources-table">
       <h2>Every price row and its two sources</h2>
@@ -378,7 +382,13 @@ document.querySelectorAll('[data-rank]').forEach(function(b){b.addEventListener(
 });});
 document.querySelectorAll('.pr-expand').forEach(function(btn){btn.addEventListener('click',function(){
   var row=btn.closest('tr');var drawer=row.nextElementSibling;var open=btn.getAttribute('aria-expanded')==='true';
-  btn.setAttribute('aria-expanded',open?'false':'true');drawer.hidden=open;
+  document.querySelectorAll('.pr-expand').forEach(function(b){b.setAttribute('aria-expanded','false');});
+  var panel=document.getElementById('prPanel');
+  if(open){panel.hidden=true;panel.innerHTML='';return;}
+  btn.setAttribute('aria-expanded','true');
+  panel.innerHTML='<h3>'+btn.textContent+'</h3>'+drawer.querySelector('td').innerHTML;
+  panel.hidden=false;
+  panel.scrollIntoView({block:'nearest'});
 });});
 var filter=document.getElementById('prFilter');
 function applyFilter(){

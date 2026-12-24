@@ -23,6 +23,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import morePages from './guides_more.mjs';
+import fivePages from './guides_five.mjs';
 import { photoFor, photoFigure, ogPhoto, shareRow, PHOTO_CSS_LINK } from './photos.mjs';
 
 process.on('uncaughtException', (e) => { console.error(`build_guides: ${e.message}`); process.exit(1); });
@@ -303,7 +304,7 @@ const GUIDES = [
       ['Are Takis sold in Swedish supermarkets?', 'We did not find them in the online range of Hemk&#246;p when we checked. Online candy shops such as Coopers Candy, Godisj&#228;tten and Delitea listed Takis Fuego for about 35&#8211;43 kr per 100 g bag.'],
     ],
     sources: [],
-    related: [['where-to-buy-honey-butter-chip-europe', '🍯 Where to buy Honey Butter Chip'], ['where-to-buy-asian-chips-europe', '🇪🇺 Buying imported chips in Europe'], ['best-mexican-chips-to-buy-online', '🇲🇽 Best Mexican chips'], ['spiciest-chips', '🌶️ Spice ladder'], ['netherlands', '🇳🇱 Netherlands'], ['germany', '🇩🇪 Germany'], ['sweden', '🇸🇪 Sweden'], ['mexico', '🇲🇽 Mexico']],
+    related: [['takis-flavours-ranked', '🌶️ Takis flavours ranked by heat'], ['where-to-buy-honey-butter-chip-europe', '🍯 Where to buy Honey Butter Chip'], ['where-to-buy-asian-chips-europe', '🇪🇺 Buying imported chips in Europe'], ['best-mexican-chips-to-buy-online', '🇲🇽 Best Mexican chips'], ['spiciest-chips', '🌶️ Spice ladder'], ['netherlands', '🇳🇱 Netherlands'], ['germany', '🇩🇪 Germany'], ['sweden', '🇸🇪 Sweden'], ['mexico', '🇲🇽 Mexico']],
   },
   {
     slug: 'where-to-buy-honey-butter-chip-europe',
@@ -360,7 +361,7 @@ const GUIDES = [
       ['Is Honey Butter Chip sold in Sweden?', 'We could not confirm a Swedish stockist. German shops such as Nanuko and K-shop deliver to Sweden from inside the EU, so no customs duty applies.'],
     ],
     sources: [],
-    related: [['where-to-buy-takis-europe', '🌶️ Where to buy Takis'], ['best-korean-chips-to-buy-online', '🇰🇷 Best Korean chips'], ['south-korea', '🇰🇷 South Korea'], ['where-to-buy-asian-chips-europe', '🇪🇺 Buying imported chips in Europe'], ['snack-boxes', '🍱 Snack boxes compared'], ['netherlands', '🇳🇱 Netherlands'], ['germany', '🇩🇪 Germany'], ['sweden', '🇸🇪 Sweden']],
+    related: [['korean-snack-box', '🇰🇷 Korean snack boxes'], ['where-to-buy-takis-europe', '🌶️ Where to buy Takis'], ['best-korean-chips-to-buy-online', '🇰🇷 Best Korean chips'], ['south-korea', '🇰🇷 South Korea'], ['where-to-buy-asian-chips-europe', '🇪🇺 Buying imported chips in Europe'], ['snack-boxes', '🍱 Snack boxes compared'], ['netherlands', '🇳🇱 Netherlands'], ['germany', '🇩🇪 Germany'], ['sweden', '🇸🇪 Sweden']],
   },
   {
     slug: 'best-international-chip-variety-packs',
@@ -438,7 +439,7 @@ const GUIDES = [
       'https://www.universalyums.com/join',
       'https://www.japancandystore.com/',
     ],
-    related: [['snack-boxes', '🍱 Snack boxes compared'], ['best-japanese-chips', '🇯🇵 Best Japanese chips'], ['where-to-buy-asian-chips-europe', '🇪🇺 Buying in Europe'], ['japan', '🇯🇵 Japan'], ['south-korea', '🇰🇷 South Korea'], ['mexico', '🇲🇽 Mexico'], ['france', '🇫🇷 France'], ['netherlands', '🇳🇱 Netherlands']],
+    related: [['lays-flavours-around-the-world', '🗺️ Lay\'s flavours around the world'], ['chip-gift-baskets', '🎁 Chip gift baskets'], ['snack-boxes', '🍱 Snack boxes compared'], ['best-japanese-chips', '🇯🇵 Best Japanese chips'], ['where-to-buy-asian-chips-europe', '🇪🇺 Buying in Europe'], ['japan', '🇯🇵 Japan'], ['south-korea', '🇰🇷 South Korea'], ['mexico', '🇲🇽 Mexico'], ['france', '🇫🇷 France'], ['netherlands', '🇳🇱 Netherlands']],
   },
   {
     slug: 'spiciest-chips-you-can-buy',
@@ -488,7 +489,7 @@ const GUIDES = [
       ['What is a milder spicy chip to start with?', 'Cape Cod Sweet &amp; Spicy Jalape&#241;o pairs jalape&#241;o with a sweet touch on kettle-cooked chips. Pringles x Hot Ones Rojo uses medium-spice jalape&#241;o and habanero hot-sauce flavours.'],
     ],
     sources: [],
-    related: [['spiciest-chips', '🌶️ Spice ladder: ranked by heat'], ['mexico', '🇲🇽 Mexico chip guide'], ['united-states', '🇺🇸 United States'], ['japan', '🇯🇵 Japan (Karamucho)'], ['best-chip-gift-boxes', '🎁 Chip gift boxes'], ['best-international-chip-variety-packs', '🌍 International variety packs']],
+    related: [['takis-flavours-ranked', '🌶️ Takis flavours ranked by heat'], ['spiciest-chips', '🌶️ Spice ladder: ranked by heat'], ['mexico', '🇲🇽 Mexico chip guide'], ['united-states', '🇺🇸 United States'], ['japan', '🇯🇵 Japan (Karamucho)'], ['best-chip-gift-boxes', '🎁 Chip gift boxes'], ['best-international-chip-variety-packs', '🌍 International variety packs']],
   },
   {
     slug: 'best-chip-gift-boxes',
@@ -547,7 +548,7 @@ const GUIDES = [
       ['What is the difference between a gift box and a variety pack?', 'A gift box is packaged to be given, often with mixed sweet and savoury snacks and a tag or message. A variety pack is a bulk box of single-serve chip bags, better value for offices, parties or stocking a pantry, but plainly packaged.'],
     ],
     sources: [],
-    related: [['christmas-chip-gifts-2026', '🎄 Christmas chip gift guide 2026'], ['christmas-snack-box-comparison-2026', '🎄 Christmas snack boxes compared'], ['snack-boxes', '🍱 Snack boxes compared'], ['best-international-chip-variety-packs', '🌍 International variety packs'], ['spiciest-chips-you-can-buy', '🌶️ Spicy chips to buy'], ['united-states', '🇺🇸 United States'], ['australia', '🇦🇺 Australia'], ['united-kingdom', '🇬🇧 United Kingdom']],
+    related: [['chip-gift-baskets', '🎁 Chip gift baskets'], ['christmas-chip-gifts-2026', '🎄 Christmas chip gift guide 2026'], ['christmas-snack-box-comparison-2026', '🎄 Christmas snack boxes compared'], ['snack-boxes', '🍱 Snack boxes compared'], ['best-international-chip-variety-packs', '🌍 International variety packs'], ['spiciest-chips-you-can-buy', '🌶️ Spicy chips to buy'], ['united-states', '🇺🇸 United States'], ['australia', '🇦🇺 Australia'], ['united-kingdom', '🇬🇧 United Kingdom']],
   },
   {
     slug: 'christmas-chip-gifts-2026',
@@ -675,7 +676,7 @@ ${HOLIDAY_SHIPPING}`,
       ['When should I order chip gifts for Christmas?', 'Universal Yums is the only seller in this guide that published dates for arrival by 25 December 2026. On its FAQ, checked 6 November 2026: 17 December for ground shipping or 18 December for Priority Mail in the contiguous US, and 16 December (ground) or 18 December (Priority Mail) for Alaska, Hawaii, Puerto Rico and US territories. Through 25 November, a new subscription or gift can ship its first box on 4 December. Bokksu, TokyoTreat, Sakuraco, Daebak, SnackCrate, MexiCrate and Japan Candy Store did not publish a guaranteed Christmas arrival date when we checked the same day. Order early and confirm with the seller. Notes are in the holiday shipping section.'],
     ],
     sources: ['https://www.universalyums.com/faq', 'https://bokksu.com/policies/shipping-policy', 'https://help.tokyotreat.com/hc/en-us/articles/360059108554-When-is-the-cut-off-date', 'https://help.tokyotreat.com/hc/en-us/articles/360059099914-Shipping-Information', 'https://help.tokyotreat.com/hc/en-us/articles/360001252007-When-will-my-order-arrive', 'https://daebak.co/pages/faq', 'https://www.snackcrate.com/help-center/billing-shipping/when-will-my-snackcrate-ship/', 'https://candybar.snackcrate.com/snack/original-holiday-crate-2/', 'https://www.mexicrate.com/policies/shipping-policy', 'https://www.japancandystore.com/pages/shipping', 'https://www.japancandybox.com/pages/tracking'],
-    related: [['best-chip-gift-boxes', '🎁 Chip gift boxes'], ['christmas-snack-box-comparison-2026', '🎄 Christmas snack boxes compared'], ['snack-boxes', '🍱 Snack boxes compared'], ['best-international-chip-variety-packs', '🌍 International variety packs'], ['best-japanese-chips', '🇯🇵 Best Japanese chips'], ['best-korean-chips-to-buy-online', '🇰🇷 Best Korean chips'], ['best-british-crisps-to-buy-online', '🇬🇧 Best British crisps'], ['best-mexican-chips-to-buy-online', '🇲🇽 Best Mexican chips'], ['spiciest-chips-you-can-buy', '🌶️ Spicy chips to buy']],
+    related: [['chip-gift-baskets', '🎁 Chip gift baskets'], ['korean-snack-box', '🇰🇷 Korean snack boxes'], ['best-chip-gift-boxes', '🎁 Chip gift boxes'], ['christmas-snack-box-comparison-2026', '🎄 Christmas snack boxes compared'], ['snack-boxes', '🍱 Snack boxes compared'], ['best-international-chip-variety-packs', '🌍 International variety packs'], ['best-japanese-chips', '🇯🇵 Best Japanese chips'], ['best-korean-chips-to-buy-online', '🇰🇷 Best Korean chips'], ['best-british-crisps-to-buy-online', '🇬🇧 Best British crisps'], ['best-mexican-chips-to-buy-online', '🇲🇽 Best Mexican chips'], ['spiciest-chips-you-can-buy', '🌶️ Spicy chips to buy']],
   },
   {
     slug: 'best-korean-chips-to-buy-online',
@@ -720,7 +721,7 @@ ${HOLIDAY_SHIPPING}`,
       ['Can I buy Korean chips in Europe?', 'Yes. Several EU Asian grocers stock Haitai Honey Butter Chip; see our guide to buying Asian chips in Europe for shops and prices. Amazon.com links in this guide go to the US store.'],
     ],
     sources: [],
-    related: [['south-korea', '🇰🇷 South Korea chip guide'], ['where-to-buy-asian-chips-europe', '🇪🇺 Buying in Europe'], ['snack-boxes', '🍱 Snack boxes (Daebak)'], ['best-japanese-chips', '🇯🇵 Best Japanese chips'], ['best-international-chip-variety-packs', '🌍 International variety packs']],
+    related: [['korean-snack-box', '🇰🇷 Korean snack boxes'], ['south-korea', '🇰🇷 South Korea chip guide'], ['where-to-buy-asian-chips-europe', '🇪🇺 Buying in Europe'], ['snack-boxes', '🍱 Snack boxes (Daebak)'], ['best-japanese-chips', '🇯🇵 Best Japanese chips'], ['best-international-chip-variety-packs', '🌍 International variety packs']],
   },
   {
     slug: 'best-mexican-chips-to-buy-online',
@@ -766,7 +767,7 @@ ${HOLIDAY_SHIPPING}`,
       ['What flavours are typical of Mexican chips?', 'Lime, salt and chile above all, often with chamoy or tamarind. In Mexico, chips are often &#8220;prepared&#8221; with hot sauce, lime and toppings rather than eaten plain.'],
     ],
     sources: [],
-    related: [['mexico', '🇲🇽 Mexico chip guide'], ['spiciest-chips-you-can-buy', '🌶️ Spicy chips to buy'], ['united-states', '🇺🇸 United States'], ['best-chip-gift-boxes', '🎁 Chip gift boxes']],
+    related: [['takis-flavours-ranked', '🌶️ Takis flavours ranked by heat'], ['mexico', '🇲🇽 Mexico chip guide'], ['spiciest-chips-you-can-buy', '🌶️ Spicy chips to buy'], ['united-states', '🇺🇸 United States'], ['best-chip-gift-boxes', '🎁 Chip gift boxes']],
   },
   {
     slug: 'best-british-crisps-to-buy-online',
@@ -814,6 +815,7 @@ ${HOLIDAY_SHIPPING}`,
 ];
 
 GUIDES.push(...morePages({ amazonSearch, esc, ROOT }));
+GUIDES.push(...fivePages({ amazonSearch, amazonDp, esc }));
 // Christmas snack-box comparison (gift page). Prices/facts from each company's own site; the first four boxes
 // reuse the figures verified for /snack-boxes/ (build_snack_boxes.mjs, checked 2026-10-18); MexiCrate and
 // SnackCrate were read on 2026-10-28. The Paku Mystery Box was read on 2026-12-08. Most brand links are
@@ -979,7 +981,7 @@ ${nlForm}
 </aside>`.split('\n').map((l, i) => (i ? indent + (l.startsWith('<aside') || l.startsWith('</aside') ? '' : '  ') + l : l)).join('\n');
 
 // Author box + Person schema on buying guides and the Pringles Index (facts only: name, role, finance background).
-const hasAuthor = (g) => g.slug === 'pringles-index' || g.slug === 'whats-in-a-bag-of-chips' || g.slug === 'global-chip-price-report-2027' || /^best-|-buy|^where-to-buy-|^chip-seasoning-powders$|^christmas-/.test(g.slug);
+const hasAuthor = (g) => g.slug === 'pringles-index' || g.slug === 'whats-in-a-bag-of-chips' || g.slug === 'global-chip-price-report-2027' || /^best-|-buy|^where-to-buy-|^chip-seasoning-powders$|^christmas-|^chip-gift-baskets$|^korean-snack-box$|^lays-flavours-around-the-world$|^takis-flavours-ranked$/.test(g.slug);
 const authorBox = `
     <aside class="cp-section" aria-label="About the author" style="background:var(--paper);border:1px solid var(--light-border);border-radius:12px;padding:1rem 1.2rem">
       <p style="margin:0"><strong style="color:var(--brown);font-family:'Playfair Display',serif">Michael van der Looij, founder of World of Chips</strong></p>
