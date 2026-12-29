@@ -139,6 +139,9 @@ export default function fivePages({ amazonSearch, amazonDp, esc }) {
         <li><strong>Universal Yums.</strong> A different country each month, plus a booklet. Box sizes on the join page and FAQ are 5&#8211;7, 10&#8211;12 or 15&#8211;18 snacks. We do not quote a price here: the join page on ${CHECKED_LABEL} showed monthly prices, and we could not confirm those figures on a second page. Ships to the US and Canada. Free shipping in the contiguous US, per the FAQ.</li>
         <li><strong>Daebak SnackFever.</strong> Original $40 or Deluxe $55 for one box, or a seasonal subscription. 8+ or 12+ Korean snacks. Ships from Seoul. See the <a href="/korean-snack-box/">Korean snack box guide</a>.</li>
         <li><strong>Paku Mystery Box.</strong> A one-time box, no subscription, US shipping only. ${paku('Paku')} uses code WORLD20. Full notes are on the snack box comparison, checked 8 December 2026.</li>
+        <!-- paku-nye-2027 -->
+        <li class="paku-nye">Last days: the Paku Mystery Box is $29.99 until Sun 3 Jan, and code WORLD20 takes 20% off.</li>
+        <!-- /paku-nye-2027 -->
       </ul>
     </section>`,
     extra: `

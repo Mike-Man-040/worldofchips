@@ -365,6 +365,9 @@ ${photoFigure('japanese-snacks', { eager: true })}    <section class="cp-section
         <li><strong>Cheapest Japanese monthly box</strong>${brandLink(byId.japancandybox, 'Japan Candy Box', byId.japancandybox.boxUrl)}: 10+ snacks, $25&#8211;$31</li>
         <li><strong>Best for variety (US/Canada)</strong>${brandLink(byId.universalyums, 'Universal Yums')}: a new country each month, from $18</li>
         <li><strong>Best one-time box (no subscription)</strong>${brandLink(byId.paku, 'Paku Mystery Box')}: full-size Japanese and Taiwanese snacks, $29.99, US only. Code WORLD20 takes 20% off orders of $29.99 or more, once per customer.</li>
+        <!-- paku-nye-2027 -->
+        <li class="paku-nye">Last days: the Paku Mystery Box is $29.99 until Sun 3 Jan, and code WORLD20 takes 20% off.</li>
+        <!-- /paku-nye-2027 -->
       </ul>
     </section>
 
