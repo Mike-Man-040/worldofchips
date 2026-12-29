@@ -110,6 +110,9 @@ ${snackBoxLead({ tone: 'spice' })}
         <li>🇲🇽 <strong>Mexico:</strong> Sabritas chile and lime mix, 30 bags. ${buy(D('B0BQZD5QR6'), 'See it on Amazon &#8594;')}</li>
         <li>🇬🇧 <strong>United Kingdom:</strong> Walkers variety multipack. ${buy(D('B0B8NW4ZLM'), 'See it on Amazon &#8594;')}</li>
         <li>🇯🇵 <strong>Japan and Asia:</strong> pick every snack yourself at Paku, which ships to US addresses. Code WORLD20 takes 20% off orders of $29.99 or more, once per customer. <a href="${PAKU_URL}" target="_blank" rel="${PAKU_REL}" data-affiliate="paku">Build a Paku box &#8594;</a></li>
+        <!-- paku-nye-2027 -->
+        <li class="paku-nye">Last days: the Paku Mystery Box is $29.99 until Sun 3 Jan, and code WORLD20 takes 20% off.</li>
+        <!-- /paku-nye-2027 -->
         <li>🇨🇦 <strong>Canada:</strong> ketchup chips. ${buy(S('Canadian ketchup chips'), 'Find them on Amazon &#8594;')} Read <a href="/flavors/ketchup/">why Canada loves them</a>.</li>
       </ul>
     </section>
