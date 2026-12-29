@@ -36,9 +36,6 @@ export const pakuBox = (indent = '    ') => `
 ${indent}<aside class="cp-section shop-top paku-top" id="paku" aria-labelledby="paku-top-title">
 ${indent}  <h2 id="paku-top-title">🇯🇵 Japanese &amp; Taiwanese snack box: Paku</h2>
 ${indent}  <p>Paku Mystery Box: full-size Japanese and Taiwanese snacks, $29.99, US only. Code WORLD20 takes 20% off orders of $29.99 or more, once per customer.</p>
-${indent}  <!-- paku-nye-2027 -->
-${indent}  <p class="paku-nye">Last days: the Paku Mystery Box is $29.99 until Sun 3 Jan, and code WORLD20 takes 20% off.</p>
-${indent}  <!-- /paku-nye-2027 -->
 ${indent}  <a href="${PAKU_URL}" target="_blank" rel="${PAKU_REL}" class="buy-btn buy-btn-lg" data-affiliate="paku">Build a Paku box &#8594;</a>
 ${indent}  <p class="aff-disc">Affiliate link: World of Chips may earn a commission if you order, at no extra cost to you.</p>
 ${indent}</aside>
